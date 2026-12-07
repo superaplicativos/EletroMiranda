@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Busca - EletroMiranda</title>
+  <meta name="description" content="Buscar produtos na EletroMiranda.">
+  <link rel="icon" href="assets/img/logo-eletromiranda.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <img src="assets/img/logo-eletromiranda.png" alt="EletroMiranda">
+        </a>
+        <div class="header-search">
+          <span class="search-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input type="text" placeholder="Buscar produtos, marcas, modelos..." aria-label="Buscar">
+        </div>
+        <nav class="header-nav">
+          <a href="index.html">Início</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="catalogo.html?cat=geladeiras">Geladeiras</a>
+          <a href="sobre.html">Sobre</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="catalog-page">
+    <div class="container">
+      <div class="catalog-header">
+        <h1 id="searchTitle">Resultados da Busca</h1>
+        <p id="searchSubtitle"></p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="catalog-results-count" id="resultsCount">Carregando...</div>
+        <div class="catalog-sort">
+          <span style="color: var(--text-muted); font-size: 0.9rem;">Ordenar:</span>
+          <select id="sortBy">
+            <option value="relevance">Relevância</option>
+            <option value="price-asc">Menor Preço</option>
+            <option value="price-desc">Maior Preço</option>
+            <option value="rating">Melhor Avaliação</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="products-grid" id="searchResults">
+        <div class="loading-state">
+          <div class="spinner"></div>
+          <p>Buscando produtos...</p>
+        </div>
+      </div>
+
+      <section style="margin-top: 64px;" id="suggestionsSection" style="display: none;">
+        <h3 style="margin-bottom: 24px;">Buscas populares</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <a href="busca.html?q=geladeira" class="btn btn-ghost btn-sm">Geladeira</a>
+          <a href="busca.html?q=brastemp" class="btn btn-ghost btn-sm">Brastemp</a>
+          <a href="busca.html?q=electrolux" class="btn btn-ghost btn-sm">Electrolux</a>
+          <a href="busca.html?q=frost free" class="btn btn-ghost btn-sm">Frost Free</a>
+          <a href="busca.html?q=consul" class="btn btn-ghost btn-sm">Consul</a>
+          <a href="busca.html?q=samsung" class="btn btn-ghost btn-sm">Samsung</a>
+          <a href="busca.html?q=inox" class="btn btn-ghost btn-sm">Inox</a>
+          <a href="busca.html?q=duplex" class="btn btn-ghost btn-sm">Duplex</a>
+          <a href="busca.html?q=side by side" class="btn btn-ghost btn-sm">Side by Side</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/img/logo-eletromiranda.png" alt="EletroMiranda">
+          <p>Sua loja de eletrodomésticos e eletrônicos com os melhores preços do Brasil. Compre com segurança via Mercado Livre.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+            <a href="#" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Categorias</h5>
+          <ul>
+            <li><a href="catalogo.html?cat=geladeiras">Geladeiras</a></li>
+            <li><a href="catalogo.html?cat=fogoes">Fogões</a></li>
+            <li><a href="catalogo.html?cat=tvs">Smart TVs</a></li>
+            <li><a href="catalogo.html?cat=celulares">Celulares</a></li>
+            <li><a href="catalogo.html?cat=notebooks">Notebooks</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Institucional</h5>
+          <ul>
+            <li><a href="sobre.html">Sobre Nós</a></li>
+            <li><a href="sobre.html#como-funciona">Como Funciona</a></li>
+            <li><a href="sobre.html#afiliados">Programa de Afiliados</a></li>
+            <li><a href="sobre.html#seguranca">Segurança</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Ajuda</h5>
+          <ul>
+            <li><a href="sobre.html#compra">Como Comprar</a></li>
+            <li><a href="sobre.html#pagamento">Pagamento</a></li>
+            <li><a href="sobre.html#entrega">Entrega e Frete</a></li>
+            <li><a href="sobre.html#garantia">Garantia</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-affiliate">
+        <span class="icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+          </svg>
+        </span>
+        <span><strong>Parceiro Mercado Livre:</strong> A EletroMiranda é um site afiliado do Mercado Livre. Os pedidos são finalizados diretamente no Mercado Livre, garantindo toda a segurança e proteção ao comprador.</span>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2025 EletroMiranda. Todos os direitos reservados.</div>
+        <div>
+          <a href="sobre.html">Política de Privacidade</a> &middot;
+          <a href="sobre.html">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      await EletroMiranda.loadCatalog();
+      const catalog = EletroMiranda.catalog;
+      if (!catalog) return;
+
+      const query = EletroMiranda.getQueryParam('q') || '';
+      const grid = document.getElementById('searchResults');
+      const titleEl = document.getElementById('searchTitle');
+      const subtitleEl = document.getElementById('searchSubtitle');
+      const resultsCount = document.getElementById('resultsCount');
+      const sortBy = document.getElementById('sortBy');
+      const suggestionsSection = document.getElementById('suggestionsSection');
+
+      // Preencher busca no input do header
+      const searchInput = document.querySelector('.header-search input');
+      if (searchInput) searchInput.value = query;
+
+      function performSearch(q, sort = 'relevance') {
+        let results = EletroMiranda.searchProducts(q);
+
+        switch (sort) {
+          case 'price-asc':
+            results.sort((a, b) => a.price - b.price);
+            break;
+          case 'price-desc':
+            results.sort((a, b) => b.price - a.price);
+            break;
+          case 'rating':
+            results.sort((a, b) => b.rating - a.rating);
+            break;
+        }
+
+        return results;
+      }
+
+      function renderResults(q) {
+        const sort = sortBy.value;
+        const results = performSearch(q, sort);
+
+        if (!q) {
+          titleEl.textContent = 'Todos os Produtos';
+          subtitleEl.textContent = 'Navegue por todos os produtos disponíveis';
+        } else {
+          titleEl.innerHTML = `Resultados para: <span class="text-gradient">"${EletroMiranda.escapeHtml(q)}"</span>`;
+          subtitleEl.textContent = `${results.length} ${results.length === 1 ? 'produto encontrado' : 'produtos encontrados'}`;
+        }
+
+        resultsCount.textContent = `${results.length} ${results.length === 1 ? 'produto' : 'produtos'}`;
+
+        if (results.length === 0) {
+          grid.innerHTML = `
+            <div class="empty-state" style="grid-column: 1 / -1;">
+              <div class="icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </div>
+              <h3>Nenhum produto encontrado</h3>
+              <p>Tente buscar por outras palavras ou navegue pelas categorias.</p>
+              <a href="catalogo.html" class="btn btn-primary">Ver Catálogo Completo</a>
+            </div>
+          `;
+          suggestionsSection.style.display = 'block';
+        } else {
+          grid.innerHTML = results.map(p => EletroMiranda.renderProductCard(p)).join('');
+          suggestionsSection.style.display = 'none';
+        }
+      }
+
+      sortBy.addEventListener('change', () => renderResults(query));
+      renderResults(query);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+/* ============================================
+   ELETRO MIRANDA - JAVASCRIPT PRINCIPAL
+   ============================================ */
+
+const EletroMiranda = {
+  catalog: null,
+  basePath: '',
+
+  // Inicializar
+  async init() {
+    this.detectBasePath();
+    await this.loadCatalog();
+    this.setupHeader();
+    this.setupSearchForm();
+    this.highlightActiveNav();
+  },
+
+  // Detectar caminho base (para GitHub Pages subpath)
+  detectBasePath() {
+    const path = window.location.pathname;
+    // GitHub Pages costuma ter /repo-name/ na URL
+    const match = path.match(/^(\/[^/]+)\//);
+    if (match && match[1] !== '/css' && match[1] !== '/js' && match[1] !== '/data' && match[1] !== '/assets') {
+      this.basePath = match[1];
+    }
+  },
+
+  // URL helper (resolve caminhos relativos)
+  url(path) {
+    if (path.startsWith('http') || path.startsWith('//')) return path;
+    if (path.startsWith('assets/')) {
+      return (this.basePath ? this.basePath : '') + '/' + path;
+    }
+    return (this.basePath ? this.basePath : '') + (path.startsWith('/') ? path : '/' + path);
+  },
+
+  // Carregar catálogo JSON
+  async loadCatalog() {
+    try {
+      const response = await fetch(this.url('data/catalog.json'));
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      this.catalog = await response.json();
+      return this.catalog;
+    } catch (e) {
+      console.error('Erro ao carregar catálogo:', e);
+      // Tentar caminho alternativo sem base path
+      try {
+        const response = await fetch('data/catalog.json');
+        this.catalog = await response.json();
+        return this.catalog;
+      } catch (e2) {
+        console.error('Erro fatal:', e2);
+        return null;
+      }
+    }
+  },
+
+  // Formatar preço BRL
+  formatPrice(value) {
+    return 'R$ ' + value.toFixed(2).replace('.', ',');
+  },
+
+  // Calcular desconto percentual
+  calcDiscount(original, current) {
+    if (!original || original <= current) return 0;
+    return Math.round(((original - current) / original) * 100);
+  },
+
+  // Gerar estrelas HTML
+  renderStars(rating) {
+    const full = Math.floor(rating);
+    const half = rating % 1 >= 0.5;
+    let html = '';
+    for (let i = 0; i < 5; i++) {
+      if (i < full) html += '\u2605';
+      else if (i === full && half) html += '\u2605';
+      else html += '\u2606';
+    }
+    return html;
+  },
+
+  // Buscar produto por ID
+  getProduct(id) {
+    if (!this.catalog) return null;
+    return this.catalog.products.find(p => p.id === id);
+  },
+
+  // Filtrar por categoria
+  getProductsByCategory(categoryId) {
+    if (!this.catalog) return [];
+    return this.catalog.products.filter(p => p.category === categoryId);
+  },
+
+  // Buscar produtos
+  searchProducts(query) {
+    if (!this.catalog) return [];
+    const q = query.toLowerCase().trim();
+    if (!q) return this.catalog.products;
+    return this.catalog.products.filter(p => {
+      return (
+        p.title.toLowerCase().includes(q) ||
+        p.brand.toLowerCase().includes(q) ||
+        p.model.toLowerCase().includes(q) ||
+        p.description.toLowerCase().includes(q) ||
+        p.category_label.toLowerCase().includes(q)
+      );
+    });
+  },
+
+  // Renderizar card de produto
+  renderProductCard(product) {
+    const discount = this.calcDiscount(product.original_price, product.price);
+    const stars = this.renderStars(product.rating);
+
+    return `
+      <article class="product-card" data-product-id="${product.id}">
+        <a href="${this.url('produto.html?id=' + encodeURIComponent(product.id))}" class="product-card-image">
+          ${discount > 0 ? `<span class="product-card-badge">-${discount}%</span>` : ''}
+          ${product.free_shipping ? `<span class="product-card-freeship">FRETE GRÁTIS</span>` : ''}
+          <img src="${this.url(product.image)}" alt="${this.escapeHtml(product.title)}">
+        </a>
+        <div class="product-card-info">
+          <div class="product-card-brand">${this.escapeHtml(product.brand)}</div>
+          <a href="${this.url('produto.html?id=' + encodeURIComponent(product.id))}">
+            <h3 class="product-card-title">${this.escapeHtml(product.title)}</h3>
+          </a>
+          <div class="product-card-rating">
+            <span class="stars">${stars}</span>
+            <span>${product.rating.toFixed(1)}</span>
+            <span>(${product.reviews.toLocaleString('pt-BR')})</span>
+          </div>
+          <div class="product-card-price">
+            ${discount > 0 ? `<span class="product-card-original-price">${this.formatPrice(product.original_price)}</span>` : ''}
+            <span class="product-card-current-price">${this.formatPrice(product.price)}</span>
+            <div class="product-card-installment">${this.escapeHtml(product.installment)}</div>
+          </div>
+          <div class="product-card-actions">
+            <a href="${this.url('produto.html?id=' + encodeURIComponent(product.id))}" class="btn btn-outline btn-sm">Ver</a>
+            <a href="${product.affiliate_url}" target="_blank" rel="nofollow sponsored noopener" class="btn btn-primary btn-sm">Comprar</a>
+          </div>
+        </div>
+      </article>
+    `;
+  },
+
+  // Escape HTML
+  escapeHtml(text) {
+    if (typeof text !== 'string') return String(text);
+    const div = document.createElement('div');
+    div.textContent = text;
+    return div.innerHTML;
+  },
+
+  // Configurar header (menu mobile, busca)
+  setupHeader() {
+    const menuToggle = document.querySelector('.menu-toggle');
+    const headerNav = document.querySelector('.header-nav');
+    if (menuToggle && headerNav) {
+      menuToggle.addEventListener('click', () => {
+        menuToggle.classList.toggle('active');
+        headerNav.classList.toggle('active');
+      });
+    }
+  },
+
+  // Configurar formulário de busca
+  setupSearchForm() {
+    const searchInputs = document.querySelectorAll('.header-search input');
+    searchInputs.forEach(input => {
+      input.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          const q = input.value.trim();
+          if (q) {
+            window.location.href = this.url('busca.html?q=' + encodeURIComponent(q));
+          }
+        }
+      });
+    });
+  },
+
+  // Destacar link ativo no menu
+  highlightActiveNav() {
+    const path = window.location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('.header-nav a').forEach(link => {
+      const href = link.getAttribute('href');
+      if (href === path || (path === '' && href === 'index.html')) {
+        link.classList.add('active');
+      }
+    });
+  },
+
+  // Helper: pegar query param
+  getQueryParam(name) {
+    const params = new URLSearchParams(window.location.search);
+    return params.get(name);
+  },
+};
+
+// Auto-inicializar quando DOM estiver pronto
+document.addEventListener('DOMContentLoaded', () => {
+  EletroMiranda.init();
+});
+
+// Disponibilizar globalmente
+window.EletroMiranda = EletroMiranda;

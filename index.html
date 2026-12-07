@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EletroMiranda - Eletrodomésticos e Eletrônicos com Melhor Preço</title>
+  <meta name="description" content="EletroMiranda - Sua loja de eletrodomésticos, eletrônicos e muito mais. Compre geladeiras, fogões, TVs, celulares e mais com os melhores preços e frete grátis.">
+  <meta name="keywords" content="geladeira, eletrodomésticos, eletrônicos, smart tv, celular, notebook, comprar, ofertas, mercado livre, afiliados">
+  <meta property="og:title" content="EletroMiranda - Eletrodomésticos e Eletrônicos">
+  <meta property="og:description" content="Os melhores produtos com os melhores preços. Frete grátis e parcelamento sem juros.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/logo-eletromiranda.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <img src="assets/img/logo-eletromiranda.png" alt="EletroMiranda - Eletrodomésticos e Eletrônicos">
+        </a>
+        <div class="header-search">
+          <span class="search-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input type="text" placeholder="Buscar produtos, marcas, modelos..." aria-label="Buscar">
+        </div>
+        <nav class="header-nav">
+          <a href="index.html">Início</a>
+          <a href="catalogo.html">Catálogo</a>
+          <a href="catalogo.html?cat=geladeiras">Geladeiras</a>
+          <a href="sobre.html">Sobre</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1>
+            Tecnologia e Eletro<br>
+            <span class="text-gradient">com Melhor Preço</span>
+          </h1>
+          <p>Os melhores eletrodomésticos e eletrônicos das maiores marcas, com frete grátis e parcelamento sem juros. Você compra direto no Mercado Livre com toda a segurança.</p>
+          <div class="hero-cta">
+            <a href="catalogo.html" class="btn btn-primary btn-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+              Ver Catálogo
+            </a>
+            <a href="catalogo.html?cat=geladeiras" class="btn btn-outline btn-lg">
+              Ofertas de Geladeiras
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="stat-number">8+</div>
+              <div class="stat-label">Marcas</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Seguro</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-number">Frete</div>
+              <div class="stat-label">Grátis</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-banner" id="heroBanner">
+          <!-- Slides serão inseridos via JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Showcase -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Navegue por <span class="text-gradient">Categorias</span></h2>
+        <p>Tudo o que você precisa em eletrodomésticos e eletrônicos, organizado por categoria</p>
+      </div>
+      <div class="categories-grid" id="categoriesGrid">
+        <!-- Inserido via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <h2>Produtos em <span class="text-gradient">Destaque</span></h2>
+        <p>Selecionamos as melhores geladeiras do mercado com preços imbatíveis</p>
+      </div>
+      <div class="products-grid" id="featuredProducts">
+        <div class="loading-state">
+          <div class="spinner"></div>
+          <p>Carregando produtos...</p>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top: 40px;">
+        <a href="catalogo.html" class="btn btn-outline btn-lg">
+          Ver Todos os Produtos
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Banner -->
+  <section class="section-sm">
+    <div class="container">
+      <div class="affiliate-disclosure" style="text-align: center; padding: 48px 24px;">
+        <h2 style="margin-bottom: 16px;">Compra <span class="text-gradient">100% Segura</span></h2>
+        <p style="font-size: 1.1rem; color: var(--text-secondary); max-width: 720px; margin: 0 auto 24px;">
+          Todos os pedidos são finalizados diretamente no Mercado Livre, com toda a segurança e proteção do Mercado Pago. Você ainda ganha frete grátis em milhares de produtos.
+        </p>
+        <a href="sobre.html" class="btn btn-primary btn-lg">Como Funciona</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/img/logo-eletromiranda.png" alt="EletroMiranda">
+          <p>Sua loja de eletrodomésticos e eletrônicos com os melhores preços do Brasil. Compre com segurança via Mercado Livre.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram" title="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#" aria-label="Facebook" title="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="#" aria-label="WhatsApp" title="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Categorias</h5>
+          <ul>
+            <li><a href="catalogo.html?cat=geladeiras">Geladeiras</a></li>
+            <li><a href="catalogo.html?cat=fogoes">Fogões</a></li>
+            <li><a href="catalogo.html?cat=tvs">Smart TVs</a></li>
+            <li><a href="catalogo.html?cat=celulares">Celulares</a></li>
+            <li><a href="catalogo.html?cat=notebooks">Notebooks</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Institucional</h5>
+          <ul>
+            <li><a href="sobre.html">Sobre Nós</a></li>
+            <li><a href="sobre.html#como-funciona">Como Funciona</a></li>
+            <li><a href="sobre.html#afiliados">Programa de Afiliados</a></li>
+            <li><a href="sobre.html#seguranca">Segurança</a></li>
+            <li><a href="sobre.html#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Ajuda</h5>
+          <ul>
+            <li><a href="sobre.html#compra">Como Comprar</a></li>
+            <li><a href="sobre.html#pagamento">Pagamento</a></li>
+            <li><a href="sobre.html#entrega">Entrega e Frete</a></li>
+            <li><a href="sobre.html#garantia">Garantia</a></li>
+            <li><a href="sobre.html#trocas">Trocas e Devoluções</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-affiliate">
+        <span class="icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+          </svg>
+        </span>
+        <span><strong>Parceiro Mercado Livre:</strong> A EletroMiranda é um site afiliado do Mercado Livre. Os pedidos são finalizados diretamente no Mercado Livre, garantindo toda a segurança e proteção ao comprador. Podemos receber comissão pelas vendas realizadas através dos nossos links, sem custo adicional para você.</span>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2025 EletroMiranda. Todos os direitos reservados.</div>
+        <div>
+          <a href="sobre.html">Política de Privacidade</a> &middot;
+          <a href="sobre.html">Termos de Uso</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>
+    // Renderizar home page
+    document.addEventListener('DOMContentLoaded', async () => {
+      // Esperar catálogo carregar
+      await EletroMiranda.loadCatalog();
+      const catalog = EletroMiranda.catalog;
+      if (!catalog) return;
+
+      // Renderizar banner com top 3 produtos
+      const heroBanner = document.getElementById('heroBanner');
+      const topProducts = catalog.products.slice(0, 3);
+      const slides = topProducts.map((p, i) => {
+        const discount = EletroMiranda.calcDiscount(p.original_price, p.price);
+        return `
+          <div class="hero-banner-slide ${i === 0 ? 'active' : ''}" data-index="${i}">
+            <img src="${EletroMiranda.url(p.image)}" alt="${EletroMiranda.escapeHtml(p.title)}">
+            <div class="hero-banner-overlay">
+              <span class="badge">${discount}% OFF</span>
+              <h3>${EletroMiranda.escapeHtml(p.title)}</h3>
+              <div class="price">${EletroMiranda.formatPrice(p.price)}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+      const dots = topProducts.map((_, i) =>
+        `<span class="hero-banner-dot ${i === 0 ? 'active' : ''}" data-index="${i}"></span>`
+      ).join('');
+      heroBanner.innerHTML = slides + `<div class="hero-banner-dots">${dots}</div>`;
+
+      // Carousel automático
+      let currentSlide = 0;
+      const totalSlides = topProducts.length;
+      const goToSlide = (index) => {
+        document.querySelectorAll('.hero-banner-slide').forEach(s => s.classList.remove('active'));
+        document.querySelectorAll('.hero-banner-dot').forEach(d => d.classList.remove('active'));
+        document.querySelector(`.hero-banner-slide[data-index="${index}"]`).classList.add('active');
+        document.querySelector(`.hero-banner-dot[data-index="${index}"]`).classList.add('active');
+        currentSlide = index;
+      };
+      document.querySelectorAll('.hero-banner-dot').forEach(dot => {
+        dot.addEventListener('click', () => goToSlide(parseInt(dot.dataset.index)));
+      });
+      setInterval(() => {
+        const next = (currentSlide + 1) % totalSlides;
+        goToSlide(next);
+      }, 5000);
+
+      // Renderizar categorias
+      const categoriesGrid = document.getElementById('categoriesGrid');
+      const icons = {
+        geladeiras: '\u2744', fogoes: '\uD83D\uDD25', tvs: '\uD83D\uDCFA',
+        celulares: '\uD83D\uDCF1', notebooks: '\uD83D\uDCBB', lavadouras: '\uD83E\uDDFB',
+        'ar-condicionado': '\uD83C\uDF2C', 'som-audio': '\uD83C\uDFB5'
+      };
+      categoriesGrid.innerHTML = catalog.categories.map(cat => {
+        const icon = icons[cat.id] || '\uD83D\uDCC2';
+        const emptyClass = cat.count === 0 ? 'empty' : '';
+        const countText = cat.count === 0
+          ? '<span class="count">Em breve</span>'
+          : `<span class="count">${cat.count} ${cat.count === 1 ? 'produto' : 'produtos'}</span>`;
+        return `
+          <a href="catalogo.html?cat=${cat.id}" class="category-card ${emptyClass}">
+            <div class="icon">${icon}</div>
+            <h4>${cat.name}</h4>
+            <p>${cat.description}</p>
+            ${countText}
+          </a>
+        `;
+      }).join('');
+
+      // Renderizar produtos em destaque (top 8)
+      const featuredGrid = document.getElementById('featuredProducts');
+      featuredGrid.innerHTML = catalog.products.map(p => EletroMiranda.renderProductCard(p)).join('');
+    });
+  </script>
+</body>
+</html>

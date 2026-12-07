@@ -1,0 +1,834 @@
+{
+  "products": [
+    {
+      "id": "geladeira-brastemp-brm46mk",
+      "brand": "Brastemp",
+      "model": "BRM46MK",
+      "title": "Geladeira Brastemp Frost Free 385 Litros Duplex Inox",
+      "category": "geladeiras",
+      "category_label": "Geladeiras",
+      "color": "Inox",
+      "capacity_l": 385,
+      "type": "Duplex",
+      "price": 2639.0,
+      "original_price": 3199.0,
+      "installment": "10x de R$ 263,90 sem juros",
+      "pix_price": 2507.05,
+      "rating": 4.8,
+      "reviews": 5234,
+      "sold": "Mais de 5 mil vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses (3 anos contra corrosão - Evox)",
+      "affiliate_url": "https://meli.la/2DF4BhE",
+      "image_filenames": [
+        "brastemp-1.jpg",
+        "brastemp-2.jpg",
+        "brastemp-3.jpg"
+      ],
+      "highlights": [
+        "Tecnologia Xpert Inverter - economia de energia",
+        "Frost Free - nunca mais descongele",
+        "Turbo Freezer - congela 10x mais rápido",
+        "Fresh Zone - mantém legumes frescos por mais tempo",
+        "Safe Power - proteção contra variações de energia",
+        "Smart Cold - resfriamento inteligente"
+      ],
+      "specs": [
+        [
+          "Capacidade Total",
+          "385 Litros"
+        ],
+        [
+          "Capacidade Refrigerador",
+          "291 Litros"
+        ],
+        [
+          "Capacidade Freezer",
+          "94 Litros"
+        ],
+        [
+          "Tipo",
+          "Duplex (2 portas)"
+        ],
+        [
+          "Sistema",
+          "Frost Free"
+        ],
+        [
+          "Tecnologia",
+          "Xpert Inverter"
+        ],
+        [
+          "Cor",
+          "Inox Evox"
+        ],
+        [
+          "Largura",
+          "62,1 cm"
+        ],
+        [
+          "Altura",
+          "176,6 cm"
+        ],
+        [
+          "Profundidade",
+          "72,5 cm"
+        ],
+        [
+          "Consumo",
+          "25,1 kWh/mês"
+        ],
+        [
+          "Tensão",
+          "110V ou 220V"
+        ],
+        [
+          "Peso",
+          "70 kg"
+        ]
+      ],
+      "description": "A Geladeira Brastemp Frost Free 385 Litros Duplex Inox BRM46MK combina design moderno com tecnologias avançadas para preservar seus alimentos. Com a tecnologia Xpert Inverter, ela economiza até 33% de energia enquanto mantém performance superior. O sistema Frost Free elimina a necessidade de descongelamento, e o Turbo Freezer congela alimentos 10x mais rápido. Acabamento em Inox Evox com proteção contra corrosão e ferrugem.",
+      "images": [
+        "assets/img/produtos/brastemp-1.jpg",
+        "assets/img/produtos/brastemp-2.jpg",
+        "assets/img/produtos/brastemp-3.jpg"
+      ],
+      "image": "assets/img/produtos/brastemp-1.jpg"
+    },
+    {
+      "id": "geladeira-electrolux-tf70",
+      "brand": "Electrolux",
+      "model": "TF70 Efficient",
+      "title": "Geladeira Electrolux Efficient Frost Free 431 Litros Duplex",
+      "category": "geladeiras",
+      "category_label": "Geladeiras",
+      "color": "Branca",
+      "capacity_l": 431,
+      "type": "Duplex",
+      "price": 2799.0,
+      "original_price": 3499.0,
+      "installment": "10x de R$ 279,90 sem juros",
+      "pix_price": 2659.05,
+      "rating": 4.7,
+      "reviews": 3120,
+      "sold": "Mais de 2 mil vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses",
+      "affiliate_url": "https://meli.la/2M332bx",
+      "image_filenames": [
+        "electrolux-1.jpg",
+        "electrolux-2.jpg",
+        "electrolux-3.jpg"
+      ],
+      "highlights": [
+        "Tecnologia Efficient - baixo consumo de energia",
+        "Auto Sense - adapta resfriamento conforme uso",
+        "Frost Free - sem descongelamento",
+        "Capacidade grande de 431 litros",
+        "Gavetas com controle de umidade",
+        "Alarme de porta aberta"
+      ],
+      "specs": [
+        [
+          "Capacidade Total",
+          "431 Litros"
+        ],
+        [
+          "Capacidade Refrigerador",
+          "314 Litros"
+        ],
+        [
+          "Capacidade Freezer",
+          "117 Litros"
+        ],
+        [
+          "Tipo",
+          "Duplex (2 portas)"
+        ],
+        [
+          "Sistema",
+          "Frost Free"
+        ],
+        [
+          "Tecnologia",
+          "Efficient Auto Sense"
+        ],
+        [
+          "Cor",
+          "Branca"
+        ],
+        [
+          "Largura",
+          "73,5 cm"
+        ],
+        [
+          "Altura",
+          "179,0 cm"
+        ],
+        [
+          "Profundidade",
+          "79,0 cm"
+        ],
+        [
+          "Consumo",
+          "38,5 kWh/mês"
+        ],
+        [
+          "Tensão",
+          "220V"
+        ],
+        [
+          "Peso",
+          "70 kg"
+        ]
+      ],
+      "description": "A Geladeira Electrolux Efficient Frost Free 431 Litros TF70 traz o que há de mais moderno em conservação de alimentos. Sua tecnologia Efficient garante baixo consumo de energia, enquanto o sistema Auto Sense adapta o resfriamento automaticamente conforme o uso. Com 431 litros de capacidade, é ideal para famílias grandes. Gavetas com controle de umidade mantêm frutas e legumes frescos por muito mais tempo.",
+      "images": [
+        "assets/img/produtos/electrolux-1.jpg",
+        "assets/img/produtos/electrolux-2.jpg",
+        "assets/img/produtos/electrolux-3.jpg"
+      ],
+      "image": "assets/img/produtos/electrolux-1.jpg"
+    },
+    {
+      "id": "geladeira-consul-crm50lb",
+      "brand": "Consul",
+      "model": "CRM50LB",
+      "title": "Geladeira Consul Frost Free 410 Litros Duplex Branca",
+      "category": "geladeiras",
+      "category_label": "Geladeiras",
+      "color": "Branca",
+      "capacity_l": 410,
+      "type": "Duplex",
+      "price": 2399.0,
+      "original_price": 2899.0,
+      "installment": "10x de R$ 239,90 sem juros",
+      "pix_price": 2279.05,
+      "rating": 4.9,
+      "reviews": 8754,
+      "sold": "Mais de 10 mil vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses",
+      "affiliate_url": "https://meli.la/2KV3hLW",
+      "image_filenames": [
+        "consul-1.jpg",
+        "consul-2.jpg",
+        "consul-3.jpg"
+      ],
+      "highlights": [
+        "Capacidade grande para família",
+        "Frost Free - sem descongelamento",
+        "Gaveta Hortifrute com controle de umidade",
+        "Smart Freezer - descongelamento rápido",
+        "Portas reversíveis - instalação flexível",
+        "Alarme de porta aberta"
+      ],
+      "specs": [
+        [
+          "Capacidade Total",
+          "410 Litros"
+        ],
+        [
+          "Capacidade Refrigerador",
+          "295 Litros"
+        ],
+        [
+          "Capacidade Freezer",
+          "115 Litros"
+        ],
+        [
+          "Tipo",
+          "Duplex (2 portas)"
+        ],
+        [
+          "Sistema",
+          "Frost Free"
+        ],
+        [
+          "Tecnologia",
+          "Smart Freezer"
+        ],
+        [
+          "Cor",
+          "Branca"
+        ],
+        [
+          "Largura",
+          "73,0 cm"
+        ],
+        [
+          "Altura",
+          "186,5 cm"
+        ],
+        [
+          "Profundidade",
+          "75,0 cm"
+        ],
+        [
+          "Consumo",
+          "42,0 kWh/mês"
+        ],
+        [
+          "Tensão",
+          "110V ou 220V"
+        ],
+        [
+          "Peso",
+          "65 kg"
+        ]
+      ],
+      "description": "A Geladeira Consul Frost Free 410 Litros Duplex Branca CRM50LB é sinônimo de durabilidade e praticidade. Com 410 litros, atende famílias grandes com folga. A gaveta Hortifrute com controle de umidade preserva o frescor dos alimentos por mais tempo. O sistema Smart Freezer permite descongelar rapidamente quando necessário. Portas reversíveis para se adaptar a qualquer cozinha.",
+      "images": [
+        "assets/img/produtos/consul-1.jpg",
+        "assets/img/produtos/consul-2.jpg",
+        "assets/img/produtos/consul-3.jpg"
+      ],
+      "image": "assets/img/produtos/consul-1.jpg"
+    },
+    {
+      "id": "geladeira-samsung-side-by-side",
+      "brand": "Samsung",
+      "model": "RS68A8840B1",
+      "title": "Geladeira Samsung Twin Cooling Plus Side by Side 609 Litros Inox",
+      "category": "geladeiras",
+      "category_label": "Geladeiras",
+      "color": "Inox",
+      "capacity_l": 609,
+      "type": "Side by Side",
+      "price": 6499.0,
+      "original_price": 7999.0,
+      "installment": "12x de R$ 541,58 sem juros",
+      "pix_price": 6174.05,
+      "rating": 4.8,
+      "reviews": 1893,
+      "sold": "Mais de 1 mil vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses (10 anos no compressor)",
+      "affiliate_url": "https://meli.la/2bT61cJ",
+      "image_filenames": [
+        "samsung-1.jpg",
+        "samsung-2.jpg",
+        "samsung-3.jpg"
+      ],
+      "highlights": [
+        "Twin Cooling Plus - resfriamento independente",
+        "Capacidade enorme de 609 litros",
+        "Dispenser de água e gelo na porta",
+        "Digital Inverter - economia e durabilidade",
+        "Iluminação LED interna",
+        "Tela de controle touch"
+      ],
+      "specs": [
+        [
+          "Capacidade Total",
+          "609 Litros"
+        ],
+        [
+          "Capacidade Refrigerador",
+          "405 Litros"
+        ],
+        [
+          "Capacidade Freezer",
+          "204 Litros"
+        ],
+        [
+          "Tipo",
+          "Side by Side (2 portas verticais)"
+        ],
+        [
+          "Sistema",
+          "Frost Free"
+        ],
+        [
+          "Tecnologia",
+          "Twin Cooling Plus"
+        ],
+        [
+          "Cor",
+          "Inox"
+        ],
+        [
+          "Largura",
+          "91,2 cm"
+        ],
+        [
+          "Altura",
+          "178,9 cm"
+        ],
+        [
+          "Profundidade",
+          "71,6 cm"
+        ],
+        [
+          "Consumo",
+          "55,0 kWh/mês"
+        ],
+        [
+          "Tensão",
+          "220V"
+        ],
+        [
+          "Peso",
+          "110 kg"
+        ],
+        [
+          "Dispenser",
+          "Água e gelo"
+        ]
+      ],
+      "description": "A Geladeira Samsung Twin Cooling Plus Side by Side 609 Litros é a escolha perfeita para quem busca espaço e tecnologia. O sistema Twin Cooling Plus mantém o refrigerador e freezer com controle de umidade independente, preservando o sabor e nutrientes dos alimentos. Com dispenser de água e gelo na porta, iluminação LED e compressor Digital Inverter com 10 anos de garantia. Capacidade de 609 litros para atender grandes famílias.",
+      "images": [
+        "assets/img/produtos/samsung-1.jpg",
+        "assets/img/produtos/samsung-2.jpg",
+        "assets/img/produtos/samsung-3.jpg"
+      ],
+      "image": "assets/img/produtos/samsung-1.jpg"
+    },
+    {
+      "id": "geladeira-lg-door-in-door",
+      "brand": "LG",
+      "model": "LRFXS71G6S",
+      "title": "Geladeira LG Inverter Linear Door-in-Door 558 Litros Inox",
+      "category": "geladeiras",
+      "category_label": "Geladeiras",
+      "color": "Inox",
+      "capacity_l": 558,
+      "type": "Door-in-Door",
+      "price": 5899.0,
+      "original_price": 7299.0,
+      "installment": "12x de R$ 491,58 sem juros",
+      "pix_price": 5604.05,
+      "rating": 4.9,
+      "reviews": 2451,
+      "sold": "Mais de 1 mil vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses (10 anos no compressor Linear)",
+      "affiliate_url": "https://meli.la/1vsjfAR",
+      "image_filenames": [
+        "lg-1.jpg",
+        "lg-2.jpg",
+        "lg-3.jpg"
+      ],
+      "highlights": [
+        "Door-in-Door - acesso rápido sem abrir tudo",
+        "Compressor Inverter Linear - silencioso e durável",
+        "Smart Cooling - distribui ar frio uniformemente",
+        "Hygiene Fresh+ - elimina odores e bactérias",
+        "Tela touch LCD",
+        "Iluminação LED premium"
+      ],
+      "specs": [
+        [
+          "Capacidade Total",
+          "558 Litros"
+        ],
+        [
+          "Capacidade Refrigerador",
+          "371 Litros"
+        ],
+        [
+          "Capacidade Freezer",
+          "187 Litros"
+        ],
+        [
+          "Tipo",
+          "Door-in-Door (French Door)"
+        ],
+        [
+          "Sistema",
+          "Frost Free"
+        ],
+        [
+          "Tecnologia",
+          "Inverter Linear"
+        ],
+        [
+          "Cor",
+          "Inox"
+        ],
+        [
+          "Largura",
+          "90,8 cm"
+        ],
+        [
+          "Altura",
+          "179,0 cm"
+        ],
+        [
+          "Profundidade",
+          "73,5 cm"
+        ],
+        [
+          "Consumo",
+          "48,0 kWh/mês"
+        ],
+        [
+          "Tensão",
+          "220V"
+        ],
+        [
+          "Peso",
+          "105 kg"
+        ]
+      ],
+      "description": "A Geladeira LG Inverter Linear Door-in-Door 558 Litros é sinônimo de sofisticação e inovação. A tecnologia Door-in-Door permite acessar bebidas e itens de uso frequente sem abrir a porta principal, economizando energia. O compressor Inverter Linear é o mais silencioso da categoria, com 10 anos de garantia. O sistema Hygiene Fresh+ elimina 99,99% das bactérias e odores. Tela touch LCD para controle total.",
+      "images": [
+        "assets/img/produtos/lg-1.jpg",
+        "assets/img/produtos/lg-2.jpg",
+        "assets/img/produtos/lg-3.jpg"
+      ],
+      "image": "assets/img/produtos/lg-1.jpg"
+    },
+    {
+      "id": "geladeira-panasonic-nr-bb53",
+      "brand": "Panasonic",
+      "model": "NR-BB53GV3B",
+      "title": "Geladeira Panasonic Frost Free Inverter 425 Litros Bottom Freezer",
+      "category": "geladeiras",
+      "category_label": "Geladeiras",
+      "color": "Inox",
+      "capacity_l": 425,
+      "type": "Bottom Freezer",
+      "price": 4299.0,
+      "original_price": 5199.0,
+      "installment": "12x de R$ 358,25 sem juros",
+      "pix_price": 4084.05,
+      "rating": 4.7,
+      "reviews": 845,
+      "sold": "Mais de 500 vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses (10 anos no compressor)",
+      "affiliate_url": "https://meli.la/2Jpw3CC",
+      "image_filenames": [
+        "panasonic-1.jpg",
+        "panasonic-2.jpg",
+        "panasonic-3.jpg"
+      ],
+      "highlights": [
+        "Bottom Freezer - freezer embaixo, fácil acesso",
+        "Compressor Inverter - economia e silêncio",
+        "ECONAVI - aprende seu uso e economiza energia",
+        "Gavetas japonesas premium",
+        "Iluminação LED",
+        "Anti-bactéria Ag+"
+      ],
+      "specs": [
+        [
+          "Capacidade Total",
+          "425 Litros"
+        ],
+        [
+          "Capacidade Refrigerador",
+          "303 Litros"
+        ],
+        [
+          "Capacidade Freezer",
+          "122 Litros"
+        ],
+        [
+          "Tipo",
+          "Bottom Freezer (2 portas)"
+        ],
+        [
+          "Sistema",
+          "Frost Free"
+        ],
+        [
+          "Tecnologia",
+          "Inverter ECONAVI"
+        ],
+        [
+          "Cor",
+          "Inox"
+        ],
+        [
+          "Largura",
+          "68,0 cm"
+        ],
+        [
+          "Altura",
+          "190,0 cm"
+        ],
+        [
+          "Profundidade",
+          "73,0 cm"
+        ],
+        [
+          "Consumo",
+          "35,0 kWh/mês"
+        ],
+        [
+          "Tensão",
+          "220V"
+        ],
+        [
+          "Peso",
+          "85 kg"
+        ]
+      ],
+      "description": "A Geladeira Panasonic Frost Free Inverter 425 Litros traz design japonês com o freezer na parte inferior, facilitando o acesso aos alimentos do dia a dia. A tecnologia ECONAVI aprende seus hábitos e ajusta o resfriamento para economizar até 30% de energia. O compressor Inverter garante funcionamento silencioso e 10 anos de garantia. Tratamento anti-bactéria Ag+ mantém o interior sempre higienizado.",
+      "images": [
+        "assets/img/produtos/panasonic-1.jpg",
+        "assets/img/produtos/panasonic-2.jpg",
+        "assets/img/produtos/panasonic-3.jpg"
+      ],
+      "image": "assets/img/produtos/panasonic-1.jpg"
+    },
+    {
+      "id": "geladeira-philco-2-portas",
+      "brand": "Philco",
+      "model": "PHX55J",
+      "title": "Geladeira Philco Frost Free 554 Litros Duplex Inox",
+      "category": "geladeiras",
+      "category_label": "Geladeiras",
+      "color": "Inox",
+      "capacity_l": 554,
+      "type": "Duplex",
+      "price": 3299.0,
+      "original_price": 3999.0,
+      "installment": "12x de R$ 274,92 sem juros",
+      "pix_price": 3134.05,
+      "rating": 4.6,
+      "reviews": 1245,
+      "sold": "Mais de 800 vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses",
+      "affiliate_url": "https://meli.la/1NYm9UR",
+      "image_filenames": [
+        "philco-1.jpg",
+        "philco-2.jpg",
+        "philco-3.jpg"
+      ],
+      "highlights": [
+        "Custo-benefício excelente",
+        "Capacidade grande de 554 litros",
+        "Frost Free - sem descongelamento",
+        "Compressor silencioso",
+        "Acabamento em Inox",
+        "Alarme de porta aberta"
+      ],
+      "specs": [
+        [
+          "Capacidade Total",
+          "554 Litros"
+        ],
+        [
+          "Capacidade Refrigerador",
+          "396 Litros"
+        ],
+        [
+          "Capacidade Freezer",
+          "158 Litros"
+        ],
+        [
+          "Tipo",
+          "Duplex (2 portas)"
+        ],
+        [
+          "Sistema",
+          "Frost Free"
+        ],
+        [
+          "Tecnologia",
+          "Compressor Standard"
+        ],
+        [
+          "Cor",
+          "Inox"
+        ],
+        [
+          "Largura",
+          "85,0 cm"
+        ],
+        [
+          "Altura",
+          "187,5 cm"
+        ],
+        [
+          "Profundidade",
+          "73,0 cm"
+        ],
+        [
+          "Consumo",
+          "55,0 kWh/mês"
+        ],
+        [
+          "Tensão",
+          "220V"
+        ],
+        [
+          "Peso",
+          "85 kg"
+        ]
+      ],
+      "description": "A Geladeira Philco Frost Free 554 Litros Duplex Inox oferece o melhor custo-benefício da categoria. Com 554 litros de capacidade, atende grandes famílias com folga. Acabamento em Inox traz sofisticação à sua cozinha. Sistema Frost Free elimina o descongelamento manual. Compressor silencioso e alarme de porta aberta para sua tranquilidade.",
+      "images": [
+        "assets/img/produtos/philco-1.jpg",
+        "assets/img/produtos/philco-2.jpg",
+        "assets/img/produtos/philco-3.jpg"
+      ],
+      "image": "assets/img/produtos/philco-1.jpg"
+    },
+    {
+      "id": "geladeira-midea-black",
+      "brand": "Midea",
+      "model": "MRD51B",
+      "title": "Geladeira Midea Frost Free 511 Litros Duplex Black Inox",
+      "category": "geladeiras",
+      "category_label": "Geladeiras",
+      "color": "Black Inox",
+      "capacity_l": 511,
+      "type": "Duplex",
+      "price": 2999.0,
+      "original_price": 3699.0,
+      "installment": "10x de R$ 299,90 sem juros",
+      "pix_price": 2849.05,
+      "rating": 4.7,
+      "reviews": 1567,
+      "sold": "Mais de 1 mil vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses",
+      "affiliate_url": "https://meli.la/1YFt4MZ",
+      "image_filenames": [
+        "midea-1.jpg",
+        "midea-2.jpg",
+        "midea-3.jpg"
+      ],
+      "highlights": [
+        "Design moderno Black Inox",
+        "Capacidade de 511 litros",
+        "Frost Free - sem descongelamento",
+        "Compressor Inverter - economia de energia",
+        "Iluminação LED interna",
+        "Pés niveladores frontais"
+      ],
+      "specs": [
+        [
+          "Capacidade Total",
+          "511 Litros"
+        ],
+        [
+          "Capacidade Refrigerador",
+          "361 Litros"
+        ],
+        [
+          "Capacidade Freezer",
+          "150 Litros"
+        ],
+        [
+          "Tipo",
+          "Duplex (2 portas)"
+        ],
+        [
+          "Sistema",
+          "Frost Free"
+        ],
+        [
+          "Tecnologia",
+          "Inverter"
+        ],
+        [
+          "Cor",
+          "Black Inox"
+        ],
+        [
+          "Largura",
+          "79,0 cm"
+        ],
+        [
+          "Altura",
+          "187,5 cm"
+        ],
+        [
+          "Profundidade",
+          "73,0 cm"
+        ],
+        [
+          "Consumo",
+          "45,0 kWh/mês"
+        ],
+        [
+          "Tensão",
+          "220V"
+        ],
+        [
+          "Peso",
+          "80 kg"
+        ]
+      ],
+      "description": "A Geladeira Midea Frost Free 511 Litros Duplex Black Inox combina design moderno com eficiência. O acabamento Black Inox traz sofisticação e disfarça marcas de dedo. Compressor Inverter garante economia de energia e funcionamento silencioso. Capacidade de 511 litros atende famílias de até 5 pessoas com conforto. Iluminação LED interna para melhor visualização.",
+      "images": [
+        "assets/img/produtos/midea-1.jpg",
+        "assets/img/produtos/midea-2.jpg",
+        "assets/img/produtos/midea-3.jpg"
+      ],
+      "image": "assets/img/produtos/midea-1.jpg"
+    }
+  ],
+  "categories": [
+    {
+      "id": "geladeiras",
+      "name": "Geladeiras",
+      "slug": "geladeiras",
+      "icon": "snowflake",
+      "description": "Geladeiras Frost Free, Duplex, Side by Side e mais",
+      "count": 8
+    },
+    {
+      "id": "fogoes",
+      "name": "Fogões",
+      "slug": "fogoes",
+      "icon": "fire",
+      "description": "Fogões 4 e 5 bocas, embutidos e de piso",
+      "count": 0
+    },
+    {
+      "id": "tvs",
+      "name": "Smart TVs",
+      "slug": "tvs",
+      "icon": "tv",
+      "description": "Smart TVs LED, QLED e OLED de todas as polegadas",
+      "count": 0
+    },
+    {
+      "id": "celulares",
+      "name": "Celulares",
+      "slug": "celulares",
+      "icon": "mobile",
+      "description": "Smartphones das melhores marcas",
+      "count": 0
+    },
+    {
+      "id": "notebooks",
+      "name": "Notebooks",
+      "slug": "notebooks",
+      "icon": "laptop",
+      "description": "Notebooks para trabalho, estudo e games",
+      "count": 0
+    },
+    {
+      "id": "lavadouras",
+      "name": "Lavadouras",
+      "slug": "lavadouras",
+      "icon": "washing-machine",
+      "description": "Máquinas de lavar roupa e louça",
+      "count": 0
+    },
+    {
+      "id": "ar-condicionado",
+      "name": "Ar Condicionado",
+      "slug": "ar-condicionado",
+      "icon": "wind",
+      "description": "Ar condicionado split, janela e portátil",
+      "count": 0
+    },
+    {
+      "id": "som-audio",
+      "name": "Som e Áudio",
+      "slug": "som-audio",
+      "icon": "music",
+      "description": "Caixas de som, soundbars e fones",
+      "count": 0
+    }
+  ]
+}
