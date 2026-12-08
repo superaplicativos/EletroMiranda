@@ -16,6 +16,30 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <!-- Topbar benefícios -->
+  <div class="topbar-beneficios">
+    <div class="container">
+      <div class="topbar-inner">
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          Frete Grátis
+        </span>
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+          Até 12x Sem Juros
+        </span>
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+          Compra Protegida ML
+        </span>
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"></path><path d="M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9c1.66 0 3.22.45 4.56 1.24"></path></svg>
+          Mercado Pago
+        </span>
+      </div>
+    </div>
+  </div>
+
   <!-- Header -->
   <header class="site-header">
     <div class="container">
@@ -179,9 +203,7 @@
         <p style="font-size: 1.1rem; color: var(--text-secondary); max-width: 720px; margin: 0 auto 24px;">
           Todos os pedidos são finalizados diretamente no Mercado Livre, com toda a segurança e proteção do Mercado Pago. Você ainda ganha frete grátis em milhares de produtos.
         </p>
-        <a href="cupons.html">Cupons</a>
-          <a href="cidades.html">Cidades</a>
-          <a href="sobre.html" class="btn btn-primary btn-lg">Como Funciona</a>
+        <a href="sobre.html" class="btn btn-primary btn-lg">Como Funciona</a>
       </div>
     </div>
   </section>
@@ -226,9 +248,7 @@
         <div class="footer-col">
           <h5>Institucional</h5>
           <ul>
-            <li><a href="cupons.html">Cupons</a>
-          <a href="cidades.html">Cidades</a>
-          <a href="sobre.html">Sobre Nós</a></li>
+            <li><a href="sobre.html">Sobre Nós</a></li>
             <li><a href="sobre.html#como-funciona">Como Funciona</a></li>
             <li><a href="sobre.html#afiliados">Programa de Afiliados</a></li>
             <li><a href="sobre.html#seguranca">Segurança</a></li>
@@ -258,11 +278,7 @@
       <div class="footer-bottom">
         <div>&copy; 2025 EletroMiranda. Todos os direitos reservados.</div>
         <div>
-          <a href="cupons.html">Cupons</a>
-          <a href="cidades.html">Cidades</a>
           <a href="sobre.html">Política de Privacidade</a> &middot;
-          <a href="cupons.html">Cupons</a>
-          <a href="cidades.html">Cidades</a>
           <a href="sobre.html">Termos de Uso</a>
         </div>
       </div>
@@ -278,9 +294,21 @@
       const catalog = EletroMiranda.catalog;
       if (!catalog) return;
 
-      // Renderizar banner com top 3 produtos
+      // Renderizar banner com produtos variados (um de cada categoria principal)
       const heroBanner = document.getElementById('heroBanner');
-      const topProducts = catalog.products.slice(0, 3);
+      const seenCats = new Set();
+      const topProducts = [];
+      for (const p of catalog.products) {
+        if (!seenCats.has(p.category) && topProducts.length < 3) {
+          seenCats.add(p.category);
+          topProducts.push(p);
+        }
+        if (topProducts.length === 3) break;
+      }
+      // Fallback: se não conseguiu 3 variados, usa os primeiros
+      while (topProducts.length < 3 && topProducts.length < catalog.products.length) {
+        topProducts.push(catalog.products[topProducts.length]);
+      }
       const slides = topProducts.map((p, i) => {
         const discount = EletroMiranda.calcDiscount(p.original_price, p.price);
         return `
@@ -362,8 +390,15 @@
           alertForm.reset();
         });
       }
+      // Produtos em destaque: variedade de categorias (1-2 por categoria)
       const featuredGrid = document.getElementById('featuredProducts');
-      featuredGrid.innerHTML = catalog.products.slice(0, 12).map(p => EletroMiranda.renderProductCard(p)).join('');
+      const featuredByCat = {};
+      catalog.products.forEach(p => {
+        if (!featuredByCat[p.category]) featuredByCat[p.category] = [];
+        if (featuredByCat[p.category].length < 2) featuredByCat[p.category].push(p);
+      });
+      const featured = Object.values(featuredByCat).flat().slice(0, 12);
+      featuredGrid.innerHTML = featured.map(p => EletroMiranda.renderProductCard(p)).join('');
     });
   </script>
 </body>

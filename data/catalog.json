@@ -1359,9 +1359,9 @@
       ],
       "description": "Fogão 5 Bocas Electrolux Efficient com mesa de vidro preto, grades de ferro fundido e tecnologia PerfectCook para assados uniformes.",
       "images": [
-        "https://http2.mlstatic.com/D_990505-MLB95284692242_102025-O.jpg"
+        "assets/img/produtos/electrolux-fe5gb-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_990505-MLB95284692242_102025-O.jpg",
+      "image": "assets/img/produtos/electrolux-fe5gb-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330426+00:00",
       "voltage": "Bivolt",
@@ -1477,9 +1477,9 @@
       ],
       "description": "Fogão Brastemp 5 Bocas com mesa em inox resistente, acendimento automático e amplo forno para receitas maiores.",
       "images": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_805894-MLA99453777622_112025-T.webp"
+        "assets/img/produtos/brastemp-bfs5ndb-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_805894-MLA99453777622_112025-T.webp",
+      "image": "assets/img/produtos/brastemp-bfs5ndb-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330452+00:00",
       "voltage": "Bivolt",
@@ -1595,9 +1595,9 @@
       ],
       "description": "Fogão Consul 4 Bocas branco com tecnologia Limpa + Fácil no forno e acendimento automático prático para o dia a dia.",
       "images": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_918727-MLA99394051486_112025-T.webp"
+        "assets/img/produtos/consul-cfo4nab-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_918727-MLA99394051486_112025-T.webp",
+      "image": "assets/img/produtos/consul-cfo4nab-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330454+00:00",
       "voltage": "Bivolt",
@@ -1713,9 +1713,9 @@
       ],
       "description": "Smart TV Samsung 50 polegadas com tecnologia Mini LED 4K, contraste preciso e sistema Tizen com aplicativos de streaming.",
       "images": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_610679-MLA79349332342_092024-T.webp"
+        "assets/img/produtos/samsung-50m75h-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_610679-MLA79349332342_092024-T.webp",
+      "image": "assets/img/produtos/samsung-50m75h-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330456+00:00",
       "voltage": "Bivolt",
@@ -1831,9 +1831,9 @@
       ],
       "description": "Smart TV TCL 50 polegadas QLED 4K com Google TV integrado, HDR10+ e áudio imersivo.",
       "images": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_610679-MLA79349332342_092024-T.webp"
+        "assets/img/produtos/tcl-50p7l-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_610679-MLA79349332342_092024-T.webp",
+      "image": "assets/img/produtos/tcl-50p7l-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330457+00:00",
       "voltage": "Bivolt",
@@ -1949,9 +1949,9 @@
       ],
       "description": "Smart TV LG 55 polegadas 4K UHD com inteligência artificial α7 Gen8 e sistema webOS atualizado.",
       "images": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_610679-MLA79349332342_092024-T.webp"
+        "assets/img/produtos/lg-55ua7500psa-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_610679-MLA79349332342_092024-T.webp",
+      "image": "assets/img/produtos/lg-55ua7500psa-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330459+00:00",
       "voltage": "Bivolt",
@@ -2067,9 +2067,9 @@
       ],
       "description": "Smartphone Xiaomi Redmi Note 14 Pro 5G com 8GB de RAM, 128GB de armazenamento e tela fluida de 120Hz.",
       "images": [
-        "https://http2.mlstatic.com/D_NQ_NP_803840-MLA96516221615_102025-B.webp"
+        "assets/img/produtos/xiaomi-redmi-note-14-pro-5g-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_NQ_NP_803840-MLA96516221615_102025-B.webp",
+      "image": "assets/img/produtos/xiaomi-redmi-note-14-pro-5g-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330460+00:00",
       "voltage": "Bivolt",
@@ -2185,9 +2185,9 @@
       ],
       "description": "Smartphone Xiaomi POCO C85 com 128GB de armazenamento, NFC integrado e ótimo custo-benefício.",
       "images": [
-        "https://http2.mlstatic.com/D_NQ_NP_803840-MLA96516221615_102025-B.webp"
+        "assets/img/produtos/xiaomi-poco-c85-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_NQ_NP_803840-MLA96516221615_102025-B.webp",
+      "image": "assets/img/produtos/xiaomi-poco-c85-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330469+00:00",
       "voltage": "Bivolt",
@@ -2303,9 +2303,9 @@
       ],
       "description": "Xiaomi Redmi 15 com 6GB de RAM, 128GB de armazenamento e câmera de 50MP para fotos nítidas no dia a dia.",
       "images": [
-        "https://http2.mlstatic.com/D_NQ_NP_803840-MLA96516221615_102025-B.webp"
+        "assets/img/produtos/xiaomi-redmi-15-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_NQ_NP_803840-MLA96516221615_102025-B.webp",
+      "image": "assets/img/produtos/xiaomi-redmi-15-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330471+00:00",
       "voltage": "Bivolt",
@@ -2421,9 +2421,9 @@
       ],
       "description": "Notebook Acer Aspire Go 15 com processador Intel Core i5 de 13ª geração, memória DDR5 e SSD rápido para trabalho e estudos.",
       "images": [
-        "https://http2.mlstatic.com/D_NQ_NP_2X_610679-MLA79349332342_092024-T.webp"
+        "assets/img/produtos/acer-ag15-71p-5939-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_610679-MLA79349332342_092024-T.webp",
+      "image": "assets/img/produtos/acer-ag15-71p-5939-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330473+00:00",
       "voltage": "Bivolt",
@@ -2539,9 +2539,9 @@
       ],
       "description": "Notebook Gamer Acer Nitro V15 com placa de vídeo dedicada RTX 4050, tela IPS de 165Hz e SSD NVMe de 512GB.",
       "images": [
-        "https://http2.mlstatic.com/D_NQ_NP_2X_610679-MLA79349332342_092024-T.webp"
+        "assets/img/produtos/acer-anv15-52-57mc-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_610679-MLA79349332342_092024-T.webp",
+      "image": "assets/img/produtos/acer-anv15-52-57mc-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330475+00:00",
       "voltage": "Bivolt",
@@ -2657,9 +2657,9 @@
       ],
       "description": "Notebook Lenovo LOQ com processador série HX, placa RTX 3050 e 512GB SSD para jogos e edição.",
       "images": [
-        "https://http2.mlstatic.com/D_NQ_NP_2X_610679-MLA79349332342_092024-T.webp"
+        "assets/img/produtos/lenovo-loq-15irx9-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_NQ_NP_2X_610679-MLA79349332342_092024-T.webp",
+      "image": "assets/img/produtos/lenovo-loq-15irx9-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330477+00:00",
       "voltage": "Bivolt",
@@ -2775,9 +2775,9 @@
       ],
       "description": "Lavadora Electrolux 15kg Essential Care com cesto inox e tecnologia Jet&Clean que dilui até 100% do sabão.",
       "images": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_711535-MLA98006687169_112025-T.webp"
+        "assets/img/produtos/electrolux-led15-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_711535-MLA98006687169_112025-T.webp",
+      "image": "assets/img/produtos/electrolux-led15-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330478+00:00",
       "voltage": "110V ou 220V",
@@ -2893,9 +2893,9 @@
       ],
       "description": "Lava e Seca Samsung Digital Inverter de 11kg com higienização a vapor e baixo consumo de energia.",
       "images": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_711535-MLA98006687169_112025-T.webp"
+        "assets/img/produtos/samsung-wd11m-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_711535-MLA98006687169_112025-T.webp",
+      "image": "assets/img/produtos/samsung-wd11m-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330480+00:00",
       "voltage": "110V ou 220V",
@@ -3011,9 +3011,9 @@
       ],
       "description": "Lavadora Brastemp 14kg compacta por fora e espaçosa por dentro, ideal para lavar edredons com eficiência.",
       "images": [
-        "https://http2.mlstatic.com/D_Q_NP_2X_711535-MLA98006687169_112025-T.webp"
+        "assets/img/produtos/brastemp-bwf14ab-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_711535-MLA98006687169_112025-T.webp",
+      "image": "assets/img/produtos/brastemp-bwf14ab-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330481+00:00",
       "voltage": "110V ou 220V",
@@ -3129,9 +3129,9 @@
       ],
       "description": "Ar-condicionado Split Inverter Midea 12.000 BTUs com gás R-32 e alta economia de energia.",
       "images": [
-        "https://http2.mlstatic.com/D_NQ_NP_647958-MLA71589103920_092023-B.webp"
+        "assets/img/produtos/midea-38tbvca12m5-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_NQ_NP_647958-MLA71589103920_092023-B.webp",
+      "image": "assets/img/produtos/midea-38tbvca12m5-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330483+00:00",
       "voltage": "220V",
@@ -3247,9 +3247,9 @@
       ],
       "description": "Ar-condicionado LG Dual Inverter Voice 12.000 BTUs 127V com resfriamento rápido e baixíssimo nível de ruído.",
       "images": [
-        "https://http2.mlstatic.com/D_NQ_NP_647958-MLA71589103920_092023-B.webp"
+        "assets/img/produtos/lg-dual-inverter-voice-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_NQ_NP_647958-MLA71589103920_092023-B.webp",
+      "image": "assets/img/produtos/lg-dual-inverter-voice-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330485+00:00",
       "voltage": "127V",
@@ -3365,9 +3365,9 @@
       ],
       "description": "Ar-condicionado Split Inverter Midea 9.000 BTUs ideal para quartos e escritórios até 15 m².",
       "images": [
-        "https://http2.mlstatic.com/D_NQ_NP_647958-MLA71589103920_092023-B.webp"
+        "assets/img/produtos/midea-airvolution-lite-9k-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_NQ_NP_647958-MLA71589103920_092023-B.webp",
+      "image": "assets/img/produtos/midea-airvolution-lite-9k-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330486+00:00",
       "voltage": "220V",
@@ -3483,9 +3483,9 @@
       ],
       "description": "Soundbar LG S40T com 300W RMS e subwoofer sem fio para transformar o áudio da sua Smart TV.",
       "images": [
-        "https://http2.mlstatic.com/D_NQ_NP_649470-MLU75076320513_032024-F.jpg"
+        "assets/img/produtos/lg-s40t-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_NQ_NP_649470-MLU75076320513_032024-F.jpg",
+      "image": "assets/img/produtos/lg-s40t-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330487+00:00",
       "voltage": "Bivolt",
@@ -3601,9 +3601,9 @@
       ],
       "description": "Soundbar JBL Cinema SB180 2.1 canais com graves profundos de subwoofer sem fio e conexão HDMI ARC.",
       "images": [
-        "https://http2.mlstatic.com/D_NQ_NP_649470-MLU75076320513_032024-F.jpg"
+        "assets/img/produtos/jbl-cinema-sb180-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_NQ_NP_649470-MLU75076320513_032024-F.jpg",
+      "image": "assets/img/produtos/jbl-cinema-sb180-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330489+00:00",
       "voltage": "Bivolt",
@@ -3719,9 +3719,9 @@
       ],
       "description": "Soundbar TCL S55H 2.1 canais com 220W RMS, subwoofer sem fio e som envolvente para filmes e jogos.",
       "images": [
-        "https://http2.mlstatic.com/D_NQ_NP_649470-MLU75076320513_032024-F.jpg"
+        "assets/img/produtos/tcl-s55h-1.jpg"
       ],
-      "image": "https://http2.mlstatic.com/D_NQ_NP_649470-MLU75076320513_032024-F.jpg",
+      "image": "assets/img/produtos/tcl-s55h-1.jpg",
       "available": true,
       "updated_at": "2026-12-08T09:39:32.330490+00:00",
       "voltage": "Bivolt",
