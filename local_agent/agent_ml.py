@@ -27,6 +27,26 @@ PROFILE_DIR = Path(__file__).resolve().parent / "ml_profile"
 
 ML_LINKBUILDER_URL = "https://www.mercadolivre.com.br/afiliados/linkbuilder"
 
+def launch_real_browser(pw, headless: bool):
+    """Abre o Chrome ou Edge real instalado no Windows para evitar bloqueio de 'navegador não seguro'."""
+    common_kwargs = {
+        "user_data_dir": str(PROFILE_DIR),
+        "headless": headless,
+        "viewport": None,
+        "ignore_default_args": ["--enable-automation"],
+        "args": ["--disable-blink-features=AutomationControlled", "--start-maximized"],
+    }
+    for channel in ("chrome", "msedge", None):
+        try:
+            kwargs = {**common_kwargs, **({"channel": channel} if channel else {})}
+            ctx = pw.chromium.launch_persistent_context(**kwargs)
+            ctx.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined});")
+            return ctx
+        except Exception:
+            continue
+    raise RuntimeError("Nao foi possivel iniciar Chrome, Edge ou Chromium.")
+
+
 
 def parse_brl_price(text: str) -> float | None:
     if not text:
@@ -173,7 +193,7 @@ def discover_new_products(page, config: dict, existing_urls: set[str], max_new_p
 def run_setup():
     PROFILE_DIR.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
-        ctx = p.chromium.launch_persistent_context(str(PROFILE_DIR), headless=False)
+        ctx = launch_real_browser(p, headless=False)
         page = ctx.new_page()
         page.goto(ML_LINKBUILDER_URL)
         print("\n=== CONFIGURAÇÃO INICIAL ===")
@@ -191,7 +211,7 @@ def run_daily(headless: bool = True):
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
     with sync_playwright() as p:
-        ctx = p.chromium.launch_persistent_context(str(PROFILE_DIR), headless=headless)
+        ctx = launch_real_browser(p, headless=headless)
         page = ctx.new_page()
 
         existing_urls = set()
