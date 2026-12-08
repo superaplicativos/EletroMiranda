@@ -10,5 +10,13 @@ node_modules/
 *.swp
 *.swo
 
-# Build temporário
+# Build temporario
 /tmp/
+
+# Agente local: sessao do Mercado Livre e arquivos da maquina (NUNCA subir)
+local_agent/ml_profile/
+local_agent/python_path.txt
+logs/
+__pycache__/
+*.pyc
+*.tmp

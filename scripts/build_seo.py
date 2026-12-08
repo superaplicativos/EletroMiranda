@@ -495,6 +495,22 @@ def build_sitemaps(urls: list[str], site_url: str) -> None:
     )
 
 
+def prune_stale_pages(catalog: dict, posts: list[dict]) -> None:
+    """Remove paginas estaticas de produtos que sairam do catalogo publicado
+    (preco nao confirmado ou link invalido) e de posts removidos, para nunca
+    deixar preco antigo no ar. comparar/ e melhores/ sao regerados do zero."""
+    import shutil
+    ids = {p["id"] for p in catalog.get("products", [])}
+    slugs = {p["slug"] for p in posts}
+    for base, keep in (("produto", ids), ("blog", slugs), ("comparar", set()), ("melhores", set())):
+        d = ROOT / base
+        if not d.is_dir():
+            continue
+        for sub in d.iterdir():
+            if sub.is_dir() and sub.name not in keep:
+                shutil.rmtree(sub, ignore_errors=True)
+
+
 def main():
     config = json.loads((DATA_DIR / "config.json").read_text(encoding="utf-8"))
     catalog = json.loads((DATA_DIR / "catalog.json").read_text(encoding="utf-8"))
@@ -502,6 +518,7 @@ def main():
     cities = json.loads((DATA_DIR / "cities.json").read_text(encoding="utf-8"))
     posts = json.loads((DATA_DIR / "blog_posts.json").read_text(encoding="utf-8"))
 
+    prune_stale_pages(catalog, posts)
     site_url = config["site_url"].rstrip("/")
     urls = [f"{site_url}/", f"{site_url}/catalogo.html", f"{site_url}/sobre.html"]
     urls.append(build_coupons(coupons, site_url))

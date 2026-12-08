@@ -1,15 +1,17 @@
-name: Sincronizar Mercado Livre e Atualizar SEO
+name: Reconstruir paginas SEO (manual)
+
+# Precos e links de afiliado agora sao atualizados SOMENTE pelo agente local
+# no PC (local_agent/agent_ml.py), que le os anuncios reais e gera meli.la.
+# Este workflow nao roda mais sozinho: so quando acionado manualmente.
 
 on:
-  schedule:
-    - cron: "0 6 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  sync-and-build:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -17,20 +19,11 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
-      - name: Sincronizar catálogo e preços do Mercado Livre
-        env:
-          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
-          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
-          ML_MATT_WORD: ${{ secrets.ML_MATT_WORD }}
-          ML_MATT_TOOL: ${{ secrets.ML_MATT_TOOL }}
-        run: python scripts/sync_ml.py
-      - name: Gerar novos conteúdos diários (Blog SEO/AEO/GEO)
-        run: python scripts/generate_daily_blog.py
-      - name: Gerar páginas dinâmicas, comparativos, guias 2026 e Sitemap
+      - name: Gerar paginas, comparativos, guias e sitemap a partir do catalogo verificado
         run: python scripts/build_seo.py
-      - name: Publicar alterações no GitHub
+      - name: Publicar
         run: |
           git config user.name "Eletro Miranda Bot"
           git config user.email "bot@eletromiranda.local"
-          git add data/ produto/ ofertas/ melhores/ comparar/ blog/ *.html sitemap*.xml
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualização automática diária: preços, blog e SEO" && git push)
+          git add -A produto/ ofertas/ melhores/ comparar/ blog/ *.html sitemap*.xml
+          git diff --staged --quiet || (git commit -m "Rebuild manual das paginas SEO" && git push)

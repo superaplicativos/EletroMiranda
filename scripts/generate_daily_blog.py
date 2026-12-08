@@ -13,6 +13,10 @@ CATALOG_PATH = DATA_DIR / "catalog.json"
 BLOG_PATH = DATA_DIR / "blog_posts.json"
 
 
+def brl(v: float) -> str:
+    return "R$ " + f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
 def main():
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     posts = json.loads(BLOG_PATH.read_text(encoding="utf-8")) if BLOG_PATH.exists() else []
@@ -34,7 +38,7 @@ def main():
             "pillar": "Ofertas e Quedas Reais",
             "published_at": today,
             "image": prod.get("image", "assets/img/logo-eletromiranda.png"),
-            "aeo_answer": f"O modelo {prod['title']} ({prod.get('voltage', 'Bivolt')}) caiu {prod['drop_vs_avg_pct']}% frente à média dos últimos 30 dias no Mercado Livre, saindo por R$ {prod['price']:,.2f} com compra verificada e garantia oficial.",
+            "aeo_answer": f"O modelo {prod['title']} ({prod.get('voltage') or 'voltagem conforme anúncio'}) caiu {prod['drop_vs_avg_pct']}% frente à média dos últimos 30 dias no Mercado Livre, saindo por {brl(prod['price'])} no anúncio conferido em {today}.",
             "featured_product_ids": [prod["id"]],
         })
         existing_slugs.add(slug)
