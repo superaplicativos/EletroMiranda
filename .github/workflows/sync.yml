@@ -24,11 +24,13 @@ jobs:
           ML_MATT_WORD: ${{ secrets.ML_MATT_WORD }}
           ML_MATT_TOOL: ${{ secrets.ML_MATT_TOOL }}
         run: python scripts/sync_ml.py
-      - name: Gerar páginas SEO, Cupons, Cidades e Sitemap
+      - name: Gerar novos conteúdos diários (Blog SEO/AEO/GEO)
+        run: python scripts/generate_daily_blog.py
+      - name: Gerar páginas dinâmicas, comparativos, guias 2026 e Sitemap
         run: python scripts/build_seo.py
       - name: Publicar alterações no GitHub
         run: |
           git config user.name "Eletro Miranda Bot"
           git config user.email "bot@eletromiranda.local"
-          git add data/ produto/ ofertas/ cupons.html cidades.html sitemap*.xml
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualização automática diária de preços, cupons e SEO" && git push)
+          git add data/ produto/ ofertas/ melhores/ comparar/ blog/ *.html sitemap*.xml
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualização automática diária: preços, blog e SEO" && git push)

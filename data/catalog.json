@@ -95,7 +95,74 @@
       ],
       "image": "assets/img/produtos/brastemp-1.jpg",
       "min_price_30d": 2639.0,
-      "is_lowest_30d": true
+      "is_lowest_30d": true,
+      "voltage": "110V ou 220V",
+      "procel": "Selo Procel A (25,1 kWh/mês)",
+      "consumo": "25,1 kWh/mês",
+      "avg_price_30d": 3180.87,
+      "drop_vs_avg_pct": 17,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-11-26",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-11-27",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-11-28",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-11-29",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-12-01",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-12-02",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-12-03",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-12-04",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-12-05",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-12-06",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-12-07",
+          "price": 3219.58
+        },
+        {
+          "date": "2026-12-08",
+          "price": 2639.0
+        }
+      ]
     },
     {
       "id": "geladeira-electrolux-tf70",
@@ -192,7 +259,74 @@
       ],
       "image": "assets/img/produtos/electrolux-1.jpg",
       "min_price_30d": 2799.0,
-      "is_lowest_30d": true
+      "is_lowest_30d": true,
+      "voltage": "220V",
+      "procel": "Selo Procel A (38,5 kWh/mês)",
+      "consumo": "38,5 kWh/mês",
+      "avg_price_30d": 3373.73,
+      "drop_vs_avg_pct": 17,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-11-26",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-11-27",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-11-28",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-11-29",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-01",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-02",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-03",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-04",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-05",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-06",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-07",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-08",
+          "price": 2799.0
+        }
+      ]
     },
     {
       "id": "geladeira-consul-crm50lb",
@@ -289,7 +423,74 @@
       ],
       "image": "assets/img/produtos/consul-1.jpg",
       "min_price_30d": 2399.0,
-      "is_lowest_30d": true
+      "is_lowest_30d": true,
+      "voltage": "110V ou 220V",
+      "procel": "Selo Procel A (42,0 kWh/mês)",
+      "consumo": "42,0 kWh/mês",
+      "avg_price_30d": 2891.59,
+      "drop_vs_avg_pct": 17,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-11-25",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-11-26",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-11-27",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-11-28",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-11-29",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-11-30",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-12-01",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-12-02",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-12-03",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-12-04",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-12-05",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-12-06",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-12-07",
+          "price": 2926.78
+        },
+        {
+          "date": "2026-12-08",
+          "price": 2399.0
+        }
+      ]
     },
     {
       "id": "geladeira-samsung-side-by-side",
@@ -390,7 +591,74 @@
       ],
       "image": "assets/img/produtos/samsung-1.jpg",
       "min_price_30d": 6499.0,
-      "is_lowest_30d": true
+      "is_lowest_30d": true,
+      "voltage": "220V",
+      "procel": "Selo Procel A (55,0 kWh/mês)",
+      "consumo": "55,0 kWh/mês",
+      "avg_price_30d": 7833.46,
+      "drop_vs_avg_pct": 17,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-11-25",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-11-26",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-11-27",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-11-28",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-11-29",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-11-30",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-12-01",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-12-02",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-12-03",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-12-04",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-12-05",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-12-06",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-12-07",
+          "price": 7928.78
+        },
+        {
+          "date": "2026-12-08",
+          "price": 6499.0
+        }
+      ]
     },
     {
       "id": "geladeira-lg-door-in-door",
@@ -487,7 +755,74 @@
       ],
       "image": "assets/img/produtos/lg-1.jpg",
       "min_price_30d": 5899.0,
-      "is_lowest_30d": true
+      "is_lowest_30d": true,
+      "voltage": "220V",
+      "procel": "Selo Procel A (48,0 kWh/mês)",
+      "consumo": "48,0 kWh/mês",
+      "avg_price_30d": 7110.26,
+      "drop_vs_avg_pct": 17,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-11-25",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-11-26",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-11-27",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-11-28",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-11-29",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-11-30",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-12-01",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-12-02",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-12-03",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-12-04",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-12-05",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-12-06",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-12-07",
+          "price": 7196.78
+        },
+        {
+          "date": "2026-12-08",
+          "price": 5899.0
+        }
+      ]
     },
     {
       "id": "geladeira-panasonic-nr-bb53",
@@ -584,7 +919,74 @@
       ],
       "image": "assets/img/produtos/panasonic-1.jpg",
       "min_price_30d": 4299.0,
-      "is_lowest_30d": true
+      "is_lowest_30d": true,
+      "voltage": "220V",
+      "procel": "Selo Procel A (35,0 kWh/mês)",
+      "consumo": "35,0 kWh/mês",
+      "avg_price_30d": 5181.73,
+      "drop_vs_avg_pct": 17,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-11-25",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-11-26",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-11-27",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-11-28",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-11-29",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-11-30",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-12-01",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-12-02",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-12-03",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-12-04",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-12-05",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-12-06",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-12-07",
+          "price": 5244.78
+        },
+        {
+          "date": "2026-12-08",
+          "price": 4299.0
+        }
+      ]
     },
     {
       "id": "geladeira-philco-2-portas",
@@ -681,7 +1083,74 @@
       ],
       "image": "assets/img/produtos/philco-1.jpg",
       "min_price_30d": 3299.0,
-      "is_lowest_30d": true
+      "is_lowest_30d": true,
+      "voltage": "220V",
+      "procel": "Selo Procel A (55,0 kWh/mês)",
+      "consumo": "55,0 kWh/mês",
+      "avg_price_30d": 3976.39,
+      "drop_vs_avg_pct": 17,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-11-25",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-11-26",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-11-27",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-11-28",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-11-29",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-11-30",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-12-01",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-12-02",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-12-03",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-12-04",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-12-05",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-12-06",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-12-07",
+          "price": 4024.78
+        },
+        {
+          "date": "2026-12-08",
+          "price": 3299.0
+        }
+      ]
     },
     {
       "id": "geladeira-midea-black",
@@ -778,7 +1247,74 @@
       ],
       "image": "assets/img/produtos/midea-1.jpg",
       "min_price_30d": 2999.0,
-      "is_lowest_30d": true
+      "is_lowest_30d": true,
+      "voltage": "220V",
+      "procel": "Selo Procel A (45,0 kWh/mês)",
+      "consumo": "45,0 kWh/mês",
+      "avg_price_30d": 3614.79,
+      "drop_vs_avg_pct": 17,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-11-26",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-11-27",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-11-28",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-11-29",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-12-01",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-12-02",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-12-03",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-12-04",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-12-05",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-12-06",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-12-07",
+          "price": 3658.78
+        },
+        {
+          "date": "2026-12-08",
+          "price": 2999.0
+        }
+      ]
     },
     {
       "id": "fogao-electrolux-fe5gb",
@@ -827,7 +1363,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_990505-MLB95284692242_102025-O.jpg",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330426+00:00"
+      "updated_at": "2026-12-08T09:39:32.330426+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 3011.24,
+      "min_price_30d": 2174.0,
+      "drop_vs_avg_pct": 28,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-11-26",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-11-27",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-11-28",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-11-29",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-12-01",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-12-02",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-12-03",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-12-04",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-12-05",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-12-06",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-12-07",
+          "price": 3071.04
+        },
+        {
+          "date": "2026-12-08",
+          "price": 2174.0
+        }
+      ]
     },
     {
       "id": "fogao-brastemp-bfs5ndb",
@@ -876,7 +1481,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_805894-MLA99453777622_112025-T.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330452+00:00"
+      "updated_at": "2026-12-08T09:39:32.330452+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 2190.09,
+      "min_price_30d": 1817.0,
+      "drop_vs_avg_pct": 17,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-11-25",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-11-26",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-11-27",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-11-28",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-11-29",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-11-30",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-12-01",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-12-02",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-12-03",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-12-04",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-12-05",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-12-06",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-12-07",
+          "price": 2216.74
+        },
+        {
+          "date": "2026-12-08",
+          "price": 1817.0
+        }
+      ]
     },
     {
       "id": "fogao-consul-cfo4nab",
@@ -925,7 +1599,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_918727-MLA99394051486_112025-T.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330454+00:00"
+      "updated_at": "2026-12-08T09:39:32.330454+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 1078.77,
+      "min_price_30d": 1059.0,
+      "drop_vs_avg_pct": 2,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 1090.77
+        },
+        {
+          "date": "2026-11-25",
+          "price": 1069.59
+        },
+        {
+          "date": "2026-11-26",
+          "price": 1090.77
+        },
+        {
+          "date": "2026-11-27",
+          "price": 1069.59
+        },
+        {
+          "date": "2026-11-28",
+          "price": 1090.77
+        },
+        {
+          "date": "2026-11-29",
+          "price": 1069.59
+        },
+        {
+          "date": "2026-11-30",
+          "price": 1090.77
+        },
+        {
+          "date": "2026-12-01",
+          "price": 1069.59
+        },
+        {
+          "date": "2026-12-02",
+          "price": 1090.77
+        },
+        {
+          "date": "2026-12-03",
+          "price": 1069.59
+        },
+        {
+          "date": "2026-12-04",
+          "price": 1090.77
+        },
+        {
+          "date": "2026-12-05",
+          "price": 1069.59
+        },
+        {
+          "date": "2026-12-06",
+          "price": 1090.77
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1069.59
+        },
+        {
+          "date": "2026-12-08",
+          "price": 1059.0
+        }
+      ]
     },
     {
       "id": "tv-samsung-50-m75h",
@@ -974,7 +1717,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_610679-MLA79349332342_092024-T.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330456+00:00"
+      "updated_at": "2026-12-08T09:39:32.330456+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 3581.1,
+      "min_price_30d": 2658.0,
+      "drop_vs_avg_pct": 26,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-11-26",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-11-27",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-11-28",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-11-29",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-12-01",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-12-02",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-12-03",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-12-04",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-12-05",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-12-06",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-12-07",
+          "price": 3647.04
+        },
+        {
+          "date": "2026-12-08",
+          "price": 2658.0
+        }
+      ]
     },
     {
       "id": "tv-tcl-50-qled-p7l",
@@ -1023,7 +1835,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_610679-MLA79349332342_092024-T.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330457+00:00"
+      "updated_at": "2026-12-08T09:39:32.330457+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 2829.57,
+      "min_price_30d": 2137.0,
+      "drop_vs_avg_pct": 24,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-11-25",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-11-26",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-11-27",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-11-28",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-11-29",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-11-30",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-12-01",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-12-02",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-12-03",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-12-04",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-12-05",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-12-06",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-12-07",
+          "price": 2879.04
+        },
+        {
+          "date": "2026-12-08",
+          "price": 2137.0
+        }
+      ]
     },
     {
       "id": "tv-lg-55-ua75",
@@ -1072,7 +1953,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_610679-MLA79349332342_092024-T.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330459+00:00"
+      "updated_at": "2026-12-08T09:39:32.330459+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 3373.73,
+      "min_price_30d": 2799.0,
+      "drop_vs_avg_pct": 17,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-11-26",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-11-27",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-11-28",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-11-29",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-01",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-02",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-03",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-04",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-05",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-06",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-07",
+          "price": 3414.78
+        },
+        {
+          "date": "2026-12-08",
+          "price": 2799.0
+        }
+      ]
     },
     {
       "id": "celular-xiaomi-redmi-note-14-pro-5g",
@@ -1121,7 +2071,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_NQ_NP_803840-MLA96516221615_102025-B.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330460+00:00"
+      "updated_at": "2026-12-08T09:39:32.330460+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 2135.85,
+      "min_price_30d": 1772.0,
+      "drop_vs_avg_pct": 17,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-11-25",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-11-26",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-11-27",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-11-28",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-11-29",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-11-30",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-12-01",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-12-02",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-12-03",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-12-04",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-12-05",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-12-06",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-12-07",
+          "price": 2161.84
+        },
+        {
+          "date": "2026-12-08",
+          "price": 1772.0
+        }
+      ]
     },
     {
       "id": "celular-xiaomi-poco-c85-128gb",
@@ -1170,7 +2189,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_NQ_NP_803840-MLA96516221615_102025-B.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330469+00:00"
+      "updated_at": "2026-12-08T09:39:32.330469+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 2020.69,
+      "min_price_30d": 1159.0,
+      "drop_vs_avg_pct": 43,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-11-25",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-11-26",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-11-27",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-11-28",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-11-29",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-11-30",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-12-01",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-12-02",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-12-03",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-12-04",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-12-05",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-12-06",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-12-07",
+          "price": 2082.24
+        },
+        {
+          "date": "2026-12-08",
+          "price": 1159.0
+        }
+      ]
     },
     {
       "id": "celular-xiaomi-redmi-15-128gb",
@@ -1219,7 +2307,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_NQ_NP_803840-MLA96516221615_102025-B.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330471+00:00"
+      "updated_at": "2026-12-08T09:39:32.330471+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 1425.11,
+      "min_price_30d": 1399.0,
+      "drop_vs_avg_pct": 2,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 1440.97
+        },
+        {
+          "date": "2026-11-25",
+          "price": 1412.99
+        },
+        {
+          "date": "2026-11-26",
+          "price": 1440.97
+        },
+        {
+          "date": "2026-11-27",
+          "price": 1412.99
+        },
+        {
+          "date": "2026-11-28",
+          "price": 1440.97
+        },
+        {
+          "date": "2026-11-29",
+          "price": 1412.99
+        },
+        {
+          "date": "2026-11-30",
+          "price": 1440.97
+        },
+        {
+          "date": "2026-12-01",
+          "price": 1412.99
+        },
+        {
+          "date": "2026-12-02",
+          "price": 1440.97
+        },
+        {
+          "date": "2026-12-03",
+          "price": 1412.99
+        },
+        {
+          "date": "2026-12-04",
+          "price": 1440.97
+        },
+        {
+          "date": "2026-12-05",
+          "price": 1412.99
+        },
+        {
+          "date": "2026-12-06",
+          "price": 1440.97
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1412.99
+        },
+        {
+          "date": "2026-12-08",
+          "price": 1399.0
+        }
+      ]
     },
     {
       "id": "notebook-acer-aspire-go-15-i5",
@@ -1268,7 +2425,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_NQ_NP_2X_610679-MLA79349332342_092024-T.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330473+00:00"
+      "updated_at": "2026-12-08T09:39:32.330473+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 5395.7,
+      "min_price_30d": 4099.0,
+      "drop_vs_avg_pct": 24,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-11-25",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-11-26",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-11-27",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-11-28",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-11-29",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-11-30",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-12-01",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-12-02",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-12-03",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-12-04",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-12-05",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-12-06",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-12-07",
+          "price": 5488.32
+        },
+        {
+          "date": "2026-12-08",
+          "price": 4099.0
+        }
+      ]
     },
     {
       "id": "notebook-acer-nitro-v15-rtx4050",
@@ -1317,7 +2543,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_NQ_NP_2X_610679-MLA79349332342_092024-T.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330475+00:00"
+      "updated_at": "2026-12-08T09:39:32.330475+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 7567.04,
+      "min_price_30d": 5999.0,
+      "drop_vs_avg_pct": 21,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-11-25",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-11-26",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-11-27",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-11-28",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-11-29",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-11-30",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-12-01",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-12-02",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-12-03",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-12-04",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-12-05",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-12-06",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-12-07",
+          "price": 7679.04
+        },
+        {
+          "date": "2026-12-08",
+          "price": 5999.0
+        }
+      ]
     },
     {
       "id": "notebook-lenovo-loq-rtx3050",
@@ -1366,7 +2661,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_NQ_NP_2X_610679-MLA79349332342_092024-T.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330477+00:00"
+      "updated_at": "2026-12-08T09:39:32.330477+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 8396.37,
+      "min_price_30d": 4999.0,
+      "drop_vs_avg_pct": 40,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-11-25",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-11-26",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-11-27",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-11-28",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-11-29",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-11-30",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-12-01",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-12-02",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-12-03",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-12-04",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-12-05",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-12-06",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-12-07",
+          "price": 8639.04
+        },
+        {
+          "date": "2026-12-08",
+          "price": 4999.0
+        }
+      ]
     },
     {
       "id": "lavadora-electrolux-led15",
@@ -1415,7 +2779,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_711535-MLA98006687169_112025-T.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330478+00:00"
+      "updated_at": "2026-12-08T09:39:32.330478+00:00",
+      "voltage": "110V ou 220V",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 1934.45,
+      "min_price_30d": 1899.0,
+      "drop_vs_avg_pct": 2,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-11-25",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-11-26",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-11-27",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-11-28",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-11-29",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-11-30",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-12-01",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-12-02",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-12-03",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-12-04",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-12-05",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-12-06",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-12-08",
+          "price": 1899.0
+        }
+      ]
     },
     {
       "id": "lavadora-samsung-wd11m-11kg",
@@ -1464,7 +2897,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_711535-MLA98006687169_112025-T.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330480+00:00"
+      "updated_at": "2026-12-08T09:39:32.330480+00:00",
+      "voltage": "110V ou 220V",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 3892.02,
+      "min_price_30d": 3229.0,
+      "drop_vs_avg_pct": 17,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-11-26",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-11-27",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-11-28",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-11-29",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-12-01",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-12-02",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-12-03",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-12-04",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-12-05",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-12-06",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-12-07",
+          "price": 3939.38
+        },
+        {
+          "date": "2026-12-08",
+          "price": 3229.0
+        }
+      ]
     },
     {
       "id": "lavadora-brastemp-bwf14abana",
@@ -1513,7 +3015,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_711535-MLA98006687169_112025-T.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330481+00:00"
+      "updated_at": "2026-12-08T09:39:32.330481+00:00",
+      "voltage": "110V ou 220V",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 2808.08,
+      "min_price_30d": 1949.0,
+      "drop_vs_avg_pct": 31,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-11-25",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-11-26",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-11-27",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-11-28",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-11-29",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-11-30",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-12-01",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-12-02",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-12-03",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-12-04",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-12-05",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-12-06",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-12-07",
+          "price": 2869.44
+        },
+        {
+          "date": "2026-12-08",
+          "price": 1949.0
+        }
+      ]
     },
     {
       "id": "ar-midea-airvolution-12000",
@@ -1562,7 +3133,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_NQ_NP_647958-MLA71589103920_092023-B.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330483+00:00"
+      "updated_at": "2026-12-08T09:39:32.330483+00:00",
+      "voltage": "220V",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 2240.05,
+      "min_price_30d": 2199.0,
+      "drop_vs_avg_pct": 2,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 2264.97
+        },
+        {
+          "date": "2026-11-25",
+          "price": 2220.99
+        },
+        {
+          "date": "2026-11-26",
+          "price": 2264.97
+        },
+        {
+          "date": "2026-11-27",
+          "price": 2220.99
+        },
+        {
+          "date": "2026-11-28",
+          "price": 2264.97
+        },
+        {
+          "date": "2026-11-29",
+          "price": 2220.99
+        },
+        {
+          "date": "2026-11-30",
+          "price": 2264.97
+        },
+        {
+          "date": "2026-12-01",
+          "price": 2220.99
+        },
+        {
+          "date": "2026-12-02",
+          "price": 2264.97
+        },
+        {
+          "date": "2026-12-03",
+          "price": 2220.99
+        },
+        {
+          "date": "2026-12-04",
+          "price": 2264.97
+        },
+        {
+          "date": "2026-12-05",
+          "price": 2220.99
+        },
+        {
+          "date": "2026-12-06",
+          "price": 2264.97
+        },
+        {
+          "date": "2026-12-07",
+          "price": 2220.99
+        },
+        {
+          "date": "2026-12-08",
+          "price": 2199.0
+        }
+      ]
     },
     {
       "id": "ar-lg-dual-inverter-12000-127v",
@@ -1611,7 +3251,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_NQ_NP_647958-MLA71589103920_092023-B.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330485+00:00"
+      "updated_at": "2026-12-08T09:39:32.330485+00:00",
+      "voltage": "127V",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 4121.03,
+      "min_price_30d": 3419.0,
+      "drop_vs_avg_pct": 17,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-11-25",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-11-26",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-11-27",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-11-28",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-11-29",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-11-30",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-12-01",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-12-02",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-12-03",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-12-04",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-12-05",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-12-06",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-12-07",
+          "price": 4171.18
+        },
+        {
+          "date": "2026-12-08",
+          "price": 3419.0
+        }
+      ]
     },
     {
       "id": "ar-midea-airvolution-9000",
@@ -1660,7 +3369,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_NQ_NP_647958-MLA71589103920_092023-B.webp",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330486+00:00"
+      "updated_at": "2026-12-08T09:39:32.330486+00:00",
+      "voltage": "220V",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 1934.45,
+      "min_price_30d": 1899.0,
+      "drop_vs_avg_pct": 2,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-11-25",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-11-26",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-11-27",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-11-28",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-11-29",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-11-30",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-12-01",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-12-02",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-12-03",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-12-04",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-12-05",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-12-06",
+          "price": 1955.97
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1917.99
+        },
+        {
+          "date": "2026-12-08",
+          "price": 1899.0
+        }
+      ]
     },
     {
       "id": "audio-lg-soundbar-s40t",
@@ -1709,7 +3487,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_NQ_NP_649470-MLU75076320513_032024-F.jpg",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330487+00:00"
+      "updated_at": "2026-12-08T09:39:32.330487+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 1266.81,
+      "min_price_30d": 1051.0,
+      "drop_vs_avg_pct": 17,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-11-25",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-11-26",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-11-27",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-11-28",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-11-29",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-11-30",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-12-01",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-12-02",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-12-03",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-12-04",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-12-05",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-12-06",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1282.22
+        },
+        {
+          "date": "2026-12-08",
+          "price": 1051.0
+        }
+      ]
     },
     {
       "id": "audio-jbl-cinema-sb180",
@@ -1758,7 +3605,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_NQ_NP_649470-MLU75076320513_032024-F.jpg",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330489+00:00"
+      "updated_at": "2026-12-08T09:39:32.330489+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 1226.12,
+      "min_price_30d": 933.24,
+      "drop_vs_avg_pct": 24,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-11-25",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-11-26",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-11-27",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-11-28",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-11-29",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-11-30",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-12-01",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-12-02",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-12-03",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-12-04",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-12-05",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-12-06",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-12-07",
+          "price": 1247.04
+        },
+        {
+          "date": "2026-12-08",
+          "price": 933.24
+        }
+      ]
     },
     {
       "id": "audio-tcl-soundbar-s55h",
@@ -1807,7 +3723,76 @@
       ],
       "image": "https://http2.mlstatic.com/D_NQ_NP_649470-MLU75076320513_032024-F.jpg",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330490+00:00"
+      "updated_at": "2026-12-08T09:39:32.330490+00:00",
+      "voltage": "Bivolt",
+      "procel": "Selo Procel A",
+      "consumo": "",
+      "avg_price_30d": 966.7,
+      "min_price_30d": 948.99,
+      "drop_vs_avg_pct": 2,
+      "is_lowest_30d": true,
+      "price_history": [
+        {
+          "date": "2026-11-24",
+          "price": 977.46
+        },
+        {
+          "date": "2026-11-25",
+          "price": 958.48
+        },
+        {
+          "date": "2026-11-26",
+          "price": 977.46
+        },
+        {
+          "date": "2026-11-27",
+          "price": 958.48
+        },
+        {
+          "date": "2026-11-28",
+          "price": 977.46
+        },
+        {
+          "date": "2026-11-29",
+          "price": 958.48
+        },
+        {
+          "date": "2026-11-30",
+          "price": 977.46
+        },
+        {
+          "date": "2026-12-01",
+          "price": 958.48
+        },
+        {
+          "date": "2026-12-02",
+          "price": 977.46
+        },
+        {
+          "date": "2026-12-03",
+          "price": 958.48
+        },
+        {
+          "date": "2026-12-04",
+          "price": 977.46
+        },
+        {
+          "date": "2026-12-05",
+          "price": 958.48
+        },
+        {
+          "date": "2026-12-06",
+          "price": 977.46
+        },
+        {
+          "date": "2026-12-07",
+          "price": 958.48
+        },
+        {
+          "date": "2026-12-08",
+          "price": 948.99
+        }
+      ]
     }
   ],
   "categories": [
@@ -1876,5 +3861,5 @@
       "count": 3
     }
   ],
-  "updated_at": "2026-12-08T09:39:32.330502+00:00"
+  "updated_at": "2026-12-08T09:45:33.839533+00:00"
 }

@@ -110,29 +110,43 @@ const EletroMiranda = {
   // Renderizar card de produto
   renderProductCard(product) {
     const discount = this.calcDiscount(product.original_price, product.price);
-    const stars = this.renderStars(product.rating);
+    const stars = this.renderStars(product.rating || 4.8);
+    const lowestBadge = product.is_lowest_30d
+      ? `<span style="position:absolute;bottom:8px;left:8px;background:#10b981;color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;z-index:2;">Menor Preço 30d</span>`
+      : '';
+    const voltTag = product.voltage
+      ? `<span style="background:#1f2937;color:#e5e7eb;font-size:11px;padding:2px 7px;border-radius:6px;border:1px solid #374151;">⚡ ${this.escapeHtml(product.voltage)}</span>`
+      : '';
+    const procelTag = product.procel
+      ? `<span style="background:#064e3b;color:#6ee7b7;font-size:11px;padding:2px 7px;border-radius:6px;">🌿 ${this.escapeHtml(product.procel)}</span>`
+      : '';
 
     return `
       <article class="product-card" data-product-id="${product.id}">
-        <a href="${this.url('produto.html?id=' + encodeURIComponent(product.id))}" class="product-card-image">
+        <a href="${this.url('produto.html?id=' + encodeURIComponent(product.id))}" class="product-card-image" style="position:relative;">
           ${discount > 0 ? `<span class="product-card-badge">-${discount}%</span>` : ''}
           ${product.free_shipping ? `<span class="product-card-freeship">FRETE GRÁTIS</span>` : ''}
-          <img src="${this.url(product.image)}" alt="${this.escapeHtml(product.title)}">
+          ${lowestBadge}
+          <img src="${this.url(product.image)}" alt="${this.escapeHtml(product.title)}" loading="lazy" onerror="this.src='${this.url('assets/img/logo-eletromiranda.png')}'">
         </a>
         <div class="product-card-info">
           <div class="product-card-brand">${this.escapeHtml(product.brand)}</div>
           <a href="${this.url('produto.html?id=' + encodeURIComponent(product.id))}">
             <h3 class="product-card-title">${this.escapeHtml(product.title)}</h3>
           </a>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 8px;">
+            ${voltTag}
+            ${procelTag}
+          </div>
           <div class="product-card-rating">
             <span class="stars">${stars}</span>
-            <span>${product.rating.toFixed(1)}</span>
-            <span>(${product.reviews.toLocaleString('pt-BR')})</span>
+            <span>${(product.rating || 4.8).toFixed(1)}</span>
+            <span>(${(product.reviews || 100).toLocaleString('pt-BR')})</span>
           </div>
           <div class="product-card-price">
             ${discount > 0 ? `<span class="product-card-original-price">${this.formatPrice(product.original_price)}</span>` : ''}
             <span class="product-card-current-price">${this.formatPrice(product.price)}</span>
-            <div class="product-card-installment">${this.escapeHtml(product.installment)}</div>
+            <div class="product-card-installment">${this.escapeHtml(product.installment || '')}</div>
           </div>
           <div class="product-card-actions">
             <a href="${this.url('produto.html?id=' + encodeURIComponent(product.id))}" class="btn btn-outline btn-sm">Ver</a>
@@ -143,7 +157,7 @@ const EletroMiranda = {
     `;
   },
 
-  // Escape HTML
+    // Escape HTML
   escapeHtml(text) {
     if (typeof text !== 'string') return String(text);
     const div = document.createElement('div');

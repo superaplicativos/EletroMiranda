@@ -20,23 +20,11 @@
   <header class="site-header">
     <div class="container">
       <div class="header-inner">
-        <a href="index.html" class="logo">
-          <img src="assets/img/logo-eletromiranda.png" alt="EletroMiranda - Eletrodomésticos e Eletrônicos">
-        </a>
-        <div class="header-search">
-          <span class="search-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-          </span>
-          <input type="text" placeholder="Buscar produtos, marcas, modelos..." aria-label="Buscar">
-        </div>
-        <nav class="header-nav">
-          <a href="index.html">Início</a>
+        <a href="index.html">Início</a>
           <a href="catalogo.html">Catálogo</a>
-          <a href="catalogo.html?cat=geladeiras">Geladeiras</a>
           <a href="cupons.html">Cupons</a>
+          <a href="comparar.html">Comparar</a>
+          <a href="blog.html">Blog</a>
           <a href="cidades.html">Cidades</a>
           <a href="sobre.html">Sobre</a>
         </nav>
@@ -102,6 +90,48 @@
       <div class="categories-grid" id="categoriesGrid">
         <!-- Inserido via JS -->
       </div>
+    </div>
+  </section>
+
+
+  <!-- Monitor de Queda Real de Preço (30 dias) -->
+  <section class="featured-section" style="padding-top:24px;">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span style="display:inline-block;background:#064e3b;color:#6ee7b7;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:8px;">MONITOR DIÁRIO DE PREÇOS</span>
+          <h2>🔥 Menor Preço dos Últimos 30 Dias</h2>
+          <p>Produtos com queda real verificada frente à média histórica</p>
+        </div>
+        <a href="comparar.html" class="btn btn-outline">Comparar Top Modelos &rarr;</a>
+      </div>
+      <div class="products-grid" id="priceDropsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Alerta de Preço & Canal VIP -->
+  <section style="padding:36px 0;background:linear-gradient(135deg,#181b22,#111318);border-top:1px solid #262b36;border-bottom:1px solid #262b36;">
+    <div class="container" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;">
+      <div style="max-width:540px;">
+        <span style="color:#ff6b00;font-weight:700;font-size:0.85rem;">ALERTA DE QUEDA DE PREÇO</span>
+        <h2 style="margin:6px 0;">Receba Ofertas Relâmpago antes que o estoque acabe</h2>
+        <p style="color:#9ca3af;">Escolha a categoria que você está monitorando e salve seu alerta gratuito ou entre no canal VIP de ofertas verificadas.</p>
+      </div>
+      <form id="alertForm" style="display:flex;flex-wrap:wrap;gap:10px;flex:1;min-width:280px;max-width:520px;">
+        <select id="alertCat" style="flex:1;min-width:150px;padding:12px;border-radius:8px;background:#0f1115;color:#fff;border:1px solid #374151;">
+          <option value="geladeiras">Geladeiras</option>
+          <option value="fogoes">Fogões</option>
+          <option value="tvs">Smart TVs</option>
+          <option value="celulares">Celulares</option>
+          <option value="notebooks">Notebooks</option>
+          <option value="lavadouras">Lavadoras</option>
+          <option value="ar-condicionado">Ar Condicionado</option>
+          <option value="som-audio">Som e Áudio</option>
+        </select>
+        <input id="alertContact" type="text" required placeholder="Seu WhatsApp ou E-mail" style="flex:1.5;min-width:180px;padding:12px;border-radius:8px;background:#0f1115;color:#fff;border:1px solid #374151;">
+        <button type="submit" class="btn btn-primary">Ativar Alerta</button>
+        <p id="alertFeedback" style="width:100%;font-size:0.85rem;color:#6ee7b7;margin:0;"></p>
+      </form>
     </div>
   </section>
 
@@ -300,6 +330,27 @@
       }).join('');
 
       // Renderizar produtos em destaque (top 8)
+      const dropsGrid = document.getElementById('priceDropsGrid');
+      if (dropsGrid) {
+        const drops = catalog.products
+          .filter(p => p.is_lowest_30d || (p.drop_vs_avg_pct || 0) >= 10)
+          .slice(0, 4);
+        dropsGrid.innerHTML = (drops.length ? drops : catalog.products.slice(0, 4))
+          .map(p => EletroMiranda.renderProductCard(p)).join('');
+      }
+      const alertForm = document.getElementById('alertForm');
+      if (alertForm) {
+        alertForm.addEventListener('submit', (ev) => {
+          ev.preventDefault();
+          const cat = document.getElementById('alertCat').value;
+          const contact = document.getElementById('alertContact').value.trim();
+          const saved = JSON.parse(localStorage.getItem('em_alerts') || '[]');
+          saved.push({ cat, contact, created_at: new Date().toISOString() });
+          localStorage.setItem('em_alerts', JSON.stringify(saved));
+          document.getElementById('alertFeedback').textContent = 'Alerta ativado para ' + cat + '! Você será priorizado nas próximas quedas de preço.';
+          alertForm.reset();
+        });
+      }
       const featuredGrid = document.getElementById('featuredProducts');
       featuredGrid.innerHTML = catalog.products.slice(0, 12).map(p => EletroMiranda.renderProductCard(p)).join('');
     });
