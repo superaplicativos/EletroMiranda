@@ -1745,33 +1745,52 @@ h6 { font-size: 1rem; }
 }
 
 
+
 /* ===== OVERRIDES TEMA CLARO VAREJO (MAGALU / CASAS BAHIA) ===== */
-.site-header .header-logo img,
-.site-header .logo img {
+.site-header {
+  background: linear-gradient(90deg, #003d99 0%, #0052cc 55%, #0066ff 100%) !important;
+  border-bottom: 4px solid #ffd100 !important;
+  box-shadow: 0 4px 14px rgba(0, 43, 127, 0.14) !important;
+}
+
+.site-header .logo img,
+.site-header .header-logo img {
+  height: 52px;
+  width: auto;
   background: #ffffff;
   padding: 4px 10px;
   border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+}
+
+.site-header .header-search input {
+  background: #ffffff !important;
+  color: #111827 !important;
+  border: 2px solid #ffffff !important;
+}
+
+.site-header .header-search input::placeholder {
+  color: #6b7280 !important;
 }
 
 .site-header .header-nav a {
   color: #ffffff !important;
   font-weight: 600;
+  border-radius: 8px;
 }
 
 .site-header .header-nav a:hover,
 .site-header .header-nav a.active {
-  color: #ffd100 !important;
-  background: rgba(255, 255, 255, 0.12);
-  border-radius: 8px;
+  color: #002b7f !important;
+  background: #ffd100 !important;
 }
 
 .site-header .menu-toggle span {
-  background: #ffffff;
+  background: #ffffff !important;
 }
 
 .hero {
-  background: linear-gradient(135deg, #e8f1ff 0%, #ffffff 55%, #fffbeb 100%) !important;
+  background: linear-gradient(135deg, #e8f1ff 0%, #ffffff 60%, #fffbeb 100%) !important;
   border-bottom: 1px solid #e2e8f0;
 }
 
@@ -1817,7 +1836,7 @@ h6 { font-size: 1rem; }
 .product-card .btn-primary:hover,
 .btn-buy:hover {
   background: linear-gradient(135deg, #00b862 0%, #009952 100%) !important;
-  box-shadow: 0 6px 18px rgba(0, 168, 89, 0.3) !important;
+  box-shadow: 0 6px 18px rgba(0, 168, 89, 0.28) !important;
 }
 
 .category-card,
@@ -1834,17 +1853,40 @@ h6 { font-size: 1rem; }
   border-color: #0052cc !important;
 }
 
+/* Rodapé claro, limpo e 100% legível */
 .site-footer {
-  background: #002b7f !important;
-  color: #e2e8f0 !important;
-  border-top: 4px solid #ffd100 !important;
+  background: #ffffff !important;
+  color: #374151 !important;
+  border-top: 4px solid #0052cc !important;
 }
 
 .site-footer h4,
 .site-footer strong {
-  color: #ffffff !important;
+  color: #002b7f !important;
+}
+
+.site-footer p,
+.site-footer li,
+.site-footer span {
+  color: #4b5563 !important;
+}
+
+.site-footer a {
+  color: #0052cc !important;
+  font-weight: 500;
 }
 
 .site-footer a:hover {
-  color: #ffd100 !important;
+  color: #002b7f !important;
+  text-decoration: underline;
+}
+
+.site-footer .footer-social a {
+  background: #eff6ff !important;
+  border: 1px solid #bfdbfe !important;
+  color: #0052cc !important;
+}
+
+.site-footer .footer-bottom {
+  border-top: 1px solid #e2e8f0 !important;
 }

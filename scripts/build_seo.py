@@ -51,7 +51,7 @@ def page_shell(title: str, desc: str, canonical: str, prefix: str, body: str, sc
   <header class="site-header">
     <div class="container header-inner">
       <a href="{prefix}index.html" class="header-logo">
-        <img src="{prefix}assets/img/logo-eletromiranda.png" alt="EletroMiranda" style="height:36px;">
+        <img src="{prefix}assets/img/logo-eletromiranda.png" alt="EletroMiranda" style="height:48px;">
       </a>
       <nav class="header-nav">
         <a href="{prefix}index.html">Início</a>
@@ -65,7 +65,7 @@ def page_shell(title: str, desc: str, canonical: str, prefix: str, body: str, sc
     </div>
   </header>
   <main class="container" style="padding:36px 20px;">{body}</main>
-  <footer class="site-footer" style="padding:28px 20px;text-align:center;border-top:1px solid #e2e8f0;">
+  <footer class="site-footer" style="padding:28px 20px;text-align:center;border-top:4px solid #0052cc;background:#ffffff;color:#374151;">
     <p>EletroMiranda — Parceiro Afiliado Mercado Livre. Ofertas, preços e histórico de 30 dias atualizados diariamente.</p>
   </footer>
   <script src="{prefix}js/app.js"></script>
