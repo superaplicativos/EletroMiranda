@@ -2031,10 +2031,10 @@
       "title": "Smartphone Xiaomi Redmi Note 14 Pro 5G 8GB RAM 128GB Dual SIM",
       "category": "celulares",
       "category_label": "Celulares",
-      "price": 1772.0,
-      "original_price": 2199.0,
+      "price": 2499.0,
+      "original_price": 2499.0,
       "installment": "10x de R$ 177,20 sem juros",
-      "pix_price": 1683.4,
+      "pix_price": 2374.05,
       "rating": 4.8,
       "reviews": 1650,
       "sold": "Mais de 2 mil vendidos",
@@ -2071,14 +2071,14 @@
       ],
       "image": "assets/img/produtos/xiaomi-redmi-note-14-pro-5g-1.jpg",
       "available": true,
-      "updated_at": "2026-12-08T09:39:32.330460+00:00",
+      "updated_at": "2026-12-08T11:08:01.903036+00:00",
       "voltage": "Bivolt",
       "procel": "Selo Procel A",
       "consumo": "",
-      "avg_price_30d": 2135.85,
-      "min_price_30d": 1772.0,
+      "avg_price_30d": 2184.32,
+      "min_price_30d": 2161.84,
       "drop_vs_avg_pct": 17,
-      "is_lowest_30d": true,
+      "is_lowest_30d": false,
       "price_history": [
         {
           "date": "2026-11-24",
@@ -2140,7 +2140,8 @@
           "date": "2026-12-08",
           "price": 1772.0
         }
-      ]
+      ],
+      "source_url": "https://produto.mercadolivre.com.br/p/MLB65215151"
     },
     {
       "id": "celular-xiaomi-poco-c85-128gb",
@@ -3861,5 +3862,5 @@
       "count": 3
     }
   ],
-  "updated_at": "2026-12-08T09:45:33.839533+00:00"
+  "updated_at": "2026-12-08T11:10:07.913955+00:00"
 }
