@@ -1,50 +1,51 @@
 /* ============================================
-   ELETRO MIRANDA - TEMA MODERNO LARANJA
-   Dark theme with orange/yellow accents
+   ELETRO MIRANDA - TEMA CLARO VAREJO NACIONAL
+   Azul Royal + Amarelo Ouro + Branco Puro
    ============================================ */
 
 :root {
   /* Colors */
-  --bg-primary: #0a0a0a;
-  --bg-secondary: #141414;
-  --bg-card: #1a1a1a;
-  --bg-card-hover: #222222;
-  --bg-elevated: #242424;
+  --bg-primary: #f4f6f9;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8fafc;
+  --bg-elevated: #eef2f7;
 
-  --accent-primary: #ff6b00;
-  --accent-secondary: #ffa500;
-  --accent-gradient: linear-gradient(135deg, #ffa500 0%, #ff6b00 100%);
-  --accent-gradient-hover: linear-gradient(135deg, #ffb520 0%, #ff7d20 100%);
-  --accent-glow: rgba(255, 107, 0, 0.4);
+  --accent-primary: #0052cc;
+  --accent-secondary: #003d99;
+  --accent-yellow: #ffd100;
+  --accent-gradient: linear-gradient(135deg, #0066ff 0%, #0044b3 100%);
+  --accent-gradient-hover: linear-gradient(135deg, #0052cc 0%, #003388 100%);
+  --accent-glow: rgba(0, 82, 204, 0.22);
 
-  --text-primary: #ffffff;
-  --text-secondary: #b8b8b8;
-  --text-muted: #707070;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
 
-  --border-color: #2a2a2a;
-  --border-light: #3a3a3a;
+  --border-color: #e2e8f0;
+  --border-light: #cbd5e1;
 
-  --success: #4caf50;
-  --danger: #f44336;
-  --warning: #ffc107;
-  --info: #2196f3;
+  --success: #00a859;
+  --danger: #e11d48;
+  --warning: #ffd100;
+  --info: #0052cc;
 
   /* Typography */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-display: 'Poppins', var(--font-sans);
 
   /* Sizing */
-  --header-height: 80px;
+  --header-height: 78px;
   --max-width: 1280px;
   --border-radius: 12px;
   --border-radius-sm: 8px;
-  --border-radius-lg: 20px;
+  --border-radius-lg: 18px;
 
   /* Shadows */
-  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
-  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
-  --shadow-glow: 0 0 20px var(--accent-glow);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.12);
+  --shadow-glow: 0 6px 20px rgba(0, 82, 204, 0.24);
 
   /* Transitions */
   --transition-fast: 150ms ease;
@@ -270,7 +271,9 @@ h6 { font-size: 1rem; }
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(10, 10, 10, 0.95);
+  background: linear-gradient(90deg, #003d99 0%, #0052cc 60%, #0066ff 100%);
+  border-bottom: 4px solid #ffd100;
+  box-shadow: 0 4px 14px rgba(0, 43, 127, 0.15);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-color);
@@ -310,9 +313,10 @@ h6 { font-size: 1rem; }
   width: 100%;
   height: 44px;
   padding: 0 16px 0 44px;
-  background: var(--bg-card);
-  border: 1px solid var(--border-color);
-  border-radius: 22px;
+  background: #ffffff;
+  border: 2px solid #ffffff;
+  border-radius: 24px;
+  color: #111827;
   color: var(--text-primary);
   font-size: 0.95rem;
   transition: all var(--transition);
@@ -1738,4 +1742,109 @@ h6 { font-size: 1rem; }
   .hero-stats {
     flex-wrap: wrap;
   }
+}
+
+
+/* ===== OVERRIDES TEMA CLARO VAREJO (MAGALU / CASAS BAHIA) ===== */
+.site-header .header-logo img,
+.site-header .logo img {
+  background: #ffffff;
+  padding: 4px 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.site-header .header-nav a {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.site-header .header-nav a:hover,
+.site-header .header-nav a.active {
+  color: #ffd100 !important;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+}
+
+.site-header .menu-toggle span {
+  background: #ffffff;
+}
+
+.hero {
+  background: linear-gradient(135deg, #e8f1ff 0%, #ffffff 55%, #fffbeb 100%) !important;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.hero-badge {
+  background: #ffd100 !important;
+  color: #002b7f !important;
+  font-weight: 800 !important;
+}
+
+.product-card {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05) !important;
+}
+
+.product-card:hover {
+  border-color: #0052cc !important;
+  box-shadow: 0 10px 28px rgba(0, 82, 204, 0.12) !important;
+  transform: translateY(-4px);
+}
+
+.product-card-badge {
+  background: #ffd100 !important;
+  color: #002b7f !important;
+  font-weight: 800 !important;
+}
+
+.product-card-freeship {
+  background: #00a859 !important;
+  color: #ffffff !important;
+}
+
+.product-card-current-price {
+  color: #0052cc !important;
+}
+
+.product-card .btn-primary,
+.btn-buy {
+  background: linear-gradient(135deg, #00a859 0%, #008c4a 100%) !important;
+  color: #ffffff !important;
+}
+
+.product-card .btn-primary:hover,
+.btn-buy:hover {
+  background: linear-gradient(135deg, #00b862 0%, #009952 100%) !important;
+  box-shadow: 0 6px 18px rgba(0, 168, 89, 0.3) !important;
+}
+
+.category-card,
+.catalog-sidebar,
+.trust-banner,
+.feature-card,
+.info-card {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04) !important;
+}
+
+.category-card:hover {
+  border-color: #0052cc !important;
+}
+
+.site-footer {
+  background: #002b7f !important;
+  color: #e2e8f0 !important;
+  border-top: 4px solid #ffd100 !important;
+}
+
+.site-footer h4,
+.site-footer strong {
+  color: #ffffff !important;
+}
+
+.site-footer a:hover {
+  color: #ffd100 !important;
 }

@@ -112,13 +112,13 @@ const EletroMiranda = {
     const discount = this.calcDiscount(product.original_price, product.price);
     const stars = this.renderStars(product.rating || 4.8);
     const lowestBadge = product.is_lowest_30d
-      ? `<span style="position:absolute;bottom:8px;left:8px;background:#10b981;color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;z-index:2;">Menor Preço 30d</span>`
+      ? `<span style="position:absolute;bottom:8px;left:8px;background:#00a859;color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;z-index:2;">Menor Preço 30d</span>`
       : '';
     const voltTag = product.voltage
-      ? `<span style="background:#1f2937;color:#e5e7eb;font-size:11px;padding:2px 7px;border-radius:6px;border:1px solid #374151;">⚡ ${this.escapeHtml(product.voltage)}</span>`
+      ? `<span style="background:#eff6ff;color:#1e40af;font-size:11px;padding:2px 7px;border-radius:6px;border:1px solid #bfdbfe;font-weight:600;">⚡ ${this.escapeHtml(product.voltage)}</span>`
       : '';
     const procelTag = product.procel
-      ? `<span style="background:#064e3b;color:#6ee7b7;font-size:11px;padding:2px 7px;border-radius:6px;">🌿 ${this.escapeHtml(product.procel)}</span>`
+      ? `<span style="background:#ecfdf5;color:#047857;border:1px solid #a7f3d0;font-weight:600;font-size:11px;padding:2px 7px;border-radius:6px;">🌿 ${this.escapeHtml(product.procel)}</span>`
       : '';
 
     return `
