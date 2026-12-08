@@ -6,7 +6,7 @@
     "min_spend": "R$ 500,00",
     "category": "Eletrodomésticos",
     "expires_at": "2026-12-31",
-    "target_url": "https://www.mercadolivre.com.br/social/mirandadeaguiarguilherme?matt_word=mirandadeaguiarguilherme&matt_tool=60558728&forceInApp=true",
+    "target_url": "https://www.mercadolivre.com.br/ofertas?matt_word=mirandadeaguiarguilherme&matt_tool=60558728&forceInApp=true",
     "active": true
   },
   {
@@ -16,7 +16,7 @@
     "min_spend": "R$ 1.200,00",
     "category": "Eletrônicos",
     "expires_at": "2026-12-31",
-    "target_url": "https://www.mercadolivre.com.br/social/mirandadeaguiarguilherme?matt_word=mirandadeaguiarguilherme&matt_tool=60558728&forceInApp=true",
+    "target_url": "https://www.mercadolivre.com.br/ofertas?matt_word=mirandadeaguiarguilherme&matt_tool=60558728&forceInApp=true",
     "active": true
   },
   {
@@ -26,7 +26,7 @@
     "min_spend": "Sem mínimo",
     "category": "Todas as categorias",
     "expires_at": "2026-12-31",
-    "target_url": "https://www.mercadolivre.com.br/social/mirandadeaguiarguilherme?matt_word=mirandadeaguiarguilherme&matt_tool=60558728&forceInApp=true",
+    "target_url": "https://www.mercadolivre.com.br/ofertas?matt_word=mirandadeaguiarguilherme&matt_tool=60558728&forceInApp=true",
     "active": true
   }
 ]

@@ -53,17 +53,8 @@ def build_affiliate_url(permalink: str, config: dict) -> str:
     aff = config.get("affiliate", {})
     matt_word = os.getenv("ML_MATT_WORD", aff.get("matt_word", ""))
     matt_tool = os.getenv("ML_MATT_TOOL", aff.get("matt_tool", ""))
-    social_base = aff.get("social_base", "").rstrip("/")
-    params = {
-        "matt_word": matt_word,
-        "matt_tool": matt_tool,
-        "forceInApp": "true",
-        "ref": permalink,
-    }
-    if social_base:
-        return f"{social_base}?{urlencode(params)}"
     sep = "&" if "?" in permalink else "?"
-    return f"{permalink}{sep}{urlencode({'matt_word': matt_word, 'matt_tool': matt_tool})}"
+    return f"{permalink}{sep}{urlencode({'matt_word': matt_word, 'matt_tool': matt_tool, 'forceInApp': 'true'})}"
 
 
 def extract_attr(item: dict, attr_id: str, default: str = "") -> str:
