@@ -1,0 +1,32 @@
+[
+  {
+    "code": "ELETRO10",
+    "title": "10% OFF em Eletrodomésticos Selecionados",
+    "discount_label": "10% OFF",
+    "min_spend": "R$ 500,00",
+    "category": "Eletrodomésticos",
+    "expires_at": "2026-12-31",
+    "target_url": "https://www.mercadolivre.com.br/social/mirandadeaguiarguilherme?matt_word=mirandadeaguiarguilherme&matt_tool=60558728&forceInApp=true",
+    "active": true
+  },
+  {
+    "code": "TECH50",
+    "title": "R$ 50 OFF em Smart TVs e Eletrônicos",
+    "discount_label": "R$ 50 OFF",
+    "min_spend": "R$ 1.200,00",
+    "category": "Eletrônicos",
+    "expires_at": "2026-12-31",
+    "target_url": "https://www.mercadolivre.com.br/social/mirandadeaguiarguilherme?matt_word=mirandadeaguiarguilherme&matt_tool=60558728&forceInApp=true",
+    "active": true
+  },
+  {
+    "code": "PIX5",
+    "title": "Desconto Extra no Pix em Produtos Full",
+    "discount_label": "PIX EXTRA",
+    "min_spend": "Sem mínimo",
+    "category": "Todas as categorias",
+    "expires_at": "2026-12-31",
+    "target_url": "https://www.mercadolivre.com.br/social/mirandadeaguiarguilherme?matt_word=mirandadeaguiarguilherme&matt_tool=60558728&forceInApp=true",
+    "active": true
+  }
+]

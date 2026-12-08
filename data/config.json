@@ -1,0 +1,60 @@
+{
+  "brand_name": "Eletro Miranda",
+  "site_url": "https://superaplicativos.github.io/EletroMiranda",
+  "affiliate": {
+    "matt_word": "mirandadeaguiarguilherme",
+    "matt_tool": "60558728",
+    "social_base": "https://www.mercadolivre.com.br/social/mirandadeaguiarguilherme"
+  },
+  "categories": [
+    {
+      "id": "geladeiras",
+      "name": "Geladeiras",
+      "ml_query": "geladeira frost free",
+      "ml_category": "MLB1576"
+    },
+    {
+      "id": "fogoes",
+      "name": "Fogões",
+      "ml_query": "fogao 4 bocas 5 bocas",
+      "ml_category": "MLB1577"
+    },
+    {
+      "id": "tvs",
+      "name": "Smart TVs",
+      "ml_query": "smart tv 4k",
+      "ml_category": "MLB1002"
+    },
+    {
+      "id": "celulares",
+      "name": "Celulares",
+      "ml_query": "smartphone 128gb 256gb",
+      "ml_category": "MLB1055"
+    },
+    {
+      "id": "notebooks",
+      "name": "Notebooks",
+      "ml_query": "notebook ssd",
+      "ml_category": "MLB1652"
+    },
+    {
+      "id": "lavadouras",
+      "name": "Lavadoras",
+      "ml_query": "maquina de lavar roupas",
+      "ml_category": "MLB1578"
+    },
+    {
+      "id": "ar-condicionado",
+      "name": "Ar Condicionado",
+      "ml_query": "ar condicionado split inverter",
+      "ml_category": "MLB1579"
+    },
+    {
+      "id": "som-audio",
+      "name": "Som e Áudio",
+      "ml_query": "caixa de som bluetooth soundbar",
+      "ml_category": "MLB1010"
+    }
+  ],
+  "max_products_per_category": 15
+}

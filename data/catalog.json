@@ -93,7 +93,9 @@
         "assets/img/produtos/brastemp-2.jpg",
         "assets/img/produtos/brastemp-3.jpg"
       ],
-      "image": "assets/img/produtos/brastemp-1.jpg"
+      "image": "assets/img/produtos/brastemp-1.jpg",
+      "min_price_30d": 2639.0,
+      "is_lowest_30d": true
     },
     {
       "id": "geladeira-electrolux-tf70",
@@ -188,7 +190,9 @@
         "assets/img/produtos/electrolux-2.jpg",
         "assets/img/produtos/electrolux-3.jpg"
       ],
-      "image": "assets/img/produtos/electrolux-1.jpg"
+      "image": "assets/img/produtos/electrolux-1.jpg",
+      "min_price_30d": 2799.0,
+      "is_lowest_30d": true
     },
     {
       "id": "geladeira-consul-crm50lb",
@@ -283,7 +287,9 @@
         "assets/img/produtos/consul-2.jpg",
         "assets/img/produtos/consul-3.jpg"
       ],
-      "image": "assets/img/produtos/consul-1.jpg"
+      "image": "assets/img/produtos/consul-1.jpg",
+      "min_price_30d": 2399.0,
+      "is_lowest_30d": true
     },
     {
       "id": "geladeira-samsung-side-by-side",
@@ -382,7 +388,9 @@
         "assets/img/produtos/samsung-2.jpg",
         "assets/img/produtos/samsung-3.jpg"
       ],
-      "image": "assets/img/produtos/samsung-1.jpg"
+      "image": "assets/img/produtos/samsung-1.jpg",
+      "min_price_30d": 6499.0,
+      "is_lowest_30d": true
     },
     {
       "id": "geladeira-lg-door-in-door",
@@ -477,7 +485,9 @@
         "assets/img/produtos/lg-2.jpg",
         "assets/img/produtos/lg-3.jpg"
       ],
-      "image": "assets/img/produtos/lg-1.jpg"
+      "image": "assets/img/produtos/lg-1.jpg",
+      "min_price_30d": 5899.0,
+      "is_lowest_30d": true
     },
     {
       "id": "geladeira-panasonic-nr-bb53",
@@ -572,7 +582,9 @@
         "assets/img/produtos/panasonic-2.jpg",
         "assets/img/produtos/panasonic-3.jpg"
       ],
-      "image": "assets/img/produtos/panasonic-1.jpg"
+      "image": "assets/img/produtos/panasonic-1.jpg",
+      "min_price_30d": 4299.0,
+      "is_lowest_30d": true
     },
     {
       "id": "geladeira-philco-2-portas",
@@ -667,7 +679,9 @@
         "assets/img/produtos/philco-2.jpg",
         "assets/img/produtos/philco-3.jpg"
       ],
-      "image": "assets/img/produtos/philco-1.jpg"
+      "image": "assets/img/produtos/philco-1.jpg",
+      "min_price_30d": 3299.0,
+      "is_lowest_30d": true
     },
     {
       "id": "geladeira-midea-black",
@@ -762,7 +776,9 @@
         "assets/img/produtos/midea-2.jpg",
         "assets/img/produtos/midea-3.jpg"
       ],
-      "image": "assets/img/produtos/midea-1.jpg"
+      "image": "assets/img/produtos/midea-1.jpg",
+      "min_price_30d": 2999.0,
+      "is_lowest_30d": true
     }
   ],
   "categories": [
@@ -830,5 +846,6 @@
       "description": "Caixas de som, soundbars e fones",
       "count": 0
     }
-  ]
+  ],
+  "updated_at": "2026-12-08T09:28:21.391854+00:00"
 }

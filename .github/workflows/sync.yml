@@ -1,0 +1,34 @@
+name: Sincronizar Mercado Livre e Atualizar SEO
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Sincronizar catálogo e preços do Mercado Livre
+        env:
+          ML_CLIENT_ID: ${{ secrets.ML_CLIENT_ID }}
+          ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
+          ML_MATT_WORD: ${{ secrets.ML_MATT_WORD }}
+          ML_MATT_TOOL: ${{ secrets.ML_MATT_TOOL }}
+        run: python scripts/sync_ml.py
+      - name: Gerar páginas SEO, Cupons, Cidades e Sitemap
+        run: python scripts/build_seo.py
+      - name: Publicar alterações no GitHub
+        run: |
+          git config user.name "Eletro Miranda Bot"
+          git config user.email "bot@eletromiranda.local"
+          git add data/ produto/ ofertas/ cupons.html cidades.html sitemap*.xml
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualização automática diária de preços, cupons e SEO" && git push)
