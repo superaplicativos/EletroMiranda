@@ -46,6 +46,7 @@ STATUS_PATH = ROOT / "logs" / "ultimo_status.json"
 PROBE_DIR = ROOT / "logs" / "probe"
 PROFILE_DIR = Path(__file__).resolve().parent / "ml_profile"
 
+HUB_URL = "https://www.mercadolivre.com.br/afiliados/hub"
 LINKBUILDER_URLS = [
     "https://www.mercadolivre.com.br/afiliados/linkbuilder",
     "https://www.mercadolivre.com.br/afiliados/hub",
@@ -59,7 +60,7 @@ MAX_JUMP = 0.5              # variacao > 50% num dia vai para revisao em vez de 
 NEW_PER_CATEGORY = 2
 
 MELI_RE = re.compile(r"https?://meli\.la/[A-Za-z0-9]+")
-MLB_RE = re.compile(r"MLB-?(\d{6,})", re.I)
+MLB_RE = re.compile(r"MLBU?-?(\d{6,})", re.I)
 
 
 class BlockedError(Exception):
@@ -202,7 +203,9 @@ EXTRACT_JS = r"""
     meta_price: meta ? meta.getAttribute('content') : null,
     price_text: txt(priceRoot).slice(0, 600),
     subtitle_text: txt(subt).slice(0, 300),
-    subtitle_money: subt ? money(subt.querySelector('.andes-money-amount')) : null,
+    subtitle_moneys: subt ? [...subt.querySelectorAll('.andes-money-amount')].map(money).filter(Boolean) : [],
+    has_buy: !!([...document.querySelectorAll('button, a, input[type=submit]')].find(b => /comprar agora|adicionar ao carrinho/i.test(b.innerText || b.value || ''))),
+    main_msg: txt(q('.ui-pdp-container__row--message') || q('.ui-pdp-message') || q('.ui-pdp-stock-information')).slice(0, 300),
     header_sub: txt(q('.ui-pdp-header__subtitle') || q('.ui-pdp-subtitle')).slice(0, 120),
     rating: txt(q('.ui-pdp-review__rating')),
     reviews: txt(q('.ui-pdp-review__amount')),
@@ -249,10 +252,12 @@ def read_offer(page, url: str) -> dict:
     low = text.lower()
     final = clean_url(raw.get("url") or page.url)
 
-    unavailable = any(k in low for k in (
+    msg = (raw.get("main_msg") or "").lower() + " " + low[:1500]
+    strong = any(k in msg for k in (
         "anúncio pausado", "este produto está indisponível", "publicação pausada",
-        "sem estoque", "estoque esgotado", "produto indisponível",
-    )) or (str(ld.get("availability", "")).lower().endswith("outofstock"))
+        "publicação finalizada", "estoque esgotado",
+    )) or str(ld.get("availability", "")).lower().endswith("outofstock")
+    unavailable = strong and not raw.get("has_buy")
 
     price = brl(raw.get("current")) or brl(raw.get("meta_price")) or brl(str(ld.get("price") or ""))
     previous = brl(raw.get("previous"))
@@ -267,7 +272,8 @@ def read_offer(page, url: str) -> dict:
     installment = ""
     sub = re.sub(r"\s+", " ", raw.get("subtitle_text", "") or "")
     mi = re.search(r"(\d{1,2})\s*x", sub)
-    inst_val = brl(raw.get("subtitle_money"))
+    vals = [v for v in (brl(x) for x in raw.get("subtitle_moneys") or []) if v]
+    inst_val = min(vals) if vals else None  # valor da parcela e o menor valor da linha
     if mi and inst_val:
         installment = f"{mi.group(1)}x de {fmt_brl(inst_val)}" + (" sem juros" if "sem juros" in sub.lower() else "")
 
@@ -407,23 +413,300 @@ def generate_meli_la(ctx, product_url: str, probe: bool = False) -> str | None:
         page.close()
 
 
+FEATURED_JS = r"""
+() => {
+  const as = [...document.querySelectorAll('a')];
+  const go = as.find(a => /ir para produto/i.test(a.innerText || ''));
+  if (go) return go.href;
+  const p = as.find(a => /\/p\/MLB|\/MLB-?\d|\/up\/MLBU/.test(a.href) && !/c_category_id/.test(a.href));
+  return p ? p.href : null;
+}
+"""
+
+
+def social_featured(page) -> str | None:
+    """Na pagina do perfil social do afiliado (destino oficial do meli.la), devolve o produto em destaque."""
+    for _ in range(8):
+        href = page.evaluate(FEATURED_JS)
+        if href:
+            return clean_url(href)
+        page.wait_for_timeout(700)
+    return None
+
+
+def is_affiliate_social(url: str) -> bool:
+    return f"/social/{MATT_WORD}" in url and "ref=" in url
+
+
 def validate_meli_la(ctx, link: str, expected_ml_id: str | None) -> tuple[bool, str]:
-    """Abre o meli.la e confere se o destino e o mesmo anuncio (e nao /social/.../lists)."""
+    """Abre o meli.la. Destino valido: perfil social do afiliado (com ref) destacando o mesmo
+    produto, ou a pagina do proprio anuncio. Cair em /lists ou em outro produto e invalido."""
     page = ctx.new_page()
     try:
         page.goto(link, wait_until="domcontentloaded", timeout=45000)
         page.wait_for_timeout(2500)
         check_blocked(page)
         final = page.url
+        if is_affiliate_social(final):
+            feat = social_featured(page) or ""
+            ok = bool(feat) and (not expected_ml_id or expected_ml_id in feat)
+            return ok, feat or final
         if "/social/" in final:
             return False, final
         if expected_ml_id and expected_ml_id not in final:
             return False, final
-        if not ml_id_from(final):
-            return False, final
-        return True, final
+        return bool(ml_id_from(final)), final
     finally:
         page.close()
+
+
+
+# ------------------------------------------------------------- Hub de Afiliados
+
+HUB_CATEGORIES = [
+    ("MLB5726", "Eletrodomésticos"),
+    ("MLB1000", "Eletrônicos, Áudio e Vídeo"),
+    ("MLB1051", "Celulares e Telefones"),
+    ("MLB1648", "Informática"),
+]
+HUB_MAX_PER_CATEGORY = 1000   # trava de seguranca; para antes se o Hub acabar
+EXTRA_SITE_CATEGORIES = {
+    "eletroportateis": ("Eletroportáteis", "Airfryers, cafeteiras, micro-ondas, aspiradores e mais"),
+    "eletronicos": ("Eletrônicos", "Eletrônicos, áudio e vídeo"),
+    "acessorios": ("Acessórios", "Acessórios para celular e eletrônicos"),
+    "informatica": ("Informática", "Monitores, periféricos, impressoras e componentes"),
+}
+SITE_LABELS = {
+    "geladeiras": "Geladeiras", "fogoes": "Fogões", "tvs": "Smart TVs", "celulares": "Celulares",
+    "notebooks": "Notebooks", "lavadouras": "Lavadoras", "ar-condicionado": "Ar Condicionado",
+    "som-audio": "Som e Áudio", **{k: v[0] for k, v in EXTRA_SITE_CATEGORIES.items()},
+}
+
+
+BRANDS = ["electrolux", "brastemp", "consul", "samsung", "lg", "philco", "midea", "mondial", "britânia", "britania",
+          "arno", "wap", "oster", "philips walita", "philips", "walita", "panasonic", "sony", "tcl", "jbl", "xiaomi",
+          "motorola", "apple", "dell", "lenovo", "acer", "asus", "hp", "positivo", "multilaser", "cadence",
+          "black+decker", "gree", "springer", "elgin", "agratto", "tramontina", "fischer", "esmaltec", "continental",
+          "atlas", "suggar", "ventisol", "taiff", "aoc", "epson", "canon", "logitech", "redragon", "kingston",
+          "sandisk", "intelbras", "realme", "infinix", "honor", "huawei", "nintendo", "microsoft", "hisense",
+          "toshiba", "semp", "electrolux", "imbera", "venax", "colormaq", "eos", "cuisinart", "kitchenaid", "nespresso",
+          "dolce gusto", "three", "tp-link", "lenoxx", "philco", "aiwa", "pioneer", "edifier", "anker", "baseus"]
+
+
+def guess_brand(title: str) -> str:
+    low = " " + re.sub(r"[^a-z0-9à-ú+ ]", " ", title.lower()) + " "
+    for b in BRANDS:
+        if f" {b} " in low:
+            return b.title() if b not in ("lg", "hp", "jbl", "tcl", "aoc", "wap", "eos", "tp-link") else b.upper()
+    return title.split()[0].title()
+
+
+def classify(hub_cat: str, title: str) -> str:
+    t = title.lower()
+    has = lambda *ws: any(w in t for w in ws)  # noqa: E731
+    if hub_cat == "MLB5726":
+        if has("geladeira", "refrigerador", "freezer"):
+            return "geladeiras"
+        if has("fogão", "fogao", "cooktop"):
+            return "fogoes"
+        if has("lavadora", "máquina de lavar", "maquina de lavar", "lava e seca", "lava-seca", "tanquinho", "secadora de roupa"):
+            return "lavadouras"
+        if has("ar condicionado", "ar-condicionado", "split"):
+            return "ar-condicionado"
+        return "eletroportateis"
+    if hub_cat == "MLB1000":
+        if has("smart tv", "televis", " tv "," tv,") or t.startswith("tv ") or t.startswith("smart tv"):
+            return "tvs"
+        if has("soundbar", "caixa de som", "fone", "headphone", "headset", "home theater", "earbuds", "som "):
+            return "som-audio"
+        return "eletronicos"
+    if hub_cat == "MLB1051":
+        if has("smartphone", "celular", "iphone", "galaxy", "redmi", "poco ", "motorola moto"):
+            if not has("capa", "capinha", "película", "pelicula", "carregador", "cabo", "suporte"):
+                return "celulares"
+        return "acessorios"
+    if hub_cat == "MLB1648":
+        if has("notebook", "macbook", "laptop", "chromebook"):
+            return "notebooks"
+        return "informatica"
+    return "eletronicos"
+
+
+def hub_session(page) -> dict:
+    """Abre o Hub e pega os cabecalhos (inclui x-csrf-token) que a propria pagina usa."""
+    hdrs: dict = {}
+
+    def on_req(r):
+        if "affiliate-program/api/hub/search" in r.url and not hdrs:
+            hdrs.update({k: v for k, v in r.headers.items() if k.lower().startswith("x-")})
+
+    page.on("request", on_req)
+    goto(page, HUB_URL, 4000)
+    for _ in range(8):
+        if hdrs:
+            break
+        page.mouse.wheel(0, 3000)
+        page.wait_for_timeout(1200)
+    page.remove_listener("request", on_req)
+    if "x-csrf-token" not in {k.lower() for k in hdrs}:
+        raise BlockedError("Nao consegui a sessao do Hub de Afiliados (talvez precise logar de novo).")
+    return hdrs
+
+
+def hub_post(page, hdrs: dict, path: str, body: dict) -> dict:
+    res = page.evaluate("""async ([path, body, hdrs]) => {
+        const r = await fetch(path, {method: 'POST', credentials: 'include',
+            headers: Object.assign({'content-type': 'application/json'}, hdrs), body: JSON.stringify(body)});
+        const txt = await r.text();
+        try { return {status: r.status, json: JSON.parse(txt)}; } catch (e) { return {status: r.status, text: txt.slice(0, 500)}; }
+    }""", [path, body, hdrs])
+    if res.get("status") in (401, 403):
+        raise BlockedError(f"Hub respondeu {res.get('status')} (sessao expirada?)")
+    return res
+
+
+def _render(tpl: dict) -> str:
+    text = tpl.get("text", "")
+    for v in tpl.get("values", []):
+        if v.get("type") == "price":
+            rep = fmt_brl(float(v["price"]["value"]))
+        elif v.get("type") == "label":
+            rep = v.get("label", {}).get("text", "")
+        else:
+            rep = ""
+        text = text.replace("{" + v.get("key", "") + "}", rep)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def parse_card(card: dict, hub_cat: str) -> dict | None:
+    md = card.get("metadata", {})
+    comps = {c.get("type"): c for c in card.get("components", [])}
+    title = (comps.get("title", {}).get("title", {}) or {}).get("text", "").strip()
+    price_c = (comps.get("price", {}) or {}).get("price", {}) or {}
+    cur = (price_c.get("current_price") or {}).get("value")
+    if not title or not cur or not md.get("id") or not md.get("url"):
+        return None
+    prev = (price_c.get("previous_price") or {}).get("value")
+    inst = ""
+    if price_c.get("installments"):
+        inst = re.sub(r"^ou\s+", "", _render(price_c["installments"]))
+    rating, sold = None, ""
+    rv = comps.get("review_compacted", {}).get("review_compacted", {})
+    for v in rv.get("values", []):
+        txt = (v.get("label") or {}).get("text", "")
+        if re.fullmatch(r"\d(\.\d)?", txt):
+            rating = float(txt)
+        elif "vendid" in txt:
+            sold = txt.replace("|", "").strip()
+    commission = ""
+    chip = comps.get("chip", {}).get("chip", {})
+    if chip:
+        raw_c = (chip.get("label") or {}).get("text") or (chip.get("pill") or {}).get("text", "")
+        mc = re.search(r"\d+(?:[.,]\d+)?%", raw_c or "")
+        commission = mc.group(0) if mc else ""
+    pics = (card.get("pictures") or {}).get("pictures") or []
+    image = f"https://http2.mlstatic.com/D_NQ_NP_{pics[0]['id']}-O.webp" if pics else ""
+    shipping = json.dumps(card.get("components", []), ensure_ascii=False).lower()
+    url = "https://" + md["url"]
+    low = title.lower()
+    return {
+        "item_id": md["id"],
+        "product_id": md.get("product_id") or md.get("user_product_id") or md["id"],
+        "extra_commission": md.get("extra_commission", "false"),
+        "url": url,
+        "url_raw": md["url"],
+        "title": title,
+        "category": classify(hub_cat, title),
+        "price": round(float(cur), 2),
+        "original_price": round(float(prev), 2) if prev and float(prev) > float(cur) else round(float(cur), 2),
+        "pix_price": round(float(cur), 2),
+        "installment": inst,
+        "rating": rating,
+        "sold": sold,
+        "commission": commission,
+        "free_shipping": "frete grátis" in shipping or "chegará grátis" in shipping,
+        "image": image,
+        "voltage": "220V" if "220v" in low else ("127V" if ("127v" in low or "110v" in low) else ("Bivolt" if "bivolt" in low else "")),
+    }
+
+
+def hub_create_link(page, hdrs: dict, c: dict) -> str | None:
+    body = {"itemId": c["item_id"], "type": "item", "extraCommission": str(c["extra_commission"]).lower(),
+            "itemAddToList": c["item_id"], "tag": MATT_WORD, "urls": [c["url_raw"]]}
+    res = hub_post(page, hdrs, "/affiliate-program/api/v2/affiliates/createLink", body)
+    for u in ((res.get("json") or {}).get("urls") or []):
+        short = u.get("short_url") or ""
+        if MELI_RE.match(short):
+            return short
+    log(f"   createLink sem meli.la para {c['item_id']}: {str(res)[:200]}")
+    return None
+
+
+def hub_sync(page, master: dict, stats: dict) -> None:
+    """Le as categorias do Hub e atualiza/cria produtos com preco e meli.la do proprio Hub."""
+    hdrs = hub_session(page)
+    by_item = {p.get("ml_item_id"): p for p in master["products"] if p.get("ml_item_id")}
+    manual_ids = {p.get("ml_id") for p in master["products"] if p.get("origin") != "hub" and p.get("ml_id")}
+    now = iso(now_utc())
+    for hub_cat, hub_name in HUB_CATEGORIES:
+        offset, seen = 0, 0
+        while seen < HUB_MAX_PER_CATEGORY:
+            res = hub_post(page, hdrs, "/affiliate-program/api/hub/search?is_affiliate=true&device=desktop",
+                           {"search": "", "sort": "relevance", "filters": [{"id": "category", "value": hub_cat}], "offset": offset})
+            j = res.get("json") or {}
+            cards = (j.get("polycard_client_model") or {}).get("polycards") or []
+            if not cards:
+                break
+            for raw in cards:
+                c = parse_card(raw, hub_cat)
+                seen += 1
+                if not c:
+                    continue
+                if ml_id_from(c["product_id"]) in manual_ids or ml_id_from(c["item_id"]) in manual_ids:
+                    continue  # ja existe como produto do catalogo original
+                prod = by_item.get(c["item_id"])
+                if prod is None:
+                    slug = re.sub(r"[^a-z0-9]+", "-", c["title"].lower()).strip("-")[:48].strip("-")
+                    prod = {
+                        "id": f"{c['category']}-{slug}-{c['item_id'][-5:]}".lower(),
+                        "origin": "hub", "ml_item_id": c["item_id"], "ml_id": ml_id_from(c["product_id"]),
+                        "brand": guess_brand(c["title"]), "model": c["title"], "title": c["title"],
+                        "warranty": "Conforme anúncio", "procel": "", "consumo": "", "highlights": [],
+                        "specs": [["Categoria", SITE_LABELS.get(c["category"], c["category"])]],
+                        "description": f"{c['title']}. Preço e condições conferidos no Mercado Livre.",
+                        "reviews": 0, "affiliate_url": "", "link_validated_at": None,
+                    }
+                    master["products"].append(prod)
+                    by_item[c["item_id"]] = prod
+                    stats["novos"] += 1
+                prod.update({
+                    "category": c["category"], "category_label": SITE_LABELS.get(c["category"], c["category"]),
+                    "price": c["price"], "original_price": c["original_price"], "pix_price": c["pix_price"],
+                    "installment": c["installment"], "rating": c["rating"] or prod.get("rating") or 0,
+                    "sold": c["sold"], "free_shipping": c["free_shipping"], "commission": c["commission"],
+                    "source_url": clean_url(c["url"]), "voltage": c["voltage"] or prod.get("voltage", ""),
+                    "image": c["image"] or prod.get("image", ""), "images": [c["image"]] if c["image"] else prod.get("images", []),
+                    "available": True, "price_checked_at": now, "updated_at": now, "hub_category": hub_cat,
+                })
+                if not link_ok(prod):
+                    link = hub_create_link(page, hdrs, c)
+                    if link:
+                        prod["affiliate_url"] = link
+                        prod["link_validated_at"] = iso(now_utc())  # criado pelo proprio ML para este item
+                        stats["links"] += 1
+                    else:
+                        stats["sem_link"].append(prod["id"])
+                    time.sleep(random.uniform(1.0, 2.0))
+                prod["status"] = "ok" if link_ok(prod) else "sem meli.la"
+                stats["precos"] += 1
+            nxt = j.get("next_offset")
+            if not nxt or nxt <= offset:
+                break
+            offset = nxt
+            save_json(MASTER_PATH, master)
+            time.sleep(random.uniform(1.0, 2.0))
+        log(f"[HUB] {hub_name}: {seen} cards lidos")
+    # produtos do Hub que sumiram da vitrine deixam de ser atualizados e saem do site em 30h
 
 
 # ------------------------------------------------------------- resolucao de anuncio
@@ -461,6 +744,10 @@ def resolve_listing(page, prod: dict) -> str | None:
     aff = prod.get("affiliate_url") or ""
     if MELI_RE.match(aff):
         goto(page, aff, 2500)
+        if is_affiliate_social(page.url):
+            feat = social_featured(page)
+            if feat and is_listing_url(feat):
+                return feat
         if is_listing_url(page.url):
             return clean_url(page.url)
         log(f"   meli.la de {prod['id']} nao leva a um anuncio: {page.url}")
@@ -483,6 +770,148 @@ def dump(page, name: str) -> None:
         log(f"   diagnostico salvo em logs/probe/{name}_{stamp}.*")
     except Exception as exc:  # noqa: BLE001
         log(f"   falha ao salvar diagnostico: {exc}")
+
+
+def run_probe_hub() -> None:
+    """Abre o Hub de Afiliados, rola a pagina e salva links, botoes e HTML para analise."""
+    with sync_playwright() as pw:
+        ctx = launch_browser(pw, headless=False)
+        page = ctx.new_page()
+        captured = []
+        page.on("response", lambda r: captured.append({"url": r.url[:300], "status": r.status,
+                                                        "type": r.headers.get("content-type", "")[:60]})
+                if ("json" in r.headers.get("content-type", "")) else None)
+        goto(page, HUB_URL, 4000)
+        for _ in range(12):
+            page.mouse.wheel(0, 1600)
+            page.wait_for_timeout(900)
+        info = page.evaluate("""() => ({
+            url: location.href, title: document.title,
+            headings: [...document.querySelectorAll('h1,h2,h3,[role=tab]')].map(e => e.innerText.trim()).filter(Boolean).slice(0, 80),
+            links: [...document.querySelectorAll('a')].map(a => [a.innerText.trim().slice(0, 90), a.href]).slice(0, 400),
+            buttons: [...document.querySelectorAll('button')].map(b => b.innerText.trim().slice(0, 60)).filter(Boolean).slice(0, 200),
+            text: document.body.innerText.slice(0, 8000)
+        })""")
+        info["json_requests"] = captured[:200]
+        PROBE_DIR.mkdir(parents=True, exist_ok=True)
+        save_json(PROBE_DIR / "hub.json", info)
+        dump(page, "hub")
+        log("Hub salvo em logs/probe/hub.json")
+        ctx.close()
+
+
+def run_probe_hub_cat(cat_name: str) -> None:
+    """Testa o filtro de categoria do Hub e o botao Compartilhar, salvando o que acontece."""
+    with sync_playwright() as pw:
+        ctx = launch_browser(pw, headless=False)
+        page = ctx.new_page()
+        reqs = []
+
+        def on_req(r):
+            if "affiliate-program/api" in r.url:
+                reqs.append({"url": r.url, "method": r.method, "post": (r.post_data or "")[:2000]})
+
+        def on_resp(r):
+            if "affiliate-program/api" in r.url:
+                try:
+                    body = r.text()
+                except Exception:  # noqa: BLE001
+                    body = ""
+                reqs.append({"resp": r.url, "status": r.status, "body": body[:6000]})
+
+        page.on("request", on_req)
+        page.on("response", on_resp)
+        goto(page, HUB_URL, 4000)
+        out = {"steps": []}
+        try:
+            page.get_by_role("button", name=re.compile(r"^Categorias", re.I)).last.click(timeout=8000)
+            page.wait_for_timeout(1500)
+            dump(page, "hub_menu")
+            out["menu_options"] = page.evaluate("""() => [...document.querySelectorAll('[role=option],[role=menuitem],[role=checkbox],label,li')]
+                .filter(e => e.offsetParent && e.getBoundingClientRect().top > 300).map(e => (e.innerText||'').trim()).filter(Boolean).slice(0,60)""")
+            opt = page.get_by_role("option", name=re.compile("^" + re.escape(cat_name), re.I))
+            if opt.count() == 0:
+                opt = page.locator("label, li, [role=checkbox]").filter(has_text=re.compile("^" + re.escape(cat_name), re.I))
+            opt.first.click(timeout=8000)
+            page.wait_for_timeout(1500)
+            for nm in (r"^Aplicar", r"^Filtrar", r"^Ver resultados"):
+                b = page.get_by_role("button", name=re.compile(nm, re.I))
+                if b.count():
+                    b.first.click()
+                    break
+            page.wait_for_timeout(3000)
+            out["steps"].append("categoria clicada")
+        except Exception as exc:  # noqa: BLE001
+            out["steps"].append(f"erro filtro: {exc}")
+        out["url_after"] = page.url
+        last = 0
+        for i in range(25):
+            page.mouse.wheel(0, 2500)
+            page.wait_for_timeout(1200)
+            n = page.locator("a[href*='/p/MLB'], a[href*='/up/MLBU'], a[href*='MLB-']").count()
+            if n == last and i > 3:
+                break
+            last = n
+        out["cards_links"] = last
+        out["cards_sample"] = page.evaluate("""() => [...document.querySelectorAll('.poly-card, [class*=polycard], [class*=poly-card]')].slice(0,4).map(c => c.innerText.slice(0,400))""")
+        try:
+            cap = _attach_capture(page)
+            page.get_by_text(re.compile(r"^Compartilhar$", re.I)).first.click(timeout=8000)
+            page.wait_for_timeout(4000)
+            out["share_meli"] = _scan_meli(page, cap)
+            dump(page, "hub_share")
+        except Exception as exc:  # noqa: BLE001
+            out["steps"].append(f"erro compartilhar: {exc}")
+        out["requests"] = reqs[:60]
+        save_json(PROBE_DIR / "hub_cat.json", out)
+        log(f"Hub categoria: {last} links; meli.la={out.get('share_meli')}")
+        ctx.close()
+
+
+def run_probe_hub_api() -> None:
+    """Descobre o formato do filtro de categoria da busca do Hub e salva um card completo."""
+    with sync_playwright() as pw:
+        ctx = launch_browser(pw, headless=False)
+        page = ctx.new_page()
+        hdrs = {}
+
+        def on_req(r):
+            if "hub/search" in r.url and not hdrs:
+                hdrs.update({k: v for k, v in r.headers.items() if k.lower() not in ("cookie", "content-length")})
+
+        page.on("request", on_req)
+        goto(page, HUB_URL, 4000)
+        for _ in range(4):
+            page.mouse.wheel(0, 3000)
+            page.wait_for_timeout(1200)
+        cands = {
+            "nenhum": [],
+            "A_values_str": [{"id": "category", "values": ["MLB5726"]}],
+            "B_value": [{"id": "category", "value": "MLB5726"}],
+            "C_values_obj": [{"id": "category", "values": [{"id": "MLB5726"}]}],
+            "D_category_id": [{"id": "category_id", "values": ["MLB5726"]}],
+            "E_key_value": [{"key": "category", "value": "MLB5726"}],
+        }
+        out = {"headers": hdrs, "results": {}}
+        for name, flt in cands.items():
+            res = page.evaluate("""async ([flt, hdrs]) => {
+                const r = await fetch('/affiliate-program/api/hub/search?is_affiliate=true&device=desktop', {
+                    method: 'POST', credentials: 'include',
+                    headers: Object.assign({'content-type': 'application/json'}, hdrs),
+                    body: JSON.stringify({search: '', sort: 'relevance', filters: flt, offset: 0})});
+                const txt = await r.text();
+                let j = null; try { j = JSON.parse(txt); } catch (e) {}
+                const cards = j && j.polycard_client_model ? j.polycard_client_model.polycards : [];
+                const titles = (cards || []).map(c => ((c.components || []).find(x => x.type === 'title') || {}).title?.text || '');
+                return {status: r.status, n: (cards || []).length, titles: titles.slice(0, 6),
+                        keys: j ? Object.keys(j) : [], sample: cards && cards[0] ? cards[0] : txt.slice(0, 800),
+                        paging: j ? (j.paging || j.polycard_client_model?.paging || null) : null};
+            }""", [flt, {k: v for k, v in hdrs.items() if k.lower().startswith("x-")}])
+            out["results"][name] = res
+            page.wait_for_timeout(1500)
+        save_json(PROBE_DIR / "hub_api.json", out)
+        log("hub_api.json salvo")
+        ctx.close()
 
 
 def run_probe(url: str, link_mode: bool) -> None:
@@ -582,15 +1011,28 @@ def apply_history(master: dict, history: dict) -> None:
 
 
 def publish_catalog(master: dict) -> int:
-    published = [p for p in master["products"] if p.get("available") and is_fresh(p) and link_ok(p)]
+    internal = ("status", "ml_title", "hub_category", "origin", "link_validated_at", "ml_item_id", "url_raw")
+    published = []
+    for p in master["products"]:
+        if not (p.get("available") and is_fresh(p) and link_ok(p)):
+            continue
+        q = {k: v for k, v in p.items() if k not in internal}
+        if len(q.get("price_history") or []) < 2:
+            q.pop("price_history", None)  # 1 ponto so nao vira grafico; deixa o catalogo leve
+        published.append(q)
     counts: dict[str, int] = {}
     for p in published:
         counts[p["category"]] = counts.get(p["category"], 0) + 1
     cats = []
+    known = set()
     for c in master.get("categories", []):
         c = dict(c)
         c["count"] = counts.get(c["id"], 0)
         cats.append(c)
+        known.add(c["id"])
+    for cid, (name, desc) in EXTRA_SITE_CATEGORIES.items():
+        if cid not in known and counts.get(cid):
+            cats.append({"id": cid, "name": name, "slug": cid, "icon": "box", "description": desc, "count": counts[cid]})
     save_json(CATALOG_PATH, {"products": published, "categories": cats, "updated_at": iso(now_utc())})
     return len(published)
 
@@ -625,6 +1067,14 @@ def update_product(ctx, page, prod: dict, stats: dict) -> None:
         prod["price_checked_at"] = None
         stats["revisar"].append(pid)
         log(f"[REVISAR] {pid}: variacao suspeita {prev_price} -> {info['price']}")
+        return
+    prod["ml_title"] = info["title"]
+    brand = norm(prod.get("brand", ""))
+    if brand and info["title"] and brand not in norm(info["title"]):
+        prod["status"] = f"revisar: anuncio e de outro produto ({info['title'][:60]})"
+        prod["price_checked_at"] = None
+        stats["revisar"].append(pid)
+        log(f"[REVISAR] {pid}: anuncio nao e da marca {prod.get('brand')}: {info['title'][:70]}")
         return
     old = prod.get("price")
     for k in ("price", "original_price", "pix_price", "installment", "free_shipping"):
@@ -767,7 +1217,7 @@ def publish_git(today: str) -> bool:
         return False
     git("add", "-A", "data", "produto", "ofertas", "melhores", "comparar", "blog",
         "blog.html", "cupons.html", "cidades.html", "comparar.html", "sitemap.xml",
-        "sitemap-1.xml", "sitemap-2.xml", "sitemap-3.xml")
+        "sitemap-1.xml", "sitemap-2.xml", "sitemap-3.xml", "local_agent", "scripts")
     if git("diff", "--cached", "--quiet").returncode == 0:
         log("Nada novo para publicar.")
         return True
@@ -793,7 +1243,14 @@ def run_daily(headless: bool, push: bool, visible: bool = False) -> int:
         with sync_playwright() as pw:
             ctx = launch_browser(pw, headless=headless, offscreen=not (headless or visible))
             page = ctx.new_page()
-            for prod in master["products"]:
+            try:
+                hub_sync(page, master, stats)
+            except BlockedError:
+                raise
+            except Exception as exc:  # noqa: BLE001
+                log(f"[ERRO HUB] {exc}")
+            save_json(MASTER_PATH, master)
+            for prod in [x for x in master["products"] if x.get("origin") != "hub"]:
                 try:
                     update_product(ctx, page, prod, stats)
                 except BlockedError:
@@ -803,8 +1260,7 @@ def run_daily(headless: bool, push: bool, visible: bool = False) -> int:
                     stats["revisar"].append(prod["id"])
                 save_json(MASTER_PATH, master)  # salva a cada produto
                 pause(2, 4)
-            if stats["links"] > 0 or any(link_ok(p) for p in master["products"]):
-                discover(ctx, page, master, config, stats)
+            # Descoberta por busca no ML desligada: produtos novos virao do Hub de Afiliados.
             ctx.close()
     except BlockedError as exc:
         stats["erro"] = str(exc)
@@ -866,9 +1322,21 @@ if __name__ == "__main__":
     ap.add_argument("--no-push", action="store_true")
     ap.add_argument("--probe")
     ap.add_argument("--probe-link")
+    ap.add_argument("--probe-hub", action="store_true")
+    ap.add_argument("--probe-hub-cat")
+    ap.add_argument("--probe-hub-api", action="store_true")
     a = ap.parse_args()
     if a.setup:
         run_setup()
+        sys.exit(0)
+    if a.probe_hub_api:
+        run_probe_hub_api()
+        sys.exit(0)
+    if a.probe_hub_cat:
+        run_probe_hub_cat(a.probe_hub_cat)
+        sys.exit(0)
+    if a.probe_hub:
+        run_probe_hub()
         sys.exit(0)
     if a.probe:
         run_probe(a.probe, False)
