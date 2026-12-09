@@ -1,7 +1,7 @@
 {
   "geladeira-brastemp-brm46mk": {
     "2026-12-08": 2899.0,
-    "2026-12-09": 2899.0
+    "2026-12-09": 2931.22
   },
   "fogao-electrolux-fe5gb": {
     "2026-12-08": 1894.28,
@@ -9,7 +9,7 @@
   },
   "fogao-brastemp-bfs5ndb": {
     "2026-12-08": 1746.0,
-    "2026-12-09": 1746.0
+    "2026-12-09": 1658.67
   },
   "fogao-consul-cfo4nab": {
     "2026-12-08": 908.1,
@@ -21,7 +21,7 @@
   },
   "tv-tcl-50-qled-p7l": {
     "2026-12-08": 2353.58,
-    "2026-12-09": 2399.0
+    "2026-12-09": 2353.58
   },
   "tv-lg-55-ua75": {
     "2026-12-08": 2799.0,
@@ -29,15 +29,15 @@
   },
   "celular-xiaomi-redmi-note-14-pro-5g": {
     "2026-12-08": 2499.0,
-    "2026-12-09": 2499.0
+    "2026-12-09": 2790.0
   },
   "celular-xiaomi-poco-c85-128gb": {
     "2026-12-08": 1134.6,
-    "2026-12-09": 1127.04
+    "2026-12-09": 1223.0
   },
   "celular-xiaomi-redmi-15-128gb": {
     "2026-12-08": 1395.0,
-    "2026-12-09": 1395.0
+    "2026-12-09": 1329.05
   },
   "notebook-acer-aspire-go-15-i5": {
     "2026-12-08": 3894.9,
@@ -65,7 +65,7 @@
   },
   "audio-lg-soundbar-s40t": {
     "2026-12-08": 949.05,
-    "2026-12-09": 949.05
+    "2026-12-09": 949.0
   },
   "audio-jbl-cinema-sb180": {
     "2026-12-08": 1029.0,
@@ -85,7 +85,7 @@
   },
   "eletroportateis-purificador-de-gua-consul-refrigerado-natural-e-79321": {
     "2026-12-08": 474.99,
-    "2026-12-09": 474.99
+    "2026-12-09": 473.95
   },
   "eletroportateis-ventilador-mesa-ventisol-turbo-30cm-52w-preto-12-94933": {
     "2026-12-08": 106.0,
@@ -133,7 +133,7 @@
   },
   "eletroportateis-escova-secadora-4-em-1-seca-alisa-e-modela-cabel-88522": {
     "2026-12-08": 49.0,
-    "2026-12-09": 49.0
+    "2026-12-09": 44.1
   },
   "eletroportateis-micro-ondas-electrolux-efficient-20l-branco-fun-16869": {
     "2026-12-08": 445.23,
@@ -185,7 +185,7 @@
   },
   "ar-condicionado-ar-condicionado-split-hi-wall-inverter-r-32-airv-86349": {
     "2026-12-08": 1747.0,
-    "2026-12-09": 1747.0
+    "2026-12-09": 2038.0
   },
   "eletroportateis-extrator-espremedor-de-suco-grande-profissional-71832": {
     "2026-12-08": 166.5,
@@ -245,7 +245,7 @@
   },
   "eletroportateis-frigobar-pfg50p-47-litros-preto-philco-41873": {
     "2026-12-08": 707.12,
-    "2026-12-09": 707.12
+    "2026-12-09": 759.9
   },
   "fogoes-fog-o-5-bocas-g-s-itatiaia-star-new-preto-69677": {
     "2026-12-08": 826.4,
@@ -281,11 +281,11 @@
   },
   "eletroportateis-multiprocessador-mondial-mpn-01-b-preto-127v-83600": {
     "2026-12-08": 232.45,
-    "2026-12-09": 232.45
+    "2026-12-09": 220.83
   },
   "eletroportateis-fritadeira-sem-leo-air-fryer-4l-mondial-1500w-af-01438": {
     "2026-12-08": 363.71,
-    "2026-12-09": 363.71
+    "2026-12-09": 224.1
   },
   "fogoes-fog-o-4-bocas-atlas-m-naco-plus-autom-tico-com-m-24146": {
     "2026-12-08": 649.99,
@@ -325,7 +325,7 @@
   },
   "eletroportateis-balan-a-de-cozinha-digital-x6-at-5kg-c-precis-o-62783": {
     "2026-12-08": 75.99,
-    "2026-12-09": 73.0
+    "2026-12-09": 75.99
   },
   "eletroportateis-ventilador-climatizador-port-til-de-mesa-usb-pre-98651": {
     "2026-12-08": 42.62,
@@ -353,7 +353,7 @@
   },
   "fogoes-grade-trempe-fundida-menor-fog-o-atlas-agile-gla-34055": {
     "2026-12-08": 56.91,
-    "2026-12-09": 52.39
+    "2026-12-09": 56.91
   },
   "eletroportateis-rob-aspirador-de-p-wap-robot-w100-3-em-1-varre-a-78115": {
     "2026-12-08": 1199.0,
@@ -361,7 +361,7 @@
   },
   "eletroportateis-kemei-maquina-km-2299-profissional-cor-black-44463": {
     "2026-12-08": 78.93,
-    "2026-12-09": 184.9
+    "2026-12-09": 78.99
   },
   "eletroportateis-escova-rotativa-philco-per02-1300w-bivolt-92025": {
     "2026-12-08": 127.3,
@@ -425,7 +425,7 @@
   },
   "eletroportateis-panela-el-trica-de-arroz-rizzo-elgin-5-x-caras-4-81832": {
     "2026-12-08": 126.25,
-    "2026-12-09": 126.25
+    "2026-12-09": 124.93
   },
   "geladeiras-geladeira-brastemp-frost-free-inverse-500-litros-71245": {
     "2026-12-08": 4756.0,
@@ -441,7 +441,7 @@
   },
   "eletroportateis-chaleira-el-trica-inox-1-8l-1500w-aquecimento-r-17728": {
     "2026-12-08": 36.45,
-    "2026-12-09": 36.45
+    "2026-12-09": 39.8
   },
   "eletroportateis-escova-el-trica-secadora-alisadora-profissional-87599": {
     "2026-12-08": 99.0,
@@ -477,7 +477,7 @@
   },
   "eletroportateis-escova-secadora-infrared-mondial-azul-golden-ros-23599": {
     "2026-12-08": 128.94,
-    "2026-12-09": 128.94
+    "2026-12-09": 128.96
   },
   "geladeiras-freezer-horizontal-electrolux-hi330t-branco-315-76211": {
     "2026-12-08": 2517.0,
@@ -505,7 +505,7 @@
   },
   "eletroportateis-processador-triturador-el-trico-de-alimentos-ino-46286": {
     "2026-12-08": 69.21,
-    "2026-12-09": 69.21
+    "2026-12-09": 76.9
   },
   "eletroportateis-liquidificador-turbo-power-mondial-550w-l-99-fb-91599": {
     "2026-12-08": 92.13,
@@ -549,7 +549,7 @@
   },
   "eletroportateis-cafeteira-el-trica-electrolux-inox-filtro-perman-73619": {
     "2026-12-08": 110.93,
-    "2026-12-09": 110.93
+    "2026-12-09": 115.8
   },
   "eletroportateis-aspirador-de-p-rob-philco-3-em-1-pas23-com-mop-p-66868": {
     "2026-12-08": 377.31,
@@ -557,7 +557,7 @@
   },
   "eletroportateis-balan-a-digital-bioimped-ncia-profissional-smart-17819": {
     "2026-12-08": 35.74,
-    "2026-12-09": 35.74
+    "2026-12-09": 33.5
   },
   "eletroportateis-escova-secadora-by-juliette-es-ju-01-3-em-1-1200-09032": {
     "2026-12-08": 143.94,
@@ -601,7 +601,7 @@
   },
   "eletroportateis-lava-lou-as-port-til-praxis-bancada-llp-2-0-pret-38161": {
     "2026-12-08": 1079.0,
-    "2026-12-09": 849.91
+    "2026-12-09": 869.91
   },
   "eletroportateis-cafeteira-el-trica-dolce-arome-mondial-550w-c-30-09357": {
     "2026-12-08": 109.9,
@@ -629,7 +629,7 @@
   },
   "eletroportateis-extratora-de-sujeira-port-til-wap-spot-cleaner-w-07912": {
     "2026-12-08": 469.71,
-    "2026-12-09": 469.71
+    "2026-12-09": 485.91
   },
   "eletroportateis-mini-balan-a-digital-de-bolso-e-alta-precis-o-0-20570": {
     "2026-12-08": 21.9,
@@ -657,7 +657,7 @@
   },
   "eletroportateis-balan-a-digital-bioimped-ncia-profissional-smart-68533": {
     "2026-12-08": 29.61,
-    "2026-12-09": 29.61
+    "2026-12-09": 26.91
   },
   "eletroportateis-batedeira-planet-ria-philco-900w-5l-preta-12-vel-74246": {
     "2026-12-08": 313.41,
@@ -693,19 +693,19 @@
   },
   "eletroportateis-batedeira-mondial-pr-tica-b-44-b-85150": {
     "2026-12-08": 90.57,
-    "2026-12-09": 90.57
+    "2026-12-09": 86.04
   },
   "eletroportateis-prancha-de-cabelo-gama-italy-eleganza-plus-79865": {
     "2026-12-08": 88.25,
-    "2026-12-09": 88.25
+    "2026-12-09": 88.26
   },
   "eletroportateis-escova-secadora-philco-pes19sg-bivolt-58086": {
     "2026-12-08": 176.67,
-    "2026-12-09": 176.67
+    "2026-12-09": 159.0
   },
   "eletroportateis-maquina-cortar-cabelo-aparar-barba-kemei-km-032-93070": {
     "2026-12-08": 38.6,
-    "2026-12-09": 38.6
+    "2026-12-09": 37.31
   },
   "eletroportateis-batedeira-planet-ria-mondial-700w-bp-03-w-33639": {
     "2026-12-08": 286.29,
@@ -713,7 +713,7 @@
   },
   "eletroportateis-panela-de-press-o-el-trica-philco-ppp01p-6l-27591": {
     "2026-12-08": 369.0,
-    "2026-12-09": 357.93
+    "2026-12-09": 369.0
   },
   "eletroportateis-103-grande-filtro-caf-a-o-inox-coador-reutiliz-v-28208": {
     "2026-12-08": 24.59,
@@ -721,7 +721,7 @@
   },
   "fogoes-fog-o-5-bocas-atlas-m-naco-top-glass-autom-tico-14431": {
     "2026-12-08": 1100.0,
-    "2026-12-09": 1100.0
+    "2026-12-09": 1203.0
   },
   "eletroportateis-secador-de-cabelos-brit-nia-original-1200w-bsc12-64111": {
     "2026-12-08": 73.81,
@@ -749,11 +749,11 @@
   },
   "fogoes-cooktop-itatiaia-essencial-5-bocas-preto-38861": {
     "2026-12-08": 396.62,
-    "2026-12-09": 421.99
+    "2026-12-09": 417.0
   },
   "eletroportateis-climatizador-umidificador-ventilador-port-til-il-75173": {
     "2026-12-08": 465.5,
-    "2026-12-09": 465.5
+    "2026-12-09": 489.9
   },
   "eletroportateis-escova-ceramica-tourmaline-rotativa-rose-erb-01-86257": {
     "2026-12-08": 161.0,
@@ -761,7 +761,7 @@
   },
   "eletroportateis-forno-el-trico-de-bancada-110v-nardelli-top60-60-56294": {
     "2026-12-08": 519.9,
-    "2026-12-09": 519.9
+    "2026-12-09": 529.9
   },
   "lavadouras-m-quina-de-lavar-brastemp-14kg-branca-smart-sens-06815": {
     "2026-12-08": 1861.0,
@@ -809,11 +809,11 @@
   },
   "eletroportateis-processador-alimento-el-trico-triturador-alho-e-96274": {
     "2026-12-08": 25.0,
-    "2026-12-09": 25.0
+    "2026-12-09": 21.75
   },
   "eletroportateis-fritadeira-el-trica-afon-12l-bg-forno-oven-12-li-33035": {
     "2026-12-08": 503.64,
-    "2026-12-09": 503.64
+    "2026-12-09": 499.0
   },
   "eletroportateis-arno-genio-s-basic-dgs5-gris-33302": {
     "2026-12-08": 599.0,
@@ -905,11 +905,11 @@
   },
   "eletroportateis-frigobar-philco-47-litros-compacto-porta-revers-94294": {
     "2026-12-08": 699.9,
-    "2026-12-09": 699.9
+    "2026-12-09": 759.9
   },
   "eletroportateis-panela-de-press-o-el-trica-philco-ppp01p-6l-81457": {
     "2026-12-08": 332.1,
-    "2026-12-09": 332.1
+    "2026-12-09": 343.17
   },
   "eletroportateis-balan-a-corporal-de-bioimped-ncia-digital-blueto-03211": {
     "2026-12-08": 25.95,
@@ -1045,7 +1045,7 @@
   },
   "eletroportateis-depurador-slim-60cm-preto-dps161pt-suggar-85751": {
     "2026-12-08": 399.99,
-    "2026-12-09": 399.99
+    "2026-12-09": 429.99
   },
   "eletroportateis-mini-aspirador-de-p-betahome-port-til-120w-usb-s-70109": {
     "2026-12-08": 43.99,
@@ -1065,7 +1065,7 @@
   },
   "ar-condicionado-ar-split-ii-24000-elgin-ecohw-q-f-hjqi24c2wc-hjq-14359": {
     "2026-12-08": 6640.0,
-    "2026-12-09": 6640.0
+    "2026-12-09": 6940.0
   },
   "eletroportateis-vaporizador-de-roupas-port-til-passadeira-a-vapo-95395": {
     "2026-12-08": 149.98,
@@ -1073,7 +1073,7 @@
   },
   "eletroportateis-cadence-toast-san260-47364": {
     "2026-12-08": 74.99,
-    "2026-12-09": 74.99
+    "2026-12-09": 78.99
   },
   "eletroportateis-escova-secadora-brit-nia-bivolt-1300w-soft-bec07-48782": {
     "2026-12-08": 106.32,
@@ -1081,7 +1081,7 @@
   },
   "eletroportateis-batedeira-planet-ria-mondial-700w-bp-03-b-56659": {
     "2026-12-08": 309.7,
-    "2026-12-09": 278.73
+    "2026-12-09": 244.73
   },
   "eletroportateis-panela-de-arroz-el-trica-8-x-caras-midi-itatiaia-96862": {
     "2026-12-08": 173.21,
@@ -1089,7 +1089,7 @@
   },
   "eletroportateis-chaleira-el-trica-inox-1000w-desligamento-autom-97010": {
     "2026-12-08": 37.9,
-    "2026-12-09": 37.9
+    "2026-12-09": 39.9
   },
   "eletroportateis-espremedor-premium-mondial-30w-e-23-56826": {
     "2026-12-08": 71.82,
@@ -1097,7 +1097,7 @@
   },
   "eletroportateis-limpador-a-vapor-2500w-alta-press-o-port-til-vap-47728": {
     "2026-12-08": 209.6,
-    "2026-12-09": 209.6
+    "2026-12-09": 199.5
   },
   "eletroportateis-multiprocessador-philco-1700w-9-em-1-preto-pmp16-63008": {
     "2026-12-08": 334.0,
@@ -1129,7 +1129,7 @@
   },
   "eletroportateis-sanduicheira-el-trica-cadence-san400-preta-79023": {
     "2026-12-08": 110.9,
-    "2026-12-09": 115.25
+    "2026-12-09": 115.34
   },
   "fogoes-ventilador-e-exaustor-churrasqueira-fog-o-tron-2-01120": {
     "2026-12-08": 298.49,
@@ -1173,7 +1173,7 @@
   },
   "eletroportateis-micro-ondas-20l-prata-porta-espelhada-mastercook-59174": {
     "2026-12-08": 496.71,
-    "2026-12-09": 497.16
+    "2026-12-09": 492.1
   },
   "eletroportateis-fritadeira-sem-leo-air-fryer-4l-mondial-1500w-af-01440": {
     "2026-12-08": 278.96,
@@ -1201,7 +1201,7 @@
   },
   "eletroportateis-secador-de-cabelo-gd031-com-5-em-1-escova-hot-ai-67736": {
     "2026-12-08": 449.0,
-    "2026-12-09": 449.0
+    "2026-12-09": 426.55
   },
   "eletroportateis-micro-ondas-electrolux-20l-branco-com-fun-o-tira-15661": {
     "2026-12-08": 484.03,
@@ -1221,7 +1221,7 @@
   },
   "eletroportateis-cafeteira-el-trica-dolce-arome-mondial-550w-c-30-47848": {
     "2026-12-08": 91.61,
-    "2026-12-09": 91.61
+    "2026-12-09": 87.83
   },
   "eletroportateis-mini-balan-a-digital-de-bolso-e-alta-precis-o-0-53791": {
     "2026-12-08": 20.59,
@@ -1281,7 +1281,7 @@
   },
   "eletroportateis-extrator-de-frutas-mondial-turbo-premium-preto-2-26130": {
     "2026-12-08": 169.9,
-    "2026-12-09": 169.9
+    "2026-12-09": 164.9
   },
   "eletroportateis-chaleira-el-trica-inox-2-litros-jarra-desligamen-47589": {
     "2026-12-08": 43.99,
@@ -1301,7 +1301,7 @@
   },
   "eletroportateis-cafeteira-el-trica-15-x-caras-elgin-coffee-break-14860": {
     "2026-12-08": 72.55,
-    "2026-12-09": 72.55
+    "2026-12-09": 74.9
   },
   "eletroportateis-mixer-brit-nia-bmx400p-cor-preto-90212": {
     "2026-12-08": 159.9,
@@ -1309,7 +1309,7 @@
   },
   "fogoes-cooktop-5-bocas-a-g-s-atlas-agile-up-mega-chama-31117": {
     "2026-12-08": 433.1,
-    "2026-12-09": 433.1
+    "2026-12-09": 416.0
   },
   "eletroportateis-kit-5-l-mpadas-led-50w-bulbo-6500k-branco-frio-a-08188": {
     "2026-12-08": 65.22,
@@ -1317,7 +1317,7 @@
   },
   "eletroportateis-secador-de-cabelo-de-alta-velocidade-profissiona-53064": {
     "2026-12-08": 189.0,
-    "2026-12-09": 189.0
+    "2026-12-09": 173.88
   },
   "eletroportateis-prancha-lizze-extreme-profissional-de-tit-nio-ci-56684": {
     "2026-12-08": 439.0,
@@ -1389,7 +1389,7 @@
   },
   "eletroportateis-personal-blender-mondial-preto-prata-300w-dg-01-92744": {
     "2026-12-08": 166.5,
-    "2026-12-09": 166.5
+    "2026-12-09": 158.17
   },
   "eletroportateis-suporte-de-gal-o-garraf-o-gua-10l-20l-inox-bebed-74560": {
     "2026-12-08": 68.99,
@@ -1437,7 +1437,7 @@
   },
   "lavadouras-secadora-de-roupas-el-trica-e-aquecedor-de-ambie-64819": {
     "2026-12-08": 472.91,
-    "2026-12-09": 472.91
+    "2026-12-09": 549.9
   },
   "geladeiras-freezer-horizontal-electrolux-hb150-141l-degelo-41334": {
     "2026-12-08": 1582.0,
@@ -1449,7 +1449,7 @@
   },
   "eletroportateis-aspirador-de-p-vertical-1450w-electrolux-cabo-5-36686": {
     "2026-12-08": 245.32,
-    "2026-12-09": 245.32
+    "2026-12-09": 199.0
   },
   "eletroportateis-sanduicheira-el-trica-p-tia-grill-2-em-1-com-cha-32995": {
     "2026-12-08": 58.28,
@@ -1477,7 +1477,7 @@
   },
   "eletroportateis-escova-secadora-brit-nia-bes35-nanocer-mica-1300-92411": {
     "2026-12-08": 110.72,
-    "2026-12-09": 110.72
+    "2026-12-09": 111.55
   },
   "eletroportateis-inalador-nebulizador-port-til-bahrein-usb-pilha-47250": {
     "2026-12-08": 29.9,
@@ -1485,7 +1485,7 @@
   },
   "eletroportateis-secador-de-cabelos-style-azul-tiffany-2000w-taif-15146": {
     "2026-12-08": 170.51,
-    "2026-12-09": 170.51
+    "2026-12-09": 195.99
   },
   "eletroportateis-marmita-el-trica-yonks-1-5l-bivolt-60w-residenci-72495": {
     "2026-12-08": 63.48,
@@ -1501,7 +1501,7 @@
   },
   "eletroportateis-liquidificador-port-til-700w-c-2-jarras-to-go-bl-99708": {
     "2026-12-08": 157.99,
-    "2026-12-09": 157.99
+    "2026-12-09": 137.45
   },
   "eletroportateis-ventilador-de-parede-e-mesa-silencioso-180w-artr-97268": {
     "2026-12-08": 219.9,
@@ -1545,15 +1545,15 @@
   },
   "eletroportateis-purificador-hidrofiltros-facile-c3-gua-natural-s-84231": {
     "2026-12-08": 127.01,
-    "2026-12-09": 127.01
+    "2026-12-09": 129.93
   },
   "eletroportateis-kit-cozinha-mondial-liquidificador-batedeira-e-e-42209": {
     "2026-12-08": 292.47,
-    "2026-12-09": 292.47
+    "2026-12-09": 292.45
   },
   "eletroportateis-espremedor-de-fruta-industrial-metal-fenix-500w-96811": {
     "2026-12-08": 189.51,
-    "2026-12-09": 189.51
+    "2026-12-09": 188.36
   },
   "eletroportateis-centr-fuga-de-roupas-15kg-brit-nia-cesto-extragr-54960": {
     "2026-12-08": 469.2,
@@ -1621,7 +1621,7 @@
   },
   "eletroportateis-marmita-el-trica-t-rmica-port-til-1-5l-bivolt-pa-36904": {
     "2026-12-08": 46.71,
-    "2026-12-09": 46.71
+    "2026-12-09": 51.9
   },
   "eletroportateis-ferro-de-passar-roupa-seco-black-decker-the-clas-69614": {
     "2026-12-08": 121.4,
@@ -1637,7 +1637,7 @@
   },
   "eletroportateis-chapinha-prancha-de-cabelo-lizze-supreme-profiss-99236": {
     "2026-12-08": 507.95,
-    "2026-12-09": 507.95
+    "2026-12-09": 491.39
   },
   "eletroportateis-climatizador-de-ar-ventilador-portatil-600ml-gra-02214": {
     "2026-12-08": 47.79,
@@ -1645,7 +1645,7 @@
   },
   "eletroportateis-escova-secadora-ga-ma-eleganza-plus-bivolt-74140": {
     "2026-12-08": 144.8,
-    "2026-12-09": 144.8
+    "2026-12-09": 144.81
   },
   "eletroportateis-chapinha-prancha-alisadora-tecnologia-nano-titan-39448": {
     "2026-12-08": 54.59,
@@ -1673,7 +1673,7 @@
   },
   "eletroportateis-extratora-de-sujeira-port-til-wap-spot-cleaner-w-73484": {
     "2026-12-08": 539.9,
-    "2026-12-09": 539.9
+    "2026-12-09": 496.71
   },
   "eletroportateis-ventilador-mallory-coluna-chronos-dourado-95615": {
     "2026-12-08": 211.65,
@@ -1697,7 +1697,7 @@
   },
   "ar-condicionado-ar-condicionado-split-smart-inverter-lg-ia-9k-fr-75507": {
     "2026-12-08": 1994.0,
-    "2026-12-09": 1927.0
+    "2026-12-09": 2099.0
   },
   "eletroportateis-panela-el-trica-electrolux-vapor-arroz-capacidad-78833": {
     "2026-12-08": 189.05,
@@ -1733,7 +1733,7 @@
   },
   "eletroportateis-mixer-britania-3-em-1-cor-preta-500w-bmx400p-127-10132": {
     "2026-12-08": 159.0,
-    "2026-12-09": 159.0
+    "2026-12-09": 299.0
   },
   "eletroportateis-secador-de-cabelo-brit-nia-motor-bldc-1450w-bsd1-20666": {
     "2026-12-08": 406.0,
@@ -1773,7 +1773,7 @@
   },
   "eletroportateis-fritadeira-air-fryer-philco-paf16a-4-em-1-painel-95626": {
     "2026-12-08": 584.91,
-    "2026-12-09": 584.91
+    "2026-12-09": 649.9
   },
   "eletroportateis-chaleira-el-trica-inox-2-litros-1500w-jarra-desl-22317": {
     "2026-12-08": 39.59,
@@ -1781,7 +1781,7 @@
   },
   "eletroportateis-escova-secadora-profissional-1200w-3-em-1-alisa-87318": {
     "2026-12-08": 44.8,
-    "2026-12-09": 44.8
+    "2026-12-09": 39.93
   },
   "eletroportateis-ferro-a-vapor-1300w-azul-kian-65282": {
     "2026-12-08": 52.29,
@@ -1849,7 +1849,7 @@
   },
   "eletroportateis-climatizador-ventilador-goar-60cm-230w-parede-um-73466": {
     "2026-12-08": 892.39,
-    "2026-12-09": 892.39
+    "2026-12-09": 911.79
   },
   "eletroportateis-mixer-power-inox-3-em-1-600w-elgin-lunar-16461": {
     "2026-12-08": 116.0,
@@ -1901,7 +1901,7 @@
   },
   "ar-condicionado-ar-condicionado-inverter-12k-hisense-eco-plus-ii-18726": {
     "2026-12-08": 2377.0,
-    "2026-12-09": 2307.0
+    "2026-12-09": 2377.0
   },
   "eletroportateis-escova-secadora-alisadora-elgin-agile-glossy-rox-79117": {
     "2026-12-08": 74.1,
@@ -1909,7 +1909,7 @@
   },
   "eletroportateis-liquidificador-turbo-mondial-1100w-l-1100-bi-14858": {
     "2026-12-08": 128.99,
-    "2026-12-09": 127.28
+    "2026-12-09": 127.3
   },
   "eletroportateis-aspirador-de-p-e-gua-inox-turbo-12-litros-1200w-90174": {
     "2026-12-08": 369.9,
@@ -1941,7 +1941,7 @@
   },
   "eletroportateis-processador-de-alimentos-mini-500ml-el-trico-kia-14285": {
     "2026-12-08": 64.0,
-    "2026-12-09": 65.57
+    "2026-12-09": 65.0
   },
   "eletroportateis-prancha-de-cabelo-bpr04-linha-viih-tube-230c-bri-42177": {
     "2026-12-08": 113.0,
@@ -2005,7 +2005,7 @@
   },
   "eletroportateis-chaleira-el-trica-propius-de-inox-1-8l-com-desli-66703": {
     "2026-12-08": 34.11,
-    "2026-12-09": 34.11
+    "2026-12-09": 37.9
   },
   "eletroportateis-mixer-bmx360-2-em-1-350w-com-l-minas-pro-maxx-pr-98309": {
     "2026-12-08": 147.0,
@@ -2029,7 +2029,7 @@
   },
   "lavadouras-tanquinho-colormaq-lavadora-roupas-semi-autom-ti-52960": {
     "2026-12-08": 417.51,
-    "2026-12-09": 417.51
+    "2026-12-09": 441.51
   },
   "eletroportateis-cozedor-de-ovos-rezzet-autom-tico-para-7-ovos-co-75350": {
     "2026-12-08": 36.1,
@@ -2081,7 +2081,7 @@
   },
   "lavadouras-m-quina-de-lavar-autom-tica-consul-hasta-12kg-br-16630": {
     "2026-12-08": 1547.0,
-    "2026-12-09": 1547.0
+    "2026-12-09": 1538.0
   },
   "eletroportateis-churrasqueira-el-trica-mondial-1200w-ch-07-58780": {
     "2026-12-08": 159.9,
@@ -2109,7 +2109,7 @@
   },
   "eletroportateis-liquidificador-turbo-full-mondial-900w-l-900-fb-58791": {
     "2026-12-08": 104.44,
-    "2026-12-09": 101.42
+    "2026-12-09": 101.41
   },
   "geladeiras-geladeira-consul-frost-free-455-litros-duplex-in-92219": {
     "2026-12-08": 3665.0,
@@ -2177,7 +2177,7 @@
   },
   "eletroportateis-multiprocessador-turbo-chef-9-em-1-mondial-1000w-14323": {
     "2026-12-08": 331.48,
-    "2026-12-09": 326.02
+    "2026-12-09": 325.79
   },
   "eletroportateis-pe-a-reposi-o-termostato-air-fryer-ce13-ce14-ce0-84911": {
     "2026-12-08": 69.73,
@@ -2221,7 +2221,7 @@
   },
   "eletroportateis-churrasqueira-el-trica-inma-bbq-prime-com-dep-si-46374": {
     "2026-12-08": 109.41,
-    "2026-12-09": 109.41
+    "2026-12-09": 95.19
   },
   "eletroportateis-ventilador-de-parede-industrial-ventisol-vp1m2-d-83328": {
     "2026-12-08": 1023.0,
@@ -2393,7 +2393,7 @@
   },
   "ar-condicionado-ar-condicionado-split-electrolux-maxcomfort-inve-36172": {
     "2026-12-08": 2699.0,
-    "2026-12-09": 2699.0
+    "2026-12-09": 2562.0
   },
   "eletroportateis-modelador-de-cachos-autom-tico-4-em-1-profission-84292": {
     "2026-12-08": 192.99,
@@ -2409,7 +2409,7 @@
   },
   "eletroportateis-nebulizador-portatil-silencioso-mastro-bocal-adu-08115": {
     "2026-12-08": 29.89,
-    "2026-12-09": 29.89
+    "2026-12-09": 25.79
   },
   "eletroportateis-fritadeira-air-fryer-dual-duplo-cesto-8l-mondial-06472": {
     "2026-12-08": 626.99,
@@ -2453,7 +2453,7 @@
   },
   "eletroportateis-cozedor-de-ovos-el-trico-port-til-a-vapor-para-a-03825": {
     "2026-12-08": 37.99,
-    "2026-12-09": 37.99
+    "2026-12-09": 39.99
   },
   "eletroportateis-correia-para-batedeira-planet-ria-mondial-bp01-b-73832": {
     "2026-12-08": 19.8,
@@ -2485,7 +2485,7 @@
   },
   "eletroportateis-chaleira-el-trica-unitermi-atacama-inox-de-1-8-l-30855": {
     "2026-12-08": 45.79,
-    "2026-12-09": 45.79
+    "2026-12-09": 39.84
   },
   "eletroportateis-grill-e-sanduicheira-pgr21pi-maxx-clean-1000w-ci-07361": {
     "2026-12-08": 99.9,
@@ -2509,7 +2509,7 @@
   },
   "eletroportateis-balan-a-digital-bioimped-ncia-smart-bluetooth-in-95612": {
     "2026-12-08": 28.99,
-    "2026-12-09": 27.54
+    "2026-12-09": 28.99
   },
   "eletroportateis-mini-processador-el-trico-de-alimentos-preto-tri-90404": {
     "2026-12-08": 69.99,
@@ -2529,7 +2529,7 @@
   },
   "fogoes-fog-o-4-bocas-atlas-coliseum-plus-preto-a-g-s-co-12822": {
     "2026-12-08": 619.0,
-    "2026-12-09": 619.0
+    "2026-12-09": 669.0
   },
   "eletroportateis-aspirador-de-p-vertical-1350w-1-litro-apv1350-tu-69910": {
     "2026-12-08": 121.94,
@@ -2553,7 +2553,7 @@
   },
   "eletroportateis-marmita-el-trica-carro-casa-12v-24v-110v-220v-po-94648": {
     "2026-12-08": 47.49,
-    "2026-12-09": 47.49
+    "2026-12-09": 49.99
   },
   "eletroportateis-purificador-de-gua-lorenzetti-acqua-due-parede-b-65256": {
     "2026-12-08": 104.9,
@@ -2577,11 +2577,11 @@
   },
   "ar-condicionado-ar-condicionado-dual-inverter-lg-compact-ai-9000-80076": {
     "2026-12-08": 2259.0,
-    "2026-12-09": 2259.0
+    "2026-12-09": 2159.0
   },
   "fogoes-fog-o-cooktop-de-indu-o-philco-4-bocas-pct40a-9-61404": {
     "2026-12-08": 1014.0,
-    "2026-12-09": 1014.0
+    "2026-12-09": 1025.0
   },
   "eletroportateis-escova-modeladora-philco-pec17a-revestimento-cer-43917": {
     "2026-12-08": 139.9,
@@ -2629,7 +2629,7 @@
   },
   "eletroportateis-forno-el-trico-philco-50l-dupla-resist-ncia-pfe5-61637": {
     "2026-12-08": 442.29,
-    "2026-12-09": 439.3
+    "2026-12-09": 439.26
   },
   "fogoes-fog-o-mueller-tit-nio-5b-com-mesa-esmaltada-mfi5-34412": {
     "2026-12-08": 789.9,
@@ -2645,7 +2645,7 @@
   },
   "eletroportateis-climatizador-de-ar-port-til-umidificador-zellox-36527": {
     "2026-12-08": 295.83,
-    "2026-12-09": 267.27
+    "2026-12-09": 295.24
   },
   "ar-condicionado-ar-condicionado-hw-lg-dual-voice-ai-12k-inverter-15862": {
     "2026-12-08": 2699.0,
@@ -2689,11 +2689,11 @@
   },
   "eletroportateis-ferro-de-passar-seco-vapor-electrolux-efficient-98666": {
     "2026-12-08": 95.61,
-    "2026-12-09": 95.61
+    "2026-12-09": 109.9
   },
   "eletroportateis-maquina-de-costura-portatil-eletrica-multifuncio-32673": {
     "2026-12-08": 124.4,
-    "2026-12-09": 124.4
+    "2026-12-09": 142.99
   },
   "geladeiras-freezer-horizontal-philco-dupla-fun-o-140l-pfh16-93945": {
     "2026-12-08": 1299.0,
@@ -2721,7 +2721,7 @@
   },
   "eletroportateis-mixer-de-m-o-200w-compacto-leve-e-ergon-mico-mix-97125": {
     "2026-12-08": 55.9,
-    "2026-12-09": 82.72
+    "2026-12-09": 81.07
   },
   "geladeiras-freezer-horizontal-electrolux-95l-inverter-bivol-00270": {
     "2026-12-08": 1220.0,
@@ -2729,7 +2729,7 @@
   },
   "eletroportateis-panela-de-press-o-el-trica-ppe-102-6l-kian-inox-12220": {
     "2026-12-08": 335.0,
-    "2026-12-09": 335.0
+    "2026-12-09": 291.45
   },
   "ar-condicionado-defletor-de-ar-condicionado-acr-lico-80cm-87046": {
     "2026-12-08": 129.9,
@@ -2765,7 +2765,7 @@
   },
   "eletroportateis-inalador-nebulizador-compressor-gtech-infantil-a-33204": {
     "2026-12-08": 108.98,
-    "2026-12-09": 108.98
+    "2026-12-09": 104.19
   },
   "eletroportateis-bebedouro-bbe12p-aquaplus-para-10l-ou-20l-brit-n-76669": {
     "2026-12-08": 325.43,
@@ -2789,7 +2789,7 @@
   },
   "eletroportateis-purificador-de-gua-refrigerado-everest-star-prat-50447": {
     "2026-12-08": 1304.0,
-    "2026-12-09": 1304.0
+    "2026-12-09": 1289.0
   },
   "eletroportateis-inalador-nebulizador-port-til-bahrein-usb-pilha-42379": {
     "2026-12-08": 29.9,
@@ -2841,7 +2841,7 @@
   },
   "eletroportateis-brit-nia-bas1295p-aspirador-de-p-2-em-1-1250w-pr-72076": {
     "2026-12-08": 149.9,
-    "2026-12-09": 149.9
+    "2026-12-09": 131.91
   },
   "geladeiras-geladeira-consul-frost-free-412-litros-duplex-in-95485": {
     "2026-12-08": 2999.0,
@@ -2885,7 +2885,7 @@
   },
   "eletroportateis-rob-aspirador-positivo-pra90-3-em-1-varre-aspira-45936": {
     "2026-12-08": 384.9,
-    "2026-12-09": 395.92
+    "2026-12-09": 384.9
   },
   "eletroportateis-nebulizador-compressor-omron-inalar-compact-ne-c-90959": {
     "2026-12-08": 110.33,
@@ -2929,7 +2929,7 @@
   },
   "eletroportateis-aspirador-de-p-e-gua-electrolux-1400w-12-litros-84524": {
     "2026-12-08": 323.1,
-    "2026-12-09": 323.1
+    "2026-12-09": 249.0
   },
   "eletroportateis-micro-ondas-philco-28l-1100w-limpa-f-cil-tira-od-45882": {
     "2026-12-08": 529.0,
@@ -2941,7 +2941,7 @@
   },
   "lavadouras-m-quina-de-lavar-branca-consul-12kg-com-dosagem-87779": {
     "2026-12-08": 1547.0,
-    "2026-12-09": 1547.0
+    "2026-12-09": 1538.0
   },
   "eletroportateis-liquidificador-philco-2-7l-4-velocidades-1050w-p-72533": {
     "2026-12-08": 105.0,
@@ -2981,7 +2981,7 @@
   },
   "lavadouras-m-quina-de-lavar-roupas-14kg-wave-agitator-branc-54510": {
     "2026-12-08": 1597.0,
-    "2026-12-09": 1597.0
+    "2026-12-09": 1614.0
   },
   "eletroportateis-liquidificador-easy-power-mondial-branco-550w-l-37249": {
     "2026-12-08": 84.46,
@@ -3005,7 +3005,7 @@
   },
   "eletroportateis-espremedor-turbo-citrus-mondial-25w-e-01-58035": {
     "2026-12-08": 63.31,
-    "2026-12-09": 63.31
+    "2026-12-09": 61.26
   },
   "eletroportateis-climatizador-de-ar-prime-air-8l-4-em-1-acl08a-09137": {
     "2026-12-08": 279.9,
@@ -3057,7 +3057,7 @@
   },
   "eletroportateis-ventilador-de-mesa-arno-air-force-va46-40cm-6-p-59947": {
     "2026-12-08": 279.0,
-    "2026-12-09": 239.9
+    "2026-12-09": 191.92
   },
   "eletroportateis-balan-a-digital-cozinha-fitness-inox-10kg-alimen-08651": {
     "2026-12-08": 23.9,
@@ -3081,7 +3081,7 @@
   },
   "ar-condicionado-ar-cond-split-lg-dual-inverter-ai-voice-12000-bt-77592": {
     "2026-12-08": 2849.0,
-    "2026-12-09": 2849.0
+    "2026-12-09": 2789.0
   },
   "eletroportateis-air-fryer-oven-philco-16l-digital-com-visor-paf1-24273": {
     "2026-12-08": 416.13,
@@ -3137,7 +3137,7 @@
   },
   "eletroportateis-chapinha-profissional-taiff-placas-de-cer-mica-c-70870": {
     "2026-12-08": 245.86,
-    "2026-12-09": 245.86
+    "2026-12-09": 233.57
   },
   "lavadouras-tanquinho-de-lavar-roupa-mueller-big-20-1kg-com-19732": {
     "2026-12-08": 781.9,
@@ -3229,7 +3229,7 @@
   },
   "eletroportateis-panela-de-arroz-el-trica-10-x-caras-1-8-litros-i-95913": {
     "2026-12-08": 166.24,
-    "2026-12-09": 166.24
+    "2026-12-09": 157.49
   },
   "eletroportateis-cafeteira-el-trica-dolce-arome-mondial-550w-c-43-79397": {
     "2026-12-08": 129.0,
@@ -3285,7 +3285,7 @@
   },
   "ar-condicionado-ar-condicionado-split-lg-dual-inverter-ai-voice-20513": {
     "2026-12-08": 2898.0,
-    "2026-12-09": 2898.0
+    "2026-12-09": 2688.0
   },
   "eletroportateis-liquidificador-brit-nia-2-6l-diamante-1100-preto-62232": {
     "2026-12-08": 85.41,
@@ -3357,7 +3357,7 @@
   },
   "eletroportateis-sorveteira-el-trica-cuisinart-ice-1-5l-127v-orig-76140": {
     "2026-12-08": 2079.0,
-    "2026-12-09": 2079.0
+    "2026-12-09": 2135.0
   },
   "eletroportateis-marmita-el-trica-bivolt-1-3-litros-40w-marmiteir-51323": {
     "2026-12-08": 39.9,
@@ -3377,7 +3377,7 @@
   },
   "lavadouras-tanquinho-m-quina-de-lavar-roupas-semi-auto-20-5-01401": {
     "2026-12-08": 474.9,
-    "2026-12-09": 474.9
+    "2026-12-09": 454.91
   },
   "eletroportateis-bebedouro-libell-industrial-press-o-refrigerado-60012": {
     "2026-12-08": 859.99,
@@ -3389,11 +3389,11 @@
   },
   "eletroportateis-rob-aspirador-passa-pano-redroad-r11-inteligente-55816": {
     "2026-12-08": 1399.0,
-    "2026-12-09": 1320.0
+    "2026-12-09": 1517.0
   },
   "eletroportateis-secador-de-cabelo-gama-italy-eleganza-plus-2100w-58922": {
     "2026-12-08": 143.14,
-    "2026-12-09": 143.14
+    "2026-12-09": 143.5
   },
   "eletroportateis-chaleira-el-trica-bravee-ultra-inox-1-8l-desliga-48252": {
     "2026-12-08": 38.33,
@@ -3429,7 +3429,7 @@
   },
   "lavadouras-m-quina-de-lavar-brastemp-14kg-cinza-smart-senso-07525": {
     "2026-12-08": 1993.0,
-    "2026-12-09": 1993.0
+    "2026-12-09": 2022.0
   },
   "eletroportateis-20000mah-ventilador-port-til-recarreg-vel-para-a-45699": {
     "2026-12-08": 319.2,
@@ -3473,7 +3473,7 @@
   },
   "eletroportateis-passadeira-de-roupa-vapor-vertical-steamer-profi-30843": {
     "2026-12-08": 329.99,
-    "2026-12-09": 329.99
+    "2026-12-09": 338.0
   },
   "eletroportateis-m-quina-de-costura-genius-plus-jx-4035-elgin-cor-01682": {
     "2026-12-08": 725.17,
@@ -3569,7 +3569,7 @@
   },
   "tvs-televisi-n-tcl-75-class-q-series-4k-uhd-hdr-qled-92116": {
     "2026-12-08": 2616.0,
-    "2026-12-09": 2616.0
+    "2026-12-09": 2576.0
   },
   "eletronicos-fonte-chaveada-15a-24v-chave-110-220v-500w-22561": {
     "2026-12-08": 59.99,
@@ -3597,7 +3597,7 @@
   },
   "som-audio-fone-de-ouvido-bluetooth-sem-fio-headset-regul-v-19946": {
     "2026-12-08": 29.99,
-    "2026-12-09": 29.99
+    "2026-12-09": 28.99
   },
   "som-audio-caixa-de-som-bluetooth-potente-amplificada-1000w-18460": {
     "2026-12-08": 279.0,
@@ -3689,7 +3689,7 @@
   },
   "som-audio-fone-de-ouvido-bluetooth-tws-esportivo-com-ganch-59529": {
     "2026-12-08": 49.34,
-    "2026-12-09": 43.9
+    "2026-12-09": 49.34
   },
   "eletronicos-speaker-philco-connection-bluetooth-v-5-3-50w-pb-11700": {
     "2026-12-08": 246.05,
@@ -3709,7 +3709,7 @@
   },
   "som-audio-caixa-de-som-boombox-aiwa-aws-bbs-01-b-200w-ip66-46231": {
     "2026-12-08": 1409.0,
-    "2026-12-09": 1473.0
+    "2026-12-09": 1400.0
   },
   "som-audio-caixa-de-som-inteligente-xiaomi-com-google-assis-99378": {
     "2026-12-08": 397.9,
@@ -3717,7 +3717,7 @@
   },
   "som-audio-fone-de-ouvido-bluetooth-sem-fio-over-ear-air-to-49778": {
     "2026-12-08": 39.9,
-    "2026-12-09": 39.9
+    "2026-12-09": 38.7
   },
   "tvs-smart-tv-aiwa-32-android-hd-borda-ultrafina-hdr1-57861": {
     "2026-12-08": 979.0,
@@ -3861,7 +3861,7 @@
   },
   "som-audio-alaxe-caixa-de-som-inteligente-comando-voz-port-65142": {
     "2026-12-08": 56.9,
-    "2026-12-09": 56.9
+    "2026-12-09": 59.9
   },
   "som-audio-fone-bluetooth-5-4-sem-fio-tws-kaidi-kd780-grave-47442": {
     "2026-12-08": 38.39,
@@ -3881,7 +3881,7 @@
   },
   "tvs-smart-tv-philips-32-hd-32phg6910-78-wi-fi-05034": {
     "2026-12-08": 1187.0,
-    "2026-12-09": 1032.0
+    "2026-12-09": 1068.0
   },
   "eletronicos-2-bateria-lanterna-t9-t12-p90-recarreg-vel-26650-39586": {
     "2026-12-08": 39.61,
@@ -3941,7 +3941,7 @@
   },
   "som-audio-fone-de-ouvido-bluetooth-bateria-de-longa-dura-o-24051": {
     "2026-12-08": 26.49,
-    "2026-12-09": 26.49
+    "2026-12-09": 25.99
   },
   "som-audio-caixa-de-som-bluetooth-tws-port-til-est-reo-hifi-09387": {
     "2026-12-08": 162.96,
@@ -3961,7 +3961,7 @@
   },
   "som-audio-caixa-de-som-jbl-partybox-330-280w-rms-luzes-rgb-09416": {
     "2026-12-08": 2745.0,
-    "2026-12-09": 2745.0
+    "2026-12-09": 2766.0
   },
   "tvs-smart-tv-tcl-40-polegadas-qled-full-hd-s5k-wifi-05066": {
     "2026-12-08": 1599.0,
@@ -4013,7 +4013,7 @@
   },
   "som-audio-fone-de-ouvido-on-ear-jbl-tune-530bt-jbl-pure-ba-26567": {
     "2026-12-08": 197.0,
-    "2026-12-09": 197.0
+    "2026-12-09": 204.9
   },
   "tvs-smart-tv-tcl-65-polegadas-qled-4k-t6c-wifi-bluet-76821": {
     "2026-12-08": 3525.0,
@@ -4109,7 +4109,7 @@
   },
   "som-audio-caixa-de-som-bluetooth-hi-fi-amplificada-rgb-tws-30959": {
     "2026-12-08": 189.99,
-    "2026-12-09": 122.02
+    "2026-12-09": 128.44
   },
   "som-audio-processador-stx2496bt-stetsom-crossover-bluetoot-87252": {
     "2026-12-08": 895.09,
@@ -4233,7 +4233,7 @@
   },
   "tvs-basike-caixa-de-som-port-til-com-bluetooth-boomb-17295": {
     "2026-12-08": 347.72,
-    "2026-12-09": 347.72
+    "2026-12-09": 366.02
   },
   "som-audio-fone-de-ouvido-bluetooth-sem-fio-wireless-tws-an-89039": {
     "2026-12-08": 42.79,
@@ -4269,7 +4269,7 @@
   },
   "som-audio-caixa-de-som-bluetooth-port-til-6-5-3000mah-kara-62561": {
     "2026-12-08": 285.0,
-    "2026-12-09": 285.0
+    "2026-12-09": 284.0
   },
   "som-audio-caixinha-de-som-bluetooth-com-2-microfones-karao-46421": {
     "2026-12-08": 44.9,
@@ -4309,7 +4309,7 @@
   },
   "eletronicos-mini-projetor-port-til-smart-4k-full-hd-1080p-12-47739": {
     "2026-12-08": 218.49,
-    "2026-12-09": 218.49
+    "2026-12-09": 200.09
   },
   "som-audio-caixa-de-som-port-til-boombox-bluetooth-waaw-by-97649": {
     "2026-12-08": 1419.0,
@@ -4361,7 +4361,7 @@
   },
   "som-audio-caixa-de-som-port-til-600w-bluetooth-com-luz-708-27449": {
     "2026-12-08": 280.0,
-    "2026-12-09": 300.0
+    "2026-12-09": 285.0
   },
   "tvs-smart-tv-tcl-55-polegadas-qled-4k-t6c-wifi-bluet-89031": {
     "2026-12-08": 2608.0,
@@ -4421,7 +4421,7 @@
   },
   "eletronicos-kit-24-pilhas-aa-panasonic-comum-pequna-m-dia-47990": {
     "2026-12-08": 40.29,
-    "2026-12-09": 40.29
+    "2026-12-09": 42.29
   },
   "som-audio-fone-i12-tws-bluetooth-5-0-touch-para-ios-e-andr-87130": {
     "2026-12-08": 24.68,
@@ -4429,7 +4429,7 @@
   },
   "eletronicos-fonte-slim-12v-chaveada-36w-3a-bivolt-para-perfi-88734": {
     "2026-12-08": 23.18,
-    "2026-12-09": 23.18
+    "2026-12-09": 22.95
   },
   "tvs-mini-game-port-til-infantil-divers-o-presente-co-71929": {
     "2026-12-08": 48.88,
@@ -4453,11 +4453,11 @@
   },
   "tvs-projetor-hy320-davely-smart-tv-android-wifi-6-39-25461": {
     "2026-12-08": 263.86,
-    "2026-12-09": 263.86
+    "2026-12-09": 249.9
   },
   "tvs-smart-tv-tcl-43-polegadas-qled-full-hd-s5k-wifi-51572": {
     "2026-12-08": 1712.0,
-    "2026-12-09": 1823.0
+    "2026-12-09": 1712.0
   },
   "eletronicos-lictin-2-4-ghz-drone-de-r-dio-controle-em-format-24054": {
     "2026-12-08": 164.89,
@@ -4529,7 +4529,7 @@
   },
   "tvs-smart-tv-box-android-10-4k-wi-fi-2gb-ram-16gb-ne-76952": {
     "2026-12-08": 183.9,
-    "2026-12-09": 183.9
+    "2026-12-09": 174.7
   },
   "som-audio-alaxe-caixa-de-som-inteligente-comando-voz-port-14636": {
     "2026-12-08": 47.11,
@@ -4601,7 +4601,7 @@
   },
   "eletronicos-controle-remoto-projetor-hy300-hy320-magcub-4k-u-29596": {
     "2026-12-08": 39.9,
-    "2026-12-09": 39.9
+    "2026-12-09": 24.89
   },
   "som-audio-suporte-para-caixa-de-som-regul-vel-com-bucha-e-28538": {
     "2026-12-08": 42.5,
@@ -4621,7 +4621,7 @@
   },
   "tvs-smart-tv-43-philips-full-hd-led-titan-os-preto-b-38720": {
     "2026-12-08": 1670.0,
-    "2026-12-09": 1670.0
+    "2026-12-09": 1850.0
   },
   "celulares-apple-iphone-15-pro-max-256gb-original-apple-env-71806": {
     "2026-12-08": 5092.0,
@@ -4653,7 +4653,7 @@
   },
   "acessorios-relogio-inteligente-smartwatch-t900-s10-ultra-pr-44148": {
     "2026-12-08": 78.99,
-    "2026-12-09": 120.0
+    "2026-12-09": 78.99
   },
   "acessorios-smartwatch-d20-rel-gio-inteligente-bluetooth-and-19487": {
     "2026-12-08": 18.94,
@@ -4665,7 +4665,7 @@
   },
   "acessorios-carregador-sem-fio-indu-o-r-pida-com-led-preto-e-79368": {
     "2026-12-08": 35.99,
-    "2026-12-09": 34.09
+    "2026-12-09": 35.99
   },
   "acessorios-rel-gio-digital-smartwatch-gotwire-pro-com-fone-20508": {
     "2026-12-08": 46.53,
@@ -4721,7 +4721,7 @@
   },
   "acessorios-carregador-port-til-power-bank-20-000mah-turbo-c-41698": {
     "2026-12-08": 86.91,
-    "2026-12-09": 86.91
+    "2026-12-09": 89.9
   },
   "celulares-microfone-lapela-duplo-anti-ru-do-tipo-c-e-light-52967": {
     "2026-12-08": 66.99,
@@ -4741,7 +4741,7 @@
   },
   "acessorios-kit-carregador-cabo-lightning-original-apple-iph-91623": {
     "2026-12-08": 152.37,
-    "2026-12-09": 189.99
+    "2026-12-09": 199.99
   },
   "celulares-celular-hotwav-a18-pro-max-256gb-6gb-ram-nfc-120-06754": {
     "2026-12-08": 1638.0,
@@ -4773,7 +4773,7 @@
   },
   "acessorios-carregador-port-til-power-bank-20-000mah-turbo-c-15778": {
     "2026-12-08": 89.9,
-    "2026-12-09": 89.9
+    "2026-12-09": 76.9
   },
   "celulares-xiaomi-redmi-note-17-5g-dual-sim-256gb-desbloque-13840": {
     "2026-12-08": 2168.0,
@@ -4813,11 +4813,11 @@
   },
   "acessorios-suporte-de-celular-para-cabeca-filmagem-primeira-93334": {
     "2026-12-08": 46.99,
-    "2026-12-09": 46.99
+    "2026-12-09": 43.99
   },
   "acessorios-smartwatch-a-prova-d-gua-mede-press-o-arterial-g-95467": {
     "2026-12-08": 112.6,
-    "2026-12-09": 112.6
+    "2026-12-09": 101.99
   },
   "celulares-smartphone-motorola-moto-g06-256gb-4gb-ram-e-cam-25576": {
     "2026-12-08": 872.1,
@@ -4837,7 +4837,7 @@
   },
   "acessorios-rel-gio-inteligente-smartwatch-alexa-chamadas-no-35385": {
     "2026-12-08": 141.73,
-    "2026-12-09": 129.99
+    "2026-12-09": 141.73
   },
   "celulares-samsung-galaxy-s25-5g-256gb-12gb-c-mera-tripla-p-19644": {
     "2026-12-08": 3898.0,
@@ -4861,7 +4861,7 @@
   },
   "celulares-celular-xiaomi-poco-x8-pro-512gb-12gb-amoled-ori-17602": {
     "2026-12-08": 3561.0,
-    "2026-12-09": 3561.0
+    "2026-12-09": 3686.0
   },
   "acessorios-relogio-champion-smart-033-prova-d-agua-pulseira-74504": {
     "2026-12-08": 239.0,
@@ -4937,7 +4937,7 @@
   },
   "celulares-smartphone-g17-tela-6-7-polegadas-256gb-4g-c-mer-40013": {
     "2026-12-08": 1044.0,
-    "2026-12-09": 1044.0
+    "2026-12-09": 949.05
   },
   "acessorios-carregador-port-til-power-bank-turbo-inova-10000-69857": {
     "2026-12-08": 89.04,
@@ -4957,7 +4957,7 @@
   },
   "acessorios-rel-gio-inteligente-smartwatch-alexa-chamadas-no-11437": {
     "2026-12-08": 134.99,
-    "2026-12-09": 127.99
+    "2026-12-09": 134.99
   },
   "celulares-smartphone-motorola-moto-g86-5g-tela-6-7-poled-2-22504": {
     "2026-12-08": 1999.0,
@@ -4969,7 +4969,7 @@
   },
   "celulares-xiaomi-poco-x7-pro-dual-sim-nfc-5g-512gb-preto-1-85684": {
     "2026-12-08": 2789.0,
-    "2026-12-09": 2936.0
+    "2026-12-09": 2736.0
   },
   "acessorios-smartwatch-foxbox-sport-com-tela-de-1-39-para-ho-66034": {
     "2026-12-08": 162.0,
@@ -5033,7 +5033,7 @@
   },
   "acessorios-power-bank-20000mah-22-5w-turbo-carregador-port-78132": {
     "2026-12-08": 84.06,
-    "2026-12-09": 84.06
+    "2026-12-09": 98.9
   },
   "celulares-iphone-18-pro-de-256-gb-glacial-distribuidor-aut-32428": {
     "2026-12-08": 9908.0,
@@ -5073,7 +5073,7 @@
   },
   "celulares-celular-samsung-galaxy-a17-5g-com-ia-128gb-4gb-r-28336": {
     "2026-12-08": 1034.0,
-    "2026-12-09": 1034.0
+    "2026-12-09": 1011.0
   },
   "celulares-xiaomi-poco-c81-pro-128gb-4gb-ram-6000mah-120hz-51337": {
     "2026-12-08": 1078.0,
@@ -5137,7 +5137,7 @@
   },
   "acessorios-xiaomi-redmi-15c256gb16-ram-original-fone-relogi-53564": {
     "2026-12-08": 1454.0,
-    "2026-12-09": 1265.0
+    "2026-12-09": 1454.0
   },
   "acessorios-xiaomi-note-17-pro-max-512gb-8gb-8gb-global-pret-54354": {
     "2026-12-08": 3699.0,
@@ -5237,7 +5237,7 @@
   },
   "celulares-iphone-18-pro-max-256gb-preto-distribuidor-autor-25561": {
     "2026-12-08": 10734.0,
-    "2026-12-09": 10815.0
+    "2026-12-09": 10896.0
   },
   "acessorios-rel-gio-smartwatch-xiaomi-mi-band-10-global-pret-57329": {
     "2026-12-08": 291.45,
@@ -5269,7 +5269,7 @@
   },
   "celulares-smartphone-samsung-galaxy-a36-5g-128gb-6gb-ram-c-15658": {
     "2026-12-08": 1399.0,
-    "2026-12-09": 1399.0
+    "2026-12-09": 1367.0
   },
   "acessorios-rel-gio-inteligente-smartwatch-novante-masculino-85023": {
     "2026-12-08": 229.99,
@@ -5329,7 +5329,7 @@
   },
   "acessorios-foxbox-rel-gio-inteligente-homens-smartwatches-c-00546": {
     "2026-12-08": 167.99,
-    "2026-12-09": 184.76
+    "2026-12-09": 167.99
   },
   "acessorios-tampa-de-vidro-traseira-compat-vel-iph-11-sem-le-61656": {
     "2026-12-08": 22.9,
@@ -5537,7 +5537,7 @@
   },
   "informatica-monitor-pc-19-polegadas-hdmi-led-hd-60hz-vx190x-68172": {
     "2026-12-08": 229.98,
-    "2026-12-09": 229.98
+    "2026-12-09": 206.09
   },
   "informatica-fone-de-ouvido-bluetooth-dapon-h02d-bluetooth-5-77807": {
     "2026-12-08": 75.66,
@@ -5597,7 +5597,7 @@
   },
   "notebooks-notebook-asus-vivobook-go-15-e1504-amd-ryzen-5-7-67799": {
     "2026-12-08": 3365.0,
-    "2026-12-09": 3021.0
+    "2026-12-09": 3538.0
   },
   "informatica-tablet-ujj-u3-de-10-1-com-gemini-ai-android-15-1-62481": {
     "2026-12-08": 689.99,
@@ -5641,7 +5641,7 @@
   },
   "informatica-tablet-samsung-galaxy-tab-a11-64gb-prata-e-books-38032": {
     "2026-12-08": 1167.0,
-    "2026-12-09": 1269.0
+    "2026-12-09": 1200.0
   },
   "notebooks-power-bank-10000mah-carregador-port-til-turbo-r-94135": {
     "2026-12-08": 42.58,
@@ -5665,7 +5665,7 @@
   },
   "informatica-computador-gamer-completo-tob-intel-core-i5-ssd-43289": {
     "2026-12-08": 1459.0,
-    "2026-12-09": 1459.0
+    "2026-12-09": 1386.0
   },
   "informatica-tablet-educativo-aaa-top-7-rosa-para-crian-a-com-15515": {
     "2026-12-08": 336.16,
@@ -5725,7 +5725,7 @@
   },
   "notebooks-notebook-asus-vivobook-go-15-amd-athlon-silver-1-66746": {
     "2026-12-08": 1899.0,
-    "2026-12-09": 1899.0
+    "2026-12-09": 1998.0
   },
   "informatica-tablet-potente-tab-belteenk-matepad-max-12-0-hd-64343": {
     "2026-12-08": 1044.0,
@@ -5793,7 +5793,7 @@
   },
   "informatica-cadeira-de-escritorio-gamer-ergon-mica-dunamis-p-03714": {
     "2026-12-08": 557.93,
-    "2026-12-09": 570.0
+    "2026-12-09": 505.99
   },
   "notebooks-mouse-sem-fio-recarreg-vel-bluetooth-wireless-pt-75949": {
     "2026-12-08": 20.9,
@@ -5837,7 +5837,7 @@
   },
   "notebooks-mem-ria-sk-hynix-ddr5-sodimm-8gb-para-notebook-81128": {
     "2026-12-08": 791.93,
-    "2026-12-09": 791.93
+    "2026-12-09": 950.0
   },
   "informatica-computador-windows-11-cpu-intel-i5-hd-500-16gb-w-23067": {
     "2026-12-08": 772.75,
@@ -5925,7 +5925,7 @@
   },
   "informatica-tablet-infantil-pitrom-7-pol-com-capa-pink-05895": {
     "2026-12-08": 274.75,
-    "2026-12-09": 293.83
+    "2026-12-09": 289.27
   },
   "informatica-luva-desenho-huion-palm-rejection-tamanho-m-2-de-65023": {
     "2026-12-08": 39.0,
@@ -5933,7 +5933,7 @@
   },
   "informatica-impressora-multifuncional-epson-ecotank-l3250-42722": {
     "2026-12-08": 1170.0,
-    "2026-12-09": 1170.0
+    "2026-12-09": 1299.0
   },
   "informatica-teclado-gamer-mecanico-60-rgb-anti-ghosting-swit-88723": {
     "2026-12-08": 119.9,
@@ -5957,7 +5957,7 @@
   },
   "informatica-cadeira-gamer-lancer-preta-e-branca-healer-82156": {
     "2026-12-08": 456.56,
-    "2026-12-09": 456.56
+    "2026-12-09": 462.59
   },
   "informatica-bobina-termica-dc-58-mm-p-maquina-cart-o-credito-10574": {
     "2026-12-08": 118.0,
@@ -5973,7 +5973,7 @@
   },
   "notebooks-targus-tsb89004-mochila-para-notebook-22l-preta-77149": {
     "2026-12-08": 123.0,
-    "2026-12-09": 123.0
+    "2026-12-09": 259.0
   },
   "informatica-access-point-grandstream-gwn7660-wi-fi-6-802-11a-00898": {
     "2026-12-08": 399.99,
@@ -5993,7 +5993,7 @@
   },
   "informatica-tablet-samsung-galaxy-tab-a11-wi-fi-de-64gb-com-87641": {
     "2026-12-08": 1077.0,
-    "2026-12-09": 1115.0
+    "2026-12-09": 1199.0
   },
   "informatica-power-bank-20000mah-carregador-port-til-turbo-r-24007": {
     "2026-12-08": 91.87,
@@ -6037,7 +6037,7 @@
   },
   "notebooks-notebook-gamer-lenovo-loq-15irx9-intel-core-i5-1-32599": {
     "2026-12-08": 5539.0,
-    "2026-12-09": 5539.0
+    "2026-12-09": 5899.0
   },
   "informatica-30-un-bobina-t-rmica-80x40-cor-branca-bematech-e-07232": {
     "2026-12-08": 118.3,
@@ -6061,7 +6061,7 @@
   },
   "notebooks-fone-de-ouvido-bluetooth-sem-fio-tws-bateria-de-23282": {
     "2026-12-08": 29.99,
-    "2026-12-09": 29.99
+    "2026-12-09": 26.16
   },
   "informatica-headset-gamer-havit-h2230d-com-microfone-destac-71084": {
     "2026-12-08": 94.73,
@@ -6085,7 +6085,7 @@
   },
   "informatica-licen-a-chave-windws-11-pro-ou-home-original-dig-71424": {
     "2026-12-08": 39.99,
-    "2026-12-09": 69.0
+    "2026-12-09": 59.0
   },
   "informatica-cadeira-gamer-tgt-heron-tc2-preto-tgt-hrtc-bl03-42481": {
     "2026-12-08": 593.39,
@@ -6137,7 +6137,7 @@
   },
   "informatica-mem-ria-ram-ddr4-8-gb-3200-mhz-para-pc-de-mesa-c-25542": {
     "2026-12-08": 336.17,
-    "2026-12-09": 336.17
+    "2026-12-09": 330.95
   },
   "notebooks-fonte-carregador-19v-45w-compat-vel-notebook-asu-26454": {
     "2026-12-08": 57.09,
@@ -6265,7 +6265,7 @@
   },
   "informatica-monitor-gamer-hq-24-1ms-180hz-ips-amd-freesync-h-16736": {
     "2026-12-08": 649.0,
-    "2026-12-09": 649.0
+    "2026-12-09": 689.0
   },
   "informatica-pendive-musical-gravado-x-tudo-2027-prateado-lis-96360": {
     "2026-12-08": 43.5,
@@ -6313,7 +6313,7 @@
   },
   "informatica-m-quina-de-fus-o-de-fibra-ptica-kit-completo-com-52221": {
     "2026-12-08": 2969.0,
-    "2026-12-09": 2969.0
+    "2026-12-09": 2880.0
   },
   "informatica-computador-completo-top-intel-core-i5-4570-16gb-51628": {
     "2026-12-08": 1869.0,
@@ -6361,7 +6361,7 @@
   },
   "ar-condicionado-ar-condicionado-janela-mec-nico-gree-10-000-frio-93442": {
     "2026-12-08": 1728.0,
-    "2026-12-09": 1728.0
+    "2026-12-09": 1819.0
   },
   "celulares-smartphone-motorola-moto-g37-5g-128gb-4gb-ram-8g-17470": {
     "2026-12-08": 989.1,
@@ -6417,7 +6417,7 @@
   },
   "celulares-apple-iphone-16-256-gb-preto-distribuidor-autori-72075": {
     "2026-12-08": 5215.0,
-    "2026-12-09": 5215.0
+    "2026-12-09": 5254.0
   },
   "celulares-smartphone-motorola-moto-g06-128gb-azul-marinho-27923": {
     "2026-12-08": 899.1,
@@ -6454,16 +6454,16 @@
     "2026-12-09": 94.09
   },
   "eletroportateis-fritadeira-air-fryer-4-5l-widemax-com-interior-d-13601": {
-    "2026-12-09": 255.19
+    "2026-12-09": 289.99
   },
   "eletroportateis-prancha-cer-mica-profissional-classic-180-taiff-38920": {
     "2026-12-09": 119.0
   },
   "eletroportateis-aspirador-de-gua-e-p-wap-gtw-10-compacto-1400w-1-67798": {
-    "2026-12-09": 259.9
+    "2026-12-09": 224.91
   },
   "eletroportateis-mondial-secador-multifuncional-sm-01-bldc-cp-5-e-27717": {
-    "2026-12-09": 502.96
+    "2026-12-09": 494.2
   },
   "eletroportateis-ventilador-de-coluna-40cm-super-power-vsp40c-6-p-39914": {
     "2026-12-09": 220.24
@@ -6475,7 +6475,7 @@
     "2026-12-09": 181.27
   },
   "eletroportateis-escova-modeladora-brit-nia-2-em-1-branca-antiade-79619": {
-    "2026-12-09": 65.42
+    "2026-12-09": 109.9
   },
   "eletroportateis-air-fryer-oven-philco-15l-painel-digital-paf15a-77335": {
     "2026-12-09": 619.9
@@ -6490,7 +6490,7 @@
     "2026-12-09": 110.72
   },
   "eletroportateis-mixer-vertical-elgin-turbo-chef-3-em-1-200w-22227": {
-    "2026-12-09": 99.75
+    "2026-12-09": 105.0
   },
   "eletroportateis-sanduicheira-grill-el-trica-elt-4001-antiaderent-82137": {
     "2026-12-09": 52.99
@@ -6505,7 +6505,7 @@
     "2026-12-09": 64.46
   },
   "eletroportateis-secador-de-cabelo-taiff-style-profissional-2000w-23896": {
-    "2026-12-09": 242.49
+    "2026-12-09": 251.41
   },
   "eletroportateis-aspirador-de-p-vertical-1350w-1-litro-apv1350-tu-32848": {
     "2026-12-09": 122.45
@@ -6514,7 +6514,7 @@
     "2026-12-09": 110.0
   },
   "eletroportateis-escova-secadora-mondial-1300w-es-50-43636": {
-    "2026-12-09": 119.7
+    "2026-12-09": 113.4
   },
   "eletroportateis-aspirador-de-p-rob-philco-3-em-1-pas23-com-mop-p-11723": {
     "2026-12-09": 372.0
@@ -6562,25 +6562,25 @@
     "2026-12-09": 186.9
   },
   "eletroportateis-lava-lou-as-brastemp-8-servi-os-preta-blf08ae-pr-41433": {
-    "2026-12-09": 2396.0
+    "2026-12-09": 2395.0
   },
   "eletroportateis-balan-a-digital-bahrein-para-cozinha-com-precis-27421": {
     "2026-12-09": 19.0
   },
   "eletroportateis-barbeador-el-trico-sem-fio-kemei-km-tx1-port-til-76575": {
-    "2026-12-09": 124.19
+    "2026-12-09": 137.99
   },
   "eletroportateis-fritadeira-air-fryer-11-litros-8-fun-es-1800w-ph-91452": {
     "2026-12-09": 414.0
   },
   "eletroportateis-escova-alisadora-black-rose-mondial-36w-ea-07-37254": {
-    "2026-12-09": 115.86
+    "2026-12-09": 124.83
   },
   "eletroportateis-m-quina-de-pipoca-port-til-ar-quente-1200w-vicco-14838": {
     "2026-12-09": 139.9
   },
   "ar-condicionado-ar-condicionado-12000-btus-lg-dual-inverter-ia-f-73779": {
-    "2026-12-09": 2849.0
+    "2026-12-09": 2999.0
   },
   "eletroportateis-ventilador-de-coluna-ventisol-turbo-com-6-p-s-de-61979": {
     "2026-12-09": 206.1
@@ -6598,19 +6598,19 @@
     "2026-12-09": 269.1
   },
   "ar-condicionado-ar-condicionado-split-electrolux-maxcomfort-full-35341": {
-    "2026-12-09": 1807.0
+    "2026-12-09": 1838.0
   },
   "eletroportateis-ventilador-parede-mesa-8-p-s-180w-wap-flow-turbo-44569": {
     "2026-12-09": 170.1
   },
   "eletroportateis-ventilador-de-mesa-e-parede-silencioso-180w-wap-43629": {
-    "2026-12-09": 179.1
+    "2026-12-09": 180.44
   },
   "eletroportateis-ventilador-arno-coluna-essential-40cm-6-p-s-ve2c-70605": {
     "2026-12-09": 299.0
   },
   "ar-condicionado-ar-condicionado-split-hi-wall-agratto-zen-top-in-60233": {
-    "2026-12-09": 1994.0
+    "2026-12-09": 2012.0
   },
   "eletroportateis-purificador-de-gua-gelada-fria-e-natural-eletr-n-07612": {
     "2026-12-09": 670.03
@@ -6619,7 +6619,7 @@
     "2026-12-09": 2127.0
   },
   "eletroportateis-batedeira-pr-tica-mondial-preto-400w-b-44-b-85086": {
-    "2026-12-09": 90.57
+    "2026-12-09": 86.04
   },
   "eletroportateis-modelador-de-cachos-fino-profissional-9mm-cer-mi-05323": {
     "2026-12-09": 48.9
@@ -6628,16 +6628,16 @@
     "2026-12-09": 1984.0
   },
   "ar-condicionado-ar-condicionado-split-inverter-9000-btus-vix-fri-93818": {
-    "2026-12-09": 1598.0
+    "2026-12-09": 1558.0
   },
   "eletroportateis-chaleira-el-trica-startools-de-a-o-inoxid-vel-2-05765": {
     "2026-12-09": 42.79
   },
   "lavadouras-lava-e-seca-samsung-wd11m-com-digital-inverter-i-54685": {
-    "2026-12-09": 4084.0
+    "2026-12-09": 4299.0
   },
   "eletroportateis-fritadeira-sem-leo-air-fryer-4l-mondial-1500w-af-91587": {
-    "2026-12-09": 252.1
+    "2026-12-09": 259.9
   },
   "eletroportateis-mini-ventilador-de-m-o-port-til-recarreg-vel-par-46424": {
     "2026-12-09": 29.97
@@ -6646,13 +6646,13 @@
     "2026-12-09": 1498.0
   },
   "geladeiras-geladeira-electrolux-frost-free-inverter-480l-ef-00844": {
-    "2026-12-09": 3879.0
+    "2026-12-09": 3999.0
   },
   "eletroportateis-liquidificador-turbo-glass-jarra-de-vidro-mondia-45372": {
-    "2026-12-09": 201.23
+    "2026-12-09": 194.74
   },
   "eletroportateis-cafeteira-el-trica-dolce-arome-mondial-550w-c-34-63274": {
-    "2026-12-09": 147.33
+    "2026-12-09": 151.89
   },
   "eletroportateis-multiprocessador-2-em-1-liquidificador-2l-proces-07498": {
     "2026-12-09": 250.0
@@ -6673,13 +6673,13 @@
     "2026-12-09": 163.0
   },
   "eletroportateis-ventilador-port-til-acampamento-recarreg-vel-com-01270": {
-    "2026-12-09": 178.47
+    "2026-12-09": 170.99
   },
   "geladeiras-geladeira-electrolux-frost-free-com-autosense-48-04333": {
     "2026-12-09": 3407.0
   },
   "ar-condicionado-ar-condicionado-split-invert-12000-btus-electrol-35810": {
-    "2026-12-09": 2291.0
+    "2026-12-09": 2411.0
   },
   "eletroportateis-panela-de-press-o-el-trica-digital-5l-mondial-90-13215": {
     "2026-12-09": 380.56
@@ -6730,16 +6730,16 @@
     "2026-12-09": 126.55
   },
   "eletroportateis-espremedor-de-frutas-ariete-413-vintage-pro-verd-89793": {
-    "2026-12-09": 473.28
+    "2026-12-09": 464.0
   },
   "eletroportateis-descascador-el-trico-autom-tico-discove-para-fru-99172": {
     "2026-12-09": 129.99
   },
   "ar-condicionado-ar-condicionado-split-inverter-hisense-hi-effici-52966": {
-    "2026-12-09": 2998.0
+    "2026-12-09": 2550.0
   },
   "eletroportateis-aspirador-vertical-brit-nia-bas1295p-1250w-preto-45033": {
-    "2026-12-09": 149.9
+    "2026-12-09": 131.91
   },
   "eletroportateis-mixer-turbo-3-em-1-5-velocidades-1000w-inox-kian-97753": {
     "2026-12-09": 132.3
@@ -6784,7 +6784,7 @@
     "2026-12-09": 52.24
   },
   "eletroportateis-inalador-nebulizador-gtech-bivolt-infantil-adult-51316": {
-    "2026-12-09": 111.42
+    "2026-12-09": 104.07
   },
   "eletroportateis-maquina-acabamento-degrade-pezinho-cortar-cabelo-76113": {
     "2026-12-09": 42.9
@@ -6802,7 +6802,7 @@
     "2026-12-09": 746.99
   },
   "geladeiras-freezer-horizontal-philco-pfh160b-143l-47821": {
-    "2026-12-09": 1240.0
+    "2026-12-09": 1201.0
   },
   "eletroportateis-batedeira-planet-ria-turbo-power-plus-bbp760p-br-32823": {
     "2026-12-09": 263.42
@@ -6814,7 +6814,7 @@
     "2026-12-09": 29.32
   },
   "eletroportateis-balan-a-digital-corporal-bioimped-ncia-aplicativ-19794": {
-    "2026-12-09": 99.89
+    "2026-12-09": 109.16
   },
   "eletroportateis-sanduicheira-e-grill-2-em-1-el-trico-dako-pot-nc-12386": {
     "2026-12-09": 118.72
@@ -6847,13 +6847,13 @@
     "2026-12-09": 804.9
   },
   "eletroportateis-micro-ondas-nn-st55lmruk-27-litros-prata-panason-08160": {
-    "2026-12-09": 631.05
+    "2026-12-09": 618.04
   },
   "eletroportateis-escova-secadora-profissional-seca-alisa-e-modela-11308": {
     "2026-12-09": 49.99
   },
   "ar-condicionado-ar-condicionado-split-hi-wall-hisense-12000-btus-30576": {
-    "2026-12-09": 1956.0
+    "2026-12-09": 2059.0
   },
   "eletroportateis-liquidificador-philco-1500w-3-1l-12-velocidades-22384": {
     "2026-12-09": 174.0
@@ -6886,7 +6886,7 @@
     "2026-12-09": 196.97
   },
   "som-audio-caixa-de-som-basike-bluetooth-port-til-200w-com-42220": {
-    "2026-12-09": 587.49
+    "2026-12-09": 621.26
   },
   "som-audio-microfone-duplo-sem-fio-aiwa-receptor-p10-para-j-10005": {
     "2026-12-09": 336.3
@@ -6895,7 +6895,7 @@
     "2026-12-09": 109.99
   },
   "tvs-tv-box-proeletronic-smartpro-4k-com-android-10-e-66078": {
-    "2026-12-09": 195.9
+    "2026-12-09": 213.96
   },
   "som-audio-jyx-t25-t-caixa-de-som-karaok-com-2-microfones-s-65628": {
     "2026-12-09": 675.48
@@ -6910,7 +6910,7 @@
     "2026-12-09": 112.0
   },
   "tvs-player-de-streaming-de-terceira-gera-o-4k-tv-box-70675": {
-    "2026-12-09": 302.01
+    "2026-12-09": 297.32
   },
   "eletronicos-alto-falante-poderoso-e-port-til-jbl-partybox-72-36650": {
     "2026-12-09": 6249.0
@@ -6919,7 +6919,7 @@
     "2026-12-09": 475.57
   },
   "som-audio-fone-de-ouvido-bluetooth-xiaomi-redmi-buds-6-pla-78627": {
-    "2026-12-09": 92.73
+    "2026-12-09": 93.82
   },
   "tvs-suporte-tv-fixo-pix-preto-parede-lcd-led-10-a-71-80436": {
     "2026-12-09": 17.1
@@ -6937,19 +6937,19 @@
     "2026-12-09": 1224.0
   },
   "eletronicos-interface-de-udio-armer-argent-one-gris-interest-10530": {
-    "2026-12-09": 605.99
+    "2026-12-09": 589.99
   },
   "som-audio-caixa-de-som-aiwa-boombox-plus-200w-bivolt-aws-b-81926": {
-    "2026-12-09": 1214.0
+    "2026-12-09": 1499.0
   },
   "eletronicos-power-amplificador-d100-hi-fi-bluetooth-casa-kar-84238": {
-    "2026-12-09": 139.99
+    "2026-12-09": 145.99
   },
   "tvs-smart-tv-de-40-weyon-40wdsnmx-com-tela-led-full-61905": {
     "2026-12-09": 423.57
   },
   "som-audio-fone-de-ouvido-bluetooth-jbl-wave-buds-2-fit-pre-27931": {
-    "2026-12-09": 279.0
+    "2026-12-09": 242.73
   },
   "tvs-tv-stick-4k-android-smart-tv-hdmi-wi-fi-converso-05676": {
     "2026-12-09": 148.99
@@ -6961,7 +6961,7 @@
     "2026-12-09": 1699.0
   },
   "tvs-suporte-tv-articulado-tri-articulado-parede-univ-94373": {
-    "2026-12-09": 48.44
+    "2026-12-09": 53.82
   },
   "som-audio-caixa-de-som-port-til-bluetooth-oraolo-m166-24w-66054": {
     "2026-12-09": 199.0
@@ -7003,7 +7003,7 @@
     "2026-12-09": 1229.0
   },
   "eletronicos-apple-airpods-4-cor-branco-34284": {
-    "2026-12-09": 738.05
+    "2026-12-09": 726.6
   },
   "eletronicos-1000w-48-8-strobo-atomic-led-rgbw-dmx-para-dj-fe-30352": {
     "2026-12-09": 347.88
@@ -7030,7 +7030,7 @@
     "2026-12-09": 38.99
   },
   "som-audio-fone-de-ouvido-bluetooth-5-0-sem-fio-tws-com-mic-38939": {
-    "2026-12-09": 42.97
+    "2026-12-09": 42.99
   },
   "tvs-samsung-smart-tv-65-crystal-uhd-4k-u8000h-26-202-62778": {
     "2026-12-09": 3977.0
@@ -7042,13 +7042,13 @@
     "2026-12-09": 163.39
   },
   "eletronicos-interface-de-udio-teyun-q-24-24-bits-2-canais-co-12117": {
-    "2026-12-09": 226.1
+    "2026-12-09": 228.76
   },
   "som-audio-jyx-caixa-de-som-boombox-caixa-subwoofer-de-som-52334": {
     "2026-12-09": 815.78
   },
   "som-audio-tela-de-projetor-retr-til-el-trica-ponto-br-shop-19794": {
-    "2026-12-09": 675.99
+    "2026-12-09": 671.0
   },
   "som-audio-amplificador-de-som-bluetooth-residencial-d33-hi-94819": {
     "2026-12-09": 56.99
@@ -7057,7 +7057,7 @@
     "2026-12-09": 3099.0
   },
   "eletronicos-inversor-port-til-21v-bateria-127v-150w-led-15-l-85793": {
-    "2026-12-09": 169.95
+    "2026-12-09": 161.01
   },
   "eletronicos-projetor-port-til-woosh-aquanano-hy320-full-hd-c-74027": {
     "2026-12-09": 202.34
@@ -7099,7 +7099,7 @@
     "2026-12-09": 1054.0
   },
   "tvs-smart-tv-32wdsnmx-32-hd-led-98316": {
-    "2026-12-09": 929.0
+    "2026-12-09": 808.23
   },
   "tvs-receptor-de-tv-via-sat-lite-e-gravador-rds830-in-94486": {
     "2026-12-09": 78.99
@@ -7186,7 +7186,7 @@
     "2026-12-09": 195.43
   },
   "eletronicos-r-dio-fmam-r-dio-pilha-port-til-multifrequencial-23407": {
-    "2026-12-09": 520.0
+    "2026-12-09": 512.12
   },
   "tvs-suporte-tri-articulado-para-tv-26-a-65-polegadas-79474": {
     "2026-12-09": 141.69
@@ -7198,7 +7198,7 @@
     "2026-12-09": 2618.0
   },
   "eletronicos-mini-system-lg-xboom-220w-rms-graves-potentes-mu-21995": {
-    "2026-12-09": 999.0
+    "2026-12-09": 869.0
   },
   "som-audio-fone-bluetooth-5-3-tws-esportivo-com-gancho-conf-91132": {
     "2026-12-09": 81.99
@@ -7246,7 +7246,7 @@
     "2026-12-09": 109.94
   },
   "celulares-celular-samsung-galaxy-a57-5g-128gb-8gb-ram-recu-29640": {
-    "2026-12-09": 2220.0
+    "2026-12-09": 2013.0
   },
   "acessorios-cabo-usb-tipo-c-6a-compat-vel-xiaomi-redmi-poco-34822": {
     "2026-12-09": 39.99
@@ -7288,7 +7288,7 @@
     "2026-12-09": 9786.0
   },
   "acessorios-kit-4-baofeng-comunica-frequencia-profissional-1-29780": {
-    "2026-12-09": 224.0
+    "2026-12-09": 225.99
   },
   "celulares-cord-o-al-a-pesco-o-celular-ajust-vel-anti-furto-17028": {
     "2026-12-09": 19.0
@@ -7297,7 +7297,7 @@
     "2026-12-09": 4144.0
   },
   "acessorios-smartwatch-foxbox-bw0639-sport-preto-com-tela-de-73564": {
-    "2026-12-09": 156.19
+    "2026-12-09": 146.78
   },
   "celulares-caneta-stylus-para-tablet-redmi-pad-2-tela-11-0-99426": {
     "2026-12-09": 39.99
@@ -7327,13 +7327,13 @@
     "2026-12-09": 18.93
   },
   "acessorios-rel-gio-smartwatch-digital-s12-mini-feminino-mas-22446": {
-    "2026-12-09": 108.99
+    "2026-12-09": 109.0
   },
   "celulares-apple-iphone-14-pro-max-128-gb-roxo-profundo-nov-05160": {
     "2026-12-09": 3749.0
   },
   "acessorios-mertto-smartwatch-fones-de-ouvido-bluetooth-e-mo-75805": {
-    "2026-12-09": 182.7
+    "2026-12-09": 166.26
   },
   "celulares-kit-samsung-galaxy-a17-sm-a175f-256gb-8gb-ram-du-52146": {
     "2026-12-09": 1398.0
@@ -7345,7 +7345,7 @@
     "2026-12-09": 4530.0
   },
   "celulares-celular-xiaomi-redmi-note-17-256gb-8gb-lacrado-c-78685": {
-    "2026-12-09": 2200.0
+    "2026-12-09": 2134.0
   },
   "acessorios-suporte-celular-moto-e-bike-prova-d-gua-com-im-a-24455": {
     "2026-12-09": 22.83
@@ -7354,7 +7354,7 @@
     "2026-12-09": 999.0
   },
   "acessorios-carregador-30w-turbo-para-iphone-8-x-xr-11-12-13-34813": {
-    "2026-12-09": 44.0
+    "2026-12-09": 37.13
   },
   "celulares-celular-smartphone-realme-note-80-128gb-4gb-ram-24055": {
     "2026-12-09": 1342.0
@@ -7363,7 +7363,7 @@
     "2026-12-09": 1285.0
   },
   "celulares-celular-xiaomi-poco-c85-nfc-dual-sim-256gb-8gb-r-56568": {
-    "2026-12-09": 1700.0
+    "2026-12-09": 921.0
   },
   "celulares-power-bank-magn-tico-10000mah-para-magsafe-iphon-42985": {
     "2026-12-09": 125.82
@@ -7378,7 +7378,7 @@
     "2026-12-09": 32.85
   },
   "celulares-iphone-17-pro-512gb-azul-profundo-distribuidor-a-88179": {
-    "2026-12-09": 9857.0
+    "2026-12-09": 9651.0
   },
   "acessorios-rel-gio-s11-smartwatch-microwear-serie11-gps-cha-00849": {
     "2026-12-09": 118.99
@@ -7390,7 +7390,7 @@
     "2026-12-09": 6119.0
   },
   "celulares-xiaomi-redmi-14c-256gb-8ram-global-cor-preto-57576": {
-    "2026-12-09": 1139.0
+    "2026-12-09": 1288.0
   },
   "acessorios-rel-gio-smartwatch-bettdow-fb050-gps-tela-amoled-36125": {
     "2026-12-09": 286.0
@@ -7423,13 +7423,13 @@
     "2026-12-09": 233.22
   },
   "acessorios-carregador-turbo-usb-c-68w-para-moto-edge-40-50-37056": {
-    "2026-12-09": 31.82
+    "2026-12-09": 32.04
   },
   "celulares-smartphone-xiaomi-poco-c85-256gb-8gb-ram-c-mera-97390": {
     "2026-12-09": 1528.0
   },
   "celulares-aparelho-idoso-celular-senioreasy-basic-flip-tec-04778": {
-    "2026-12-09": 209.0
+    "2026-12-09": 196.29
   },
   "celulares-celular-samsung-galaxy-a37-5g-256gb-8gb-ram-c-me-91286": {
     "2026-12-09": 1989.0
@@ -7477,7 +7477,7 @@
     "2026-12-09": 3287.0
   },
   "acessorios-kit-carregador-original-apple-iphone-11-12-13-14-88519": {
-    "2026-12-09": 146.02
+    "2026-12-09": 149.0
   },
   "acessorios-expositor-suporte-celular-p-mesa-acr-lico-crista-54370": {
     "2026-12-09": 21.26
@@ -7489,7 +7489,7 @@
     "2026-12-09": 157.9
   },
   "celulares-smartwatch-amazfit-active-max-tela-de-1-5-amoled-59552": {
-    "2026-12-09": 852.72
+    "2026-12-09": 872.1
   },
   "acessorios-carregador-usb-c-jet-para-motorola-moto-g10-g20-01937": {
     "2026-12-09": 27.31
@@ -7510,16 +7510,16 @@
     "2026-12-09": 214.92
   },
   "informatica-power-bank-50000mah-turbo-22-5w-carregamento-r-p-18020": {
-    "2026-12-09": 107.37
+    "2026-12-09": 117.99
   },
   "notebooks-notebook-asus-vivobook-15-intel-core-i5-1334u-1-13749": {
-    "2026-12-09": 3105.0
+    "2026-12-09": 3450.0
   },
   "informatica-impressora-multifuncional-pantum-bm2300nw-laser-64748": {
     "2026-12-09": 799.99
   },
   "informatica-nobreak-apc-600va-entrada-bivolt-e-sa-da-115v-bv-59762": {
-    "2026-12-09": 328.41
+    "2026-12-09": 345.7
   },
   "informatica-placa-de-v-deo-xfx-radeon-rx-7600-swft210-8gb-gd-64742": {
     "2026-12-09": 2864.0
@@ -7528,7 +7528,7 @@
     "2026-12-09": 171.49
   },
   "informatica-kit-3-ventoinhas-rgb-120mm-pc-gamer-gabinete-coo-56398": {
-    "2026-12-09": 77.39
+    "2026-12-09": 78.99
   },
   "informatica-tablet-android-15-16gb-ram-512gb-mem-ria-tela-gr-03707": {
     "2026-12-09": 894.0
@@ -7573,7 +7573,7 @@
     "2026-12-09": 349.0
   },
   "informatica-tablet-infantil-7-polegadas-android-13-4gb-ram-6-67608": {
-    "2026-12-09": 339.06
+    "2026-12-09": 318.72
   },
   "informatica-computador-gamer-completo-tob-intel-core-i5-ssd-21583": {
     "2026-12-09": 1240.0
@@ -7615,7 +7615,7 @@
     "2026-12-09": 454.97
   },
   "informatica-tablet-pritom-7-pol-8gb-32gb-android-16-preto-44097": {
-    "2026-12-09": 332.11
+    "2026-12-09": 326.95
   },
   "informatica-microfone-gamer-profissional-cardioid-com-bra-o-97548": {
     "2026-12-09": 197.98
@@ -7633,7 +7633,7 @@
     "2026-12-09": 386.0
   },
   "notebooks-notebook-samsung-galaxy-book4-intel-core-3-100u-91314": {
-    "2026-12-09": 3392.0
+    "2026-12-09": 3570.0
   },
   "informatica-macrovip-mvx32n16-8-max-mem-ria-ram-ddr4-8gb-320-34908": {
     "2026-12-09": 499.99
@@ -7642,16 +7642,16 @@
     "2026-12-09": 71.48
   },
   "informatica-tablet-c-slot-chip-512gb-8gb-ram-c-caneta-capa-t-83178": {
-    "2026-12-09": 524.31
+    "2026-12-09": 569.9
   },
   "informatica-caixa-de-som-soundbar-redragon-darknets-gs570-rg-67712": {
-    "2026-12-09": 183.77
+    "2026-12-09": 176.94
   },
   "informatica-mini-pc-dell-optiplex-3040-core-i5-6-8gb-ssd-240-77838": {
-    "2026-12-09": 1409.0
+    "2026-12-09": 1950.0
   },
   "informatica-cadeira-gamer-escrit-rio-arcalli-ergon-mica-prof-17420": {
-    "2026-12-09": 445.55
+    "2026-12-09": 469.0
   },
   "informatica-nobreak-interativo-monovolt-xnb-1200va-intelbras-63029": {
     "2026-12-09": 720.0
@@ -7672,7 +7672,7 @@
     "2026-12-09": 594.0
   },
   "informatica-samsung-galaxy-tab-s10-lite-10-9-128-gb-6-gb-ram-94106": {
-    "2026-12-09": 2317.0
+    "2026-12-09": 2270.0
   },
   "notebooks-suporte-notebook-te-oliver-com-2-coolers-ventoin-23148": {
     "2026-12-09": 52.0
@@ -7693,7 +7693,7 @@
     "2026-12-09": 101.75
   },
   "informatica-impressora-t-rmica-58mm-farm-cia-restaurante-rec-99777": {
-    "2026-12-09": 87.29
+    "2026-12-09": 84.61
   },
   "informatica-lg-ultragear-monitor-gamer-27-ips-200hz-1ms-gtg-18084": {
     "2026-12-09": 879.0
@@ -7714,10 +7714,10 @@
     "2026-12-09": 588.0
   },
   "notebooks-caixa-de-som-thype-soundbar-som-para-pc-computad-03179": {
-    "2026-12-09": 63.41
+    "2026-12-09": 67.33
   },
   "informatica-tablet-infantil-7-polegadas-android-8gb-ram-128g-29953": {
-    "2026-12-09": 399.0
+    "2026-12-09": 459.99
   },
   "informatica-gamer-pc-completo-intel-i5-8gb-ssd-480gb-mon-19-45192": {
     "2026-12-09": 1283.0
@@ -7729,7 +7729,7 @@
     "2026-12-09": 3599.0
   },
   "informatica-filamento-masterprint-petg-preto-1-75mm-01432": {
-    "2026-12-09": 52.25
+    "2026-12-09": 55.0
   },
   "notebooks-notebook-asus-tuf-gamer-a16-fa607nuq-nvidia-rtx-89078": {
     "2026-12-09": 7506.0
@@ -7747,16 +7747,16 @@
     "2026-12-09": 208.11
   },
   "informatica-pc-gamer-i7-3-4ghz-16gb-ssd-480gb-placa-video-4g-90187": {
-    "2026-12-09": 2554.0
+    "2026-12-09": 2389.0
   },
   "informatica-tablet-positivo-vision-tab-7-processador-octa-co-38313": {
-    "2026-12-09": 474.05
+    "2026-12-09": 455.05
   },
   "informatica-nobreak-bivolt-attiv-seg-power-bi-1200va-intelbr-31214": {
     "2026-12-09": 861.21
   },
   "informatica-headset-gamer-redragon-zeus-lite-preto-drivers-5-53878": {
-    "2026-12-09": 132.43
+    "2026-12-09": 135.44
   },
   "informatica-papel-fotogr-fico-adesivo-a4-glossy-130g-masterp-12527": {
     "2026-12-09": 25.87
@@ -7765,10 +7765,10 @@
     "2026-12-09": 3999.0
   },
   "informatica-hotend-0-4mm-a-o-endurecido-bambu-lab-s-rie-a1-a-55673": {
-    "2026-12-09": 51.9
+    "2026-12-09": 52.37
   },
   "informatica-cadeira-gamer-wells-preta-healer-62273": {
-    "2026-12-09": 473.5
+    "2026-12-09": 449.8
   },
   "informatica-tablet-infantil-hot-wheels-6gb-ram-64gb-multi-nb-76140": {
     "2026-12-09": 1099.0
@@ -7789,7 +7789,7 @@
     "2026-12-09": 44.8
   },
   "informatica-pen-drive-16gb-mini-metal-resistente-ultra-r-pid-91577": {
-    "2026-12-09": 33.36
+    "2026-12-09": 32.99
   },
   "informatica-fone-de-ouvido-kz-castor-pro-bass-version-preto-46626": {
     "2026-12-09": 139.59
@@ -7798,10 +7798,10 @@
     "2026-12-09": 294.0
   },
   "informatica-mini-nobreak-ups-18w-poe-24v-roteador-wifi-inter-43275": {
-    "2026-12-09": 122.84
+    "2026-12-09": 134.99
   },
   "notebooks-notebook-dell-15-i7-13agen-16gb-ram-dc15-i71355u-75454": {
-    "2026-12-09": 8919.0
+    "2026-12-09": 8299.0
   },
   "notebooks-notebook-positivo-vision-n15m-intel-n100-8gb-ram-57355": {
     "2026-12-09": 2469.0
@@ -7817,5 +7817,509 @@
   },
   "informatica-memoria-ram-pc-4gb-ddr4-2666mhz-desktop-computad-45967": {
     "2026-12-09": 257.17
+  },
+  "eletroportateis-ventilador-mesa-ventisol-turbo-30cm-52w-preto-12-05947": {
+    "2026-12-09": 103.55
+  },
+  "eletroportateis-grill-e-sanduicheira-philco-pgr21pi-antiaderente-63920": {
+    "2026-12-09": 99.9
+  },
+  "eletroportateis-fritadeira-air-fryer-oven-mondial-afon-12l-fg-12-36787": {
+    "2026-12-09": 449.0
+  },
+  "eletroportateis-secador-de-cabelo-taiff-style-red-2000w-127v-82543": {
+    "2026-12-09": 214.91
+  },
+  "eletroportateis-modelador-cachos-autom-tico-32mm-cer-mica-profis-00312": {
+    "2026-12-09": 49.75
+  },
+  "eletroportateis-ferro-a-vapor-mondial-1200w-f-32-81436": {
+    "2026-12-09": 77.99
+  },
+  "eletroportateis-ventilador-de-coluna-bvt650-maxx-force-8-p-s-215-77688": {
+    "2026-12-09": 467.78
+  },
+  "eletroportateis-multiprocessador-brit-nia-730w-9-em-1-preto-bmpe-95048": {
+    "2026-12-09": 200.54
+  },
+  "eletroportateis-panela-de-arroz-fast-rice-5-premium-mondial-npe-00522": {
+    "2026-12-09": 174.99
+  },
+  "eletroportateis-esfreg-o-el-trico-recarreg-vel-9-em-1-perfeita-l-94595": {
+    "2026-12-09": 67.44
+  },
+  "eletroportateis-batedeira-brit-nia-p-rola-550-turbo-tigela-para-16914": {
+    "2026-12-09": 109.9
+  },
+  "eletroportateis-liquidificador-industrial-4-litros-baixa-rota-o-26134": {
+    "2026-12-09": 504.99
+  },
+  "eletroportateis-chaleira-el-trica-inox-1-8l-aquecimento-e-deslig-04155": {
+    "2026-12-09": 41.47
+  },
+  "eletroportateis-ventilador-oscilante-de-parede-ventisol-steel-6-61914": {
+    "2026-12-09": 229.5
+  },
+  "eletroportateis-escova-rotativa-conair-hydro-fusion-31407": {
+    "2026-12-09": 286.0
+  },
+  "eletroportateis-mini-grill-e-sanduicheira-brit-nia-550w-bgre03a-68498": {
+    "2026-12-09": 49.9
+  },
+  "eletroportateis-escova-cadence-secadora-alisadora-volumizadora-e-34327": {
+    "2026-12-09": 75.6
+  },
+  "eletroportateis-secador-de-cabelos-motor-ac-profissional-easy-17-63037": {
+    "2026-12-09": 172.43
+  },
+  "fogoes-fog-o-esmaltec-ideal-pop-4-bocas-de-g-s-branco-5-40127": {
+    "2026-12-09": 697.9
+  },
+  "eletroportateis-air-fryer-bella-cuccina-12l-2-grelhas-1700w-bcfr-95968": {
+    "2026-12-09": 289.12
+  },
+  "fogoes-fog-o-cooktop-com-alimenta-o-g-s-com-5-bocas-cor-78623": {
+    "2026-12-09": 375.0
+  },
+  "eletroportateis-maquina-crepe-chapa-frances-6-cavidades-antiader-47225": {
+    "2026-12-09": 94.99
+  },
+  "eletroportateis-ventilador-pedestal-45w-3-p-s-base-cruz-43-cm-pr-67020": {
+    "2026-12-09": 179.73
+  },
+  "eletroportateis-rob-aspirador-de-p-wap-robot-w90-p-rola-autom-ti-06334": {
+    "2026-12-09": 323.9
+  },
+  "eletroportateis-sanduicheira-duo-time-800w-antiaderente-preta-el-36046": {
+    "2026-12-09": 113.47
+  },
+  "eletroportateis-modelador-cachos-profissional-bivolt-cer-mica-ba-31571": {
+    "2026-12-09": 63.5
+  },
+  "eletroportateis-secador-maxis-travel-mondial-vermelho-preto-1200-12972": {
+    "2026-12-09": 60.86
+  },
+  "geladeiras-freezer-philco-199l-1-porta-horizontal-degelo-pf-00937": {
+    "2026-12-09": 1589.0
+  },
+  "eletroportateis-panela-de-press-o-el-trica-1100w-eletrozon-elt-8-36996": {
+    "2026-12-09": 269.95
+  },
+  "eletroportateis-micro-ondas-nn-st67lsru-34-litros-inox-panasonic-35281": {
+    "2026-12-09": 704.55
+  },
+  "eletroportateis-mixer-turbo-inox-mondial-preto-500w-m-16-bi-34051": {
+    "2026-12-09": 101.0
+  },
+  "eletroportateis-liquidificador-walita-philips-daily-collection-p-12286": {
+    "2026-12-09": 115.9
+  },
+  "eletroportateis-grill-philco-pgr19pi-revestimento-redstone-7-tem-88889": {
+    "2026-12-09": 189.98
+  },
+  "eletroportateis-ferro-de-passar-vapor-250ml-tanque-gaabor-hm-m03-93781": {
+    "2026-12-09": 139.0
+  },
+  "eletroportateis-liquidificador-profissional-motor-de-cobre-puro-89984": {
+    "2026-12-09": 451.0
+  },
+  "eletroportateis-bebedouro-eletr-nico-prata-gelada-e-natural-pola-78532": {
+    "2026-12-09": 459.0
+  },
+  "eletroportateis-conjunto-de-escova-secadora-de-alta-velocidade-5-61855": {
+    "2026-12-09": 299.5
+  },
+  "eletroportateis-forno-de-embutir-el-trico-50l-electrolux-experie-52087": {
+    "2026-12-09": 1735.0
+  },
+  "geladeiras-geladeira-consul-degelo-seco-263-litros-cra30mb-47443": {
+    "2026-12-09": 1605.0
+  },
+  "eletroportateis-cacheador-brit-nia-25mm-revestimento-cer-mico-be-49540": {
+    "2026-12-09": 62.9
+  },
+  "eletroportateis-m-quina-de-costura-singer-m1605-mec-nica-6-ponto-49305": {
+    "2026-12-09": 634.23
+  },
+  "ar-condicionado-ar-condicionado-inverter-9k-midea-ecomaster-ia-f-19976": {
+    "2026-12-09": 1999.0
+  },
+  "eletroportateis-chaleira-el-trica-de-vidro-1-8l-autom-tica-com-l-70617": {
+    "2026-12-09": 69.84
+  },
+  "eletroportateis-lava-lou-as-brastemp-8-servi-os-inox-blf08bs-70699": {
+    "2026-12-09": 2403.0
+  },
+  "eletroportateis-cafeteira-el-trica-dolce-arome-mondial-550w-c-30-84680": {
+    "2026-12-09": 116.0
+  },
+  "eletroportateis-panela-de-press-o-el-trica-5-litros-kian-inox-03935": {
+    "2026-12-09": 346.36
+  },
+  "eletroportateis-secador-de-sapatos-el-trico-port-til-dobr-vel-pa-14698": {
+    "2026-12-09": 78.99
+  },
+  "eletroportateis-prancha-brit-nia-titanium-blue-bivolt-52917": {
+    "2026-12-09": 114.9
+  },
+  "eletroportateis-descascador-autom-tico-el-trico-frutas-multifunc-62772": {
+    "2026-12-09": 46.59
+  },
+  "eletroportateis-m-quina-acabamento-cortar-cabelo-barba-e-pelos-k-46626": {
+    "2026-12-09": 48.9
+  },
+  "eletroportateis-mini-liquidificador-port-til-recarreg-vel-way-su-08572": {
+    "2026-12-09": 68.76
+  },
+  "eletroportateis-secador-de-cabelo-gokoco-com-7-em-1-escova-hot-a-61325": {
+    "2026-12-09": 519.8
+  },
+  "geladeiras-geladeira-electrolux-autosense-frost-free-431l-b-08135": {
+    "2026-12-09": 4899.0
+  },
+  "eletroportateis-shawty-l-mpada-ventilador-teto-silencioso-com-co-21648": {
+    "2026-12-09": 48.75
+  },
+  "eletroportateis-forestory-limpador-a-vapor-de-alta-1-2-l-branco-76591": {
+    "2026-12-09": 191.0
+  },
+  "eletroportateis-aspirador-de-p-e-gua-electrolux-1500w-de-potenci-78826": {
+    "2026-12-09": 329.9
+  },
+  "eletroportateis-panela-de-press-o-el-trica-eletrozon-1100w-de-6-88731": {
+    "2026-12-09": 284.94
+  },
+  "eletroportateis-micro-ondas-me23s-23l-efficient-com-descongelame-40095": {
+    "2026-12-09": 537.11
+  },
+  "eletroportateis-frigobar-philco-47-litros-compacto-porta-revers-20006": {
+    "2026-12-09": 759.9
+  },
+  "eletroportateis-fritadeira-air-fryer-family-oven-elgin-12l-polex-23531": {
+    "2026-12-09": 460.24
+  },
+  "eletroportateis-chaleira-el-trica-2l-blackdecker-k2200-com-desli-20087": {
+    "2026-12-09": 133.33
+  },
+  "eletroportateis-vaporizador-port-til-de-roupas-e-tecidos-wap-wap-14942": {
+    "2026-12-09": 189.9
+  },
+  "fogoes-cooktop-5-bocas-mueller-mcg5bc-mesa-de-vidro-tri-89791": {
+    "2026-12-09": 596.0
+  },
+  "eletroportateis-forno-el-trico-60l-family-grill-inox-mondial-pre-74925": {
+    "2026-12-09": 509.0
+  },
+  "eletroportateis-panela-el-trica-de-arroz-mondial-500w-pe-45-6x-19496": {
+    "2026-12-09": 197.0
+  },
+  "eletroportateis-fritadeira-el-trica-air-fryer-8-em-1-wap-barbecu-28834": {
+    "2026-12-09": 669.0
+  },
+  "eletroportateis-air-fryer-philco-6-5l-visor-glass-e-redstone-170-06009": {
+    "2026-12-09": 420.0
+  },
+  "eletroportateis-micro-ondas-electrolux-branco-23l-efficient-me23-77361": {
+    "2026-12-09": 492.75
+  },
+  "eletroportateis-rob-aspirador-robot-w90-varre-aspira-e-passa-pan-69984": {
+    "2026-12-09": 322.9
+  },
+  "eletroportateis-taiff-prancha-profissional-cer-mica-180-chapinha-30759": {
+    "2026-12-09": 124.0
+  },
+  "fogoes-cooktop-de-indu-o-2-bocas-preto-com-trava-de-seg-57251": {
+    "2026-12-09": 457.43
+  },
+  "eletroportateis-modelador-de-cachos-mq-professional-curling-gold-40696": {
+    "2026-12-09": 376.19
+  },
+  "eletroportateis-extratora-port-til-deep-cleaner-mondial-preto-16-76013": {
+    "2026-12-09": 532.53
+  },
+  "fogoes-fog-o-5-bocas-a-g-s-itatiaia-new-dream-preto-13908": {
+    "2026-12-09": 1287.0
+  },
+  "eletroportateis-m-quina-de-pipocas-west-bend-stir-crazy-6-qt-ver-39010": {
+    "2026-12-09": 468.56
+  },
+  "eletroportateis-ventilador-de-teto-80w-l-mpada-3-cores-e27-silen-79275": {
+    "2026-12-09": 74.0
+  },
+  "geladeiras-geladeira-electrolux-frost-free-380l-autosense-i-77062": {
+    "2026-12-09": 2831.0
+  },
+  "eletroportateis-purificador-de-gua-exclusive-fr600-por-compresso-27053": {
+    "2026-12-09": 872.99
+  },
+  "eletroportateis-air-fryer-fritadeira-el-trica-sem-leo-7-0l-1700w-88037": {
+    "2026-12-09": 399.9
+  },
+  "eletroportateis-chapinha-profissional-de-alisamento-mq-professio-22510": {
+    "2026-12-09": 316.25
+  },
+  "eletroportateis-batedor-maquina-de-milkshake-misturador-500w-em-55267": {
+    "2026-12-09": 349.44
+  },
+  "eletroportateis-pipoqueira-el-trica-sem-leo-1200w-direcionado-se-69077": {
+    "2026-12-09": 89.42
+  },
+  "eletroportateis-micro-ondas-pmo34eb-espelhado-34l-1400w-de-pot-n-15594": {
+    "2026-12-09": 673.15
+  },
+  "eletroportateis-secadora-el-trica-latina-sr555-10kg-aquecedor-po-48113": {
+    "2026-12-09": 799.99
+  },
+  "eletroportateis-ventilador-de-teto-econ-mico-6-p-s-maxnova-bocal-50734": {
+    "2026-12-09": 48.63
+  },
+  "eletroportateis-forno-el-trico-luxo-inox-advanced-2-4-layr-46l-99979": {
+    "2026-12-09": 1390.0
+  },
+  "fogoes-fog-o-cooktop-fogareiro-el-trico-2-boca-port-til-52126": {
+    "2026-12-09": 64.9
+  },
+  "eletroportateis-nagano-nmpe2-m-quina-pipoqueira-el-trica-de-banc-79732": {
+    "2026-12-09": 1739.0
+  },
+  "eletroportateis-220v-m-quina-de-fazer-waffle-mini-grill-panqueca-62763": {
+    "2026-12-09": 59.58
+  },
+  "eletroportateis-chaleira-el-trica-brit-nia-2-1l-de-vidro-com-luz-66432": {
+    "2026-12-09": 278.91
+  },
+  "eletroportateis-sanduicheira-grill-el-trica-elt-4001-antiaderent-95068": {
+    "2026-12-09": 54.94
+  },
+  "fogoes-cooktop-de-indu-o-2-boca-preto-com-trava-de-segu-33215": {
+    "2026-12-09": 455.94
+  },
+  "eletroportateis-aspirador-de-p-vertical-midea-1350w-2-em-1-cabo-39695": {
+    "2026-12-09": 140.6
+  },
+  "eletroportateis-modelador-de-cachos-vatra-9mm-de-cer-mica-bivolt-34159": {
+    "2026-12-09": 55.1
+  },
+  "eletroportateis-ferro-a-vapor-essentialgliss-azul-base-antiadere-82618": {
+    "2026-12-09": 109.0
+  },
+  "eletroportateis-multiprocessador-philco-1700w-9-em-1-preto-pmp16-51598": {
+    "2026-12-09": 444.0
+  },
+  "eletroportateis-cervejeira-home-bar-electrolux-eb10c-frost-free-14580": {
+    "2026-12-09": 2499.0
+  },
+  "eletroportateis-aspirador-e-soprador-port-til-2-em-1-filtro-hepa-17145": {
+    "2026-12-09": 199.0
+  },
+  "eletroportateis-ventilador-de-mesa-30cm-6-pas-3vel-ultra-vento-f-64628": {
+    "2026-12-09": 126.14
+  },
+  "geladeiras-geladeira-electrolux-frost-free-inverter-480l-ef-87986": {
+    "2026-12-09": 3649.0
+  },
+  "eletroportateis-passadeira-de-roupa-port-til-800w-a-vapor-reserv-28857": {
+    "2026-12-09": 82.99
+  },
+  "eletroportateis-escova-secadora-alisadora-oval-4-em-1-1200w-110v-18032": {
+    "2026-12-09": 66.49
+  },
+  "eletroportateis-ventilador-coluna-40cm-super-turbo-8-p-s-mondial-31186": {
+    "2026-12-09": 331.19
+  },
+  "eletroportateis-secador-de-sapatos-el-trico-port-til-dobr-vel-pa-37185": {
+    "2026-12-09": 79.13
+  },
+  "eletroportateis-ventilador-de-teto-com-luz-led-silencioso-contro-67705": {
+    "2026-12-09": 279.36
+  },
+  "lavadouras-m-quina-de-lavar-roupas-14kg-wave-agitator-branc-81976": {
+    "2026-12-09": 1576.0
+  },
+  "eletroportateis-wap-rob-w200-aspirador-rob-3-em-1-varre-aspira-p-43897": {
+    "2026-12-09": 1098.0
+  },
+  "eletroportateis-ferro-de-passar-roupa-seco-ou-vapor-black-decker-60942": {
+    "2026-12-09": 78.21
+  },
+  "eletroportateis-secador-de-cabelos-motor-ac-profissional-easy-17-37894": {
+    "2026-12-09": 177.99
+  },
+  "eletroportateis-mixer-el-trico-port-til-2-em-1-recarreg-vel-pote-60522": {
+    "2026-12-09": 19.99
+  },
+  "eletroportateis-escova-secadora-by-juliette-mondial-1300w-es-ju-79733": {
+    "2026-12-09": 175.12
+  },
+  "eletroportateis-batedor-misturador-de-milkshake-500w-maquina-em-05509": {
+    "2026-12-09": 349.44
+  },
+  "eletroportateis-sanduicheira-grill-2-em-1-preta-750w-preto-kian-02316": {
+    "2026-12-09": 77.58
+  },
+  "eletroportateis-aparador-de-pelos-kemei-km-1838-sem-fio-recarreg-23591": {
+    "2026-12-09": 78.99
+  },
+  "eletroportateis-liquidificador-electrolux-600w-de-pot-ncia-com-2-25675": {
+    "2026-12-09": 126.0
+  },
+  "geladeiras-geladeira-consul-frost-free-297-litros-branca-cr-02643": {
+    "2026-12-09": 1890.0
+  },
+  "eletroportateis-pipoqueira-classic-retr-ppi04v-misturador-autom-99217": {
+    "2026-12-09": 599.0
+  },
+  "eletroportateis-forno-el-trico-hamilton-beach-family-grill-23l-1-84897": {
+    "2026-12-09": 447.94
+  },
+  "eletroportateis-m-quina-de-cortar-cabelo-profissional-usb-c-com-08534": {
+    "2026-12-09": 30.5
+  },
+  "eletroportateis-marmita-el-trica-t-rmica-port-til-1-5l-bivolt-11-70190": {
+    "2026-12-09": 83.89
+  },
+  "ar-condicionado-ar-condicionado-split-inverter-elite-gv-12-000-b-12092": {
+    "2026-12-09": 2299.0
+  },
+  "eletroportateis-fritadeira-oven-fryer-16l-oster-inox-digital-tou-47411": {
+    "2026-12-09": 549.9
+  },
+  "eletroportateis-pipoqueira-el-trica-fexan-sem-leo-saud-vel-popco-02540": {
+    "2026-12-09": 94.99
+  },
+  "eletroportateis-climatizador-de-ar-76l-midea-35120": {
+    "2026-12-09": 989.91
+  },
+  "geladeiras-geladeira-side-by-side-hq-frost-free-480l-hq-480-37705": {
+    "2026-12-09": 4239.0
+  },
+  "fogoes-cooktop-a-g-s-philco-4-queimadores-superautom-ti-59449": {
+    "2026-12-09": 449.9
+  },
+  "ar-condicionado-3-espumas-de-limpeza-para-ar-condicionado-300ml-79646": {
+    "2026-12-09": 89.99
+  },
+  "eletroportateis-cozedor-de-ovos-el-trico-brit-nia-350w-7-ovos-co-33660": {
+    "2026-12-09": 144.39
+  },
+  "lavadouras-secadora-de-roupas-philco-11kg-ps6ns-16-programa-50404": {
+    "2026-12-09": 2241.0
+  },
+  "eletroportateis-kit-chamin-aquecedor-a-g-s-econoflex-tubo-60mm-x-65098": {
+    "2026-12-09": 88.76
+  },
+  "eletroportateis-extratora-electrolux-port-til-acquaboost-clean-e-49497": {
+    "2026-12-09": 474.9
+  },
+  "eletroportateis-chaleira-el-trica-vidro-1-8l-led-desliga-autom-t-26730": {
+    "2026-12-09": 62.99
+  },
+  "geladeiras-geladeira-brastemp-b-smart-frost-free-3-portas-6-08628": {
+    "2026-12-09": 6575.0
+  },
+  "eletroportateis-panela-de-arroz-bianca-rice-5-mondial-400w-npe-0-10420": {
+    "2026-12-09": 163.9
+  },
+  "eletroportateis-ventilador-coluna-silencioso-180w-50-cm-wap-flow-83753": {
+    "2026-12-09": 299.9
+  },
+  "geladeiras-geladeira-electrolux-frost-free-inverter-481l-ef-95047": {
+    "2026-12-09": 3699.0
+  },
+  "eletroportateis-ventilador-de-teto-fansvento-28-polegadas-71cm-p-79297": {
+    "2026-12-09": 279.95
+  },
+  "eletroportateis-ferro-de-passar-a-vapor-easy-pass-elgin-1-200w-5-15035": {
+    "2026-12-09": 187.1
+  },
+  "geladeiras-geladeira-brastemp-frost-free-inteligente-512-li-54891": {
+    "2026-12-09": 3789.0
+  },
+  "eletroportateis-liquidificador-oster-full-3-2l-220v-1400w-preto-87079": {
+    "2026-12-09": 199.0
+  },
+  "eletroportateis-pipoqueira-popflix-pp-03-1200w-vermelha-mondial-97504": {
+    "2026-12-09": 153.74
+  },
+  "eletroportateis-passadeira-port-til-a-vapor-fast-steam-vp-09-bra-45005": {
+    "2026-12-09": 163.31
+  },
+  "eletroportateis-m-quina-kemei-de-cortar-cabelo-sem-fio-recarreg-86048": {
+    "2026-12-09": 149.0
+  },
+  "eletroportateis-moedor-de-alimentos-para-batedeira-kitchenaid-20375": {
+    "2026-12-09": 507.0
+  },
+  "eletroportateis-aparelho-antimofo-el-trico-byemofo-elimina-mofo-79109": {
+    "2026-12-09": 53.99
+  },
+  "eletroportateis-depurador-slim-de-embutir-60cm-de62ix-inox-sugga-28106": {
+    "2026-12-09": 740.92
+  },
+  "ar-condicionado-ar-condicionado-hw-lg-dual-voice-ai-12k-inverter-31493": {
+    "2026-12-09": 2992.0
+  },
+  "eletroportateis-passadeira-a-vapor-port-til-brit-nia-1100w-bvp02-47798": {
+    "2026-12-09": 149.64
+  },
+  "eletroportateis-fritadeira-air-fryer-forno-oven-12l-mondial-2000-93498": {
+    "2026-12-09": 484.89
+  },
+  "eletroportateis-cafeteira-el-trica-electrolux-ecm25-experience-p-47909": {
+    "2026-12-09": 203.19
+  },
+  "eletroportateis-pipoqueira-brit-nia-com-balde-de-pipoca-antiader-09302": {
+    "2026-12-09": 185.15
+  },
+  "eletroportateis-forno-el-trico-52l-grand-family-ii-mondial-1800w-42009": {
+    "2026-12-09": 516.91
+  },
+  "eletroportateis-secador-de-cabelo-philco-psc3500a-dourado-00756": {
+    "2026-12-09": 411.0
+  },
+  "eletroportateis-modelador-profissional-cachos-360-bivolt-baby-li-01569": {
+    "2026-12-09": 99.19
+  },
+  "fogoes-cooktop-brit-nia-4-bocas-a-g-s-vidro-preto-bivol-35035": {
+    "2026-12-09": 399.0
+  },
+  "eletroportateis-marmita-el-trica-veicular-12v-bivolt-aquecedor-d-90156": {
+    "2026-12-09": 80.95
+  },
+  "eletroportateis-grelha-compacta-arno-grill-preta-61719": {
+    "2026-12-09": 149.0
+  },
+  "eletroportateis-marmita-eletrica-lancheira-el-trica-a-o-inoxid-v-24563": {
+    "2026-12-09": 94.99
+  },
+  "fogoes-cooktop-dako-supreme-de-indu-o-4-bocas-preto-par-39577": {
+    "2026-12-09": 1799.0
+  },
+  "lavadouras-m-quina-de-lavar-electrolux-efficient-12kg-branc-39877": {
+    "2026-12-09": 1700.0
+  },
+  "eletroportateis-mini-balan-a-digital-precis-o-port-til-de-0-1g-a-22251": {
+    "2026-12-09": 24.6
+  },
+  "fogoes-cooktop-5-bocas-a-g-s-electrolux-mesa-de-vidro-e-56221": {
+    "2026-12-09": 544.83
+  },
+  "eletroportateis-baian-a-digital-biompedancia-bluetooth-corporal-91375": {
+    "2026-12-09": 25.82
+  },
+  "eletroportateis-secador-de-cabelo-startools-port-til-1200w-dobr-85655": {
+    "2026-12-09": 61.77
+  },
+  "celulares-controle-joystick-para-celular-android-iphone-bl-80564": {
+    "2026-12-09": 85.71
+  },
+  "celulares-smartphone-oppo-a6t-128gb-12gb-ram-4gb-8gb-ram-v-44792": {
+    "2026-12-09": 1087.0
+  },
+  "celulares-apple-iphone-16-128-gb-ultramarine-distribuidor-59422": {
+    "2026-12-09": 4541.0
+  },
+  "celulares-kit-smartphone-motorola-moto-g67-5g-128gb-chumbo-07755": {
+    "2026-12-09": 1299.0
   }
 }
