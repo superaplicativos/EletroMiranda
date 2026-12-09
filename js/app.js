@@ -37,7 +37,7 @@ const EletroMiranda = {
   // Carregar catálogo JSON
   async loadCatalog() {
     try {
-      const response = await fetch(this.url('data/catalog.json'));
+      const response = await fetch(this.url('data/catalog.json'), { cache: 'no-cache' });
       if (!response.ok) throw new Error('HTTP ' + response.status);
       this.catalog = await response.json();
       return this.catalog;
@@ -45,7 +45,7 @@ const EletroMiranda = {
       console.error('Erro ao carregar catálogo:', e);
       // Tentar caminho alternativo sem base path
       try {
-        const response = await fetch('data/catalog.json');
+        const response = await fetch('data/catalog.json', { cache: 'no-cache' });
         this.catalog = await response.json();
         return this.catalog;
       } catch (e2) {
