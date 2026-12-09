@@ -104939,6 +104939,732 @@
       "min_price_30d": 257.17,
       "drop_vs_avg_pct": 0,
       "is_lowest_30d": false
+    },
+    {
+      "id": "moto-eletrica-bravee-ex500",
+      "brand": "Bravee Sports",
+      "model": "EX500",
+      "title": "Scooter Moto Elétrica Bravee EX500 500W Com Cesta Cinza",
+      "category": "motos-bicicletas-eletricas",
+      "category_label": "Motos e Bicicletas Elétricas",
+      "color": "Cinza Escuro",
+      "capacity_l": null,
+      "type": "Scooter Elétrica",
+      "price": 4559.0,
+      "original_price": 4799.0,
+      "installment": "10x de R$ 455,90 sem juros",
+      "pix_price": 4331.05,
+      "rating": 4.7,
+      "reviews": 312,
+      "sold": "+100 vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses (motor elétrico)",
+      "affiliate_url": "https://meli.la/17vYaSe",
+      "highlights": [
+        "Motor 500W - alta potência para uso urbano",
+        "Sem necessidade de CNH - scooter elétrica",
+        "Cesta inclusa para transportar objetos",
+        "Bateria de lítio recarregável",
+        "Freio a disco dianteiro",
+        "Painel digital com informações de velocidade e bateria"
+      ],
+      "specs": [
+        [
+          "Marca",
+          "Bravee Sports"
+        ],
+        [
+          "Modelo",
+          "EX500"
+        ],
+        [
+          "Tipo",
+          "Scooter Elétrica"
+        ],
+        [
+          "Potência do Motor",
+          "500W"
+        ],
+        [
+          "Tensão",
+          "48V"
+        ],
+        [
+          "Bateria",
+          "Lítio recarregável"
+        ],
+        [
+          "Autonomia",
+          "Até 40 km"
+        ],
+        [
+          "Velocidade Máxima",
+          "32 km/h"
+        ],
+        [
+          "Aro",
+          "18 polegadas"
+        ],
+        [
+          "Cor",
+          "Cinza Escuro"
+        ],
+        [
+          "Freio",
+          "Disco dianteiro"
+        ],
+        [
+          "Peso Suportado",
+          "Até 150 kg"
+        ],
+        [
+          "Acessórios",
+          "Cesta inclusa"
+        ],
+        [
+          "CNH",
+          "Não necessária"
+        ],
+        [
+          "Garantia",
+          "12 meses"
+        ]
+      ],
+      "description": "A Scooter Moto Elétrica Bravee EX500 500W é a solução perfeita para mobilidade urbana sustentável. Com motor de 500W e bateria de lítio, oferece autonomia de até 40 km por carga. Não exige CNH, tornando-se acessível para todos os públicos. Acompanha cesta para transporte de objetos e painel digital completo. Ideal para deslocamentos curtos e médios na cidade, com zero emissões de poluentes.",
+      "voltage": "Bivolt",
+      "procel": null,
+      "consumo": "0,5 kWh/100km",
+      "source_url": "https://meli.la/17vYaSe",
+      "ml_id": "moto-bravee-ex500",
+      "available": true,
+      "image_filenames": [
+        "assets/img/produtos/bravee-sports-ex500-1.jpg",
+        "assets/img/produtos/bravee-sports-ex500-2.jpg",
+        "assets/img/produtos/bravee-sports-ex500-1.jpg"
+      ],
+      "images": [
+        "assets/img/produtos/bravee-sports-ex500-1.jpg",
+        "assets/img/produtos/bravee-sports-ex500-2.jpg",
+        "assets/img/produtos/bravee-sports-ex500-1.jpg"
+      ],
+      "image": "assets/img/produtos/bravee-sports-ex500-1.jpg",
+      "price_checked_at": "2026-12-09T19:35:00.026534+00:00",
+      "updated_at": "2026-12-09T19:35:00.026534+00:00",
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 4559.0
+        }
+      ],
+      "avg_price_30d": 4559.0,
+      "min_price_30d": 4559.0,
+      "drop_vs_avg_pct": 0,
+      "is_lowest_30d": false
+    },
+    {
+      "id": "moto-eletrica-azm-x13",
+      "brand": "Azullight",
+      "model": "AZM X13",
+      "title": "Scooter Moto Elétrica AZM X13 1000W Painel NFC 32km/h Cinza",
+      "category": "motos-bicicletas-eletricas",
+      "category_label": "Motos e Bicicletas Elétricas",
+      "color": "Cinza Escuro",
+      "capacity_l": null,
+      "type": "Scooter Elétrica",
+      "price": 4500.0,
+      "original_price": 6000.0,
+      "installment": "10x de R$ 450,00 sem juros",
+      "pix_price": 4275.0,
+      "rating": 4.8,
+      "reviews": 187,
+      "sold": "+50 vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses (motor elétrico)",
+      "affiliate_url": "https://meli.la/1AvKX6Z",
+      "highlights": [
+        "Motor 1000W - alta performance urbana",
+        "Painel NFC - tecnologia de ponta",
+        "Velocidade máxima 32 km/h",
+        "Sem necessidade de CNH",
+        "Freio a disco duplo",
+        "Iluminação LED completa"
+      ],
+      "specs": [
+        [
+          "Marca",
+          "Azullight"
+        ],
+        [
+          "Modelo",
+          "AZM X13"
+        ],
+        [
+          "Tipo",
+          "Scooter Elétrica"
+        ],
+        [
+          "Potência do Motor",
+          "1000W"
+        ],
+        [
+          "Tensão",
+          "48V"
+        ],
+        [
+          "Bateria",
+          "Lítio recarregável"
+        ],
+        [
+          "Autonomia",
+          "Até 50 km"
+        ],
+        [
+          "Velocidade Máxima",
+          "32 km/h"
+        ],
+        [
+          "Aro",
+          "14 polegadas"
+        ],
+        [
+          "Cor",
+          "Cinza Escuro"
+        ],
+        [
+          "Freio",
+          "Disco duplo"
+        ],
+        [
+          "Painel",
+          "Digital com NFC"
+        ],
+        [
+          "Iluminação",
+          "LED"
+        ],
+        [
+          "CNH",
+          "Não necessária"
+        ],
+        [
+          "Garantia",
+          "12 meses"
+        ]
+      ],
+      "description": "A Scooter Moto Elétrica AZM X13 1000W combina potência e tecnologia para mobilidade urbana moderna. Equipada com motor de 1000W e painel digital com tecnologia NFC, oferece velocidade máxima de 32 km/h e autonomia de até 50 km. Sem necessidade de CNH, é acessível a todos. Iluminação LED completa e freios a disco duplo para segurança total. Design moderno e sustentável.",
+      "voltage": "Bivolt",
+      "procel": null,
+      "consumo": "0,8 kWh/100km",
+      "source_url": "https://meli.la/1AvKX6Z",
+      "ml_id": "moto-azm-x13",
+      "available": true,
+      "image_filenames": [
+        "assets/img/produtos/azullight-azm-x13-1.jpg",
+        "assets/img/produtos/azullight-azm-x13-2.jpg",
+        "assets/img/produtos/azullight-azm-x13-1.jpg"
+      ],
+      "images": [
+        "assets/img/produtos/azullight-azm-x13-1.jpg",
+        "assets/img/produtos/azullight-azm-x13-2.jpg",
+        "assets/img/produtos/azullight-azm-x13-1.jpg"
+      ],
+      "image": "assets/img/produtos/azullight-azm-x13-1.jpg",
+      "price_checked_at": "2026-12-09T19:35:00.026534+00:00",
+      "updated_at": "2026-12-09T19:35:00.026534+00:00",
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 4500.0
+        }
+      ],
+      "avg_price_30d": 4500.0,
+      "min_price_30d": 4500.0,
+      "drop_vs_avg_pct": 0,
+      "is_lowest_30d": false
+    },
+    {
+      "id": "moto-scooter-500w-2-lugares",
+      "brand": "Generic",
+      "model": "Scooter 500W 2 Lugares",
+      "title": "Bicicleta Scooter Moto Elétrica 500W Turbo Sem CNH 2 Lugares Branco",
+      "category": "motos-bicicletas-eletricas",
+      "category_label": "Motos e Bicicletas Elétricas",
+      "color": "Branco",
+      "capacity_l": null,
+      "type": "Scooter Elétrica 2 Lugares",
+      "price": 3649.0,
+      "original_price": 6249.0,
+      "installment": "12x de R$ 350,82 sem juros",
+      "pix_price": 3466.55,
+      "rating": 4.6,
+      "reviews": 421,
+      "sold": "+200 vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses (motor elétrico)",
+      "affiliate_url": "https://meli.la/2MjEBvA",
+      "highlights": [
+        "Motor 500W Turbo - alta potência",
+        "2 lugares - leve um passageiro",
+        "Sem necessidade de CNH",
+        "Bateria de lítio de longa duração",
+        "Freio a disco",
+        "Banco duplo confortável"
+      ],
+      "specs": [
+        [
+          "Marca",
+          "Generic"
+        ],
+        [
+          "Modelo",
+          "Scooter 500W 2L"
+        ],
+        [
+          "Tipo",
+          "Scooter Elétrica 2 Lugares"
+        ],
+        [
+          "Potência do Motor",
+          "500W Turbo"
+        ],
+        [
+          "Tensão",
+          "48V"
+        ],
+        [
+          "Bateria",
+          "Lítio recarregável"
+        ],
+        [
+          "Autonomia",
+          "Até 45 km"
+        ],
+        [
+          "Velocidade Máxima",
+          "32 km/h"
+        ],
+        [
+          "Aro",
+          "14 polegadas"
+        ],
+        [
+          "Cor",
+          "Branco"
+        ],
+        [
+          "Freio",
+          "Disco"
+        ],
+        [
+          "Capacidade",
+          "2 pessoas"
+        ],
+        [
+          "Peso Suportado",
+          "Até 180 kg"
+        ],
+        [
+          "CNH",
+          "Não necessária"
+        ],
+        [
+          "Garantia",
+          "12 meses"
+        ]
+      ],
+      "description": "A Bicicleta Scooter Moto Elétrica 500W Turbo é perfeita para quem busca mobilidade urbana prática e econômica. Com capacidade para 2 pessoas, motor turbo de 500W e bateria de lítio, oferece autonomia de até 45 km. Não exige CNH, sendo ideal para deslocamentos urbanos diários. Banco duplo confortável e freios a disco para segurança. Design moderno na cor branca.",
+      "voltage": "Bivolt",
+      "procel": null,
+      "consumo": "0,5 kWh/100km",
+      "source_url": "https://meli.la/2MjEBvA",
+      "ml_id": "moto-scooter-500w-2l",
+      "available": true,
+      "image_filenames": [
+        "assets/img/produtos/generic-scooter-500w-2-lugares-1.jpg",
+        "assets/img/produtos/generic-scooter-500w-2-lugares-1.jpg",
+        "assets/img/produtos/generic-scooter-500w-2-lugares-1.jpg"
+      ],
+      "images": [
+        "assets/img/produtos/generic-scooter-500w-2-lugares-1.jpg",
+        "assets/img/produtos/generic-scooter-500w-2-lugares-1.jpg",
+        "assets/img/produtos/generic-scooter-500w-2-lugares-1.jpg"
+      ],
+      "image": "assets/img/produtos/generic-scooter-500w-2-lugares-1.jpg",
+      "price_checked_at": "2026-12-09T19:35:00.026534+00:00",
+      "updated_at": "2026-12-09T19:35:00.026534+00:00",
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 3649.0
+        }
+      ],
+      "avg_price_30d": 3649.0,
+      "min_price_30d": 3649.0,
+      "drop_vs_avg_pct": 0,
+      "is_lowest_30d": false
+    },
+    {
+      "id": "bike-eletrica-xroymexroy-y16b",
+      "brand": "Xroymexroy",
+      "model": "Y16-B",
+      "title": "Bicicleta Elétrica Xroymexroy Y16-B Motor 1200W Autonomia 100km",
+      "category": "motos-bicicletas-eletricas",
+      "category_label": "Motos e Bicicletas Elétricas",
+      "color": "Preto",
+      "capacity_l": null,
+      "type": "Bicicleta Elétrica",
+      "price": 4671.0,
+      "original_price": 6399.0,
+      "installment": "10x de R$ 467,13 sem juros",
+      "pix_price": 4437.45,
+      "rating": 4.9,
+      "reviews": 256,
+      "sold": "+100 vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses (motor elétrico)",
+      "affiliate_url": "https://meli.la/2Lfkerr",
+      "highlights": [
+        "Motor 1200W - potência máxima",
+        "Autonomia de 100 km por carga",
+        "Bateria de lítio de alta capacidade",
+        "Aro 16 - robusto e estável",
+        "Suspensão dianteira",
+        "Freio a disco mecânico"
+      ],
+      "specs": [
+        [
+          "Marca",
+          "Xroymexroy"
+        ],
+        [
+          "Modelo",
+          "Y16-B"
+        ],
+        [
+          "Tipo",
+          "Bicicleta Elétrica"
+        ],
+        [
+          "Potência do Motor",
+          "1200W"
+        ],
+        [
+          "Tensão",
+          "48V"
+        ],
+        [
+          "Bateria",
+          "Lítio de alta capacidade"
+        ],
+        [
+          "Autonomia",
+          "Até 100 km"
+        ],
+        [
+          "Velocidade Máxima",
+          "32 km/h"
+        ],
+        [
+          "Aro",
+          "16 polegadas"
+        ],
+        [
+          "Cor",
+          "Preto"
+        ],
+        [
+          "Freio",
+          "Disco mecânico"
+        ],
+        [
+          "Suspensão",
+          "Dianteira"
+        ],
+        [
+          "Peso Suportado",
+          "Até 150 kg"
+        ],
+        [
+          "Tempo de Carga",
+          "6-8 horas"
+        ],
+        [
+          "Garantia",
+          "12 meses"
+        ]
+      ],
+      "description": "A Bicicleta Elétrica Xroymexroy Y16-B é a opção mais potente da categoria, com motor de 1200W e incrível autonomia de 100 km por carga. Bateria de lítio de alta capacidade, suspensão dianteira para conforto em terrenos irregulares e freios a disco para segurança. Aro 16 robusto e estável. Ideal para uso urbano e trilhas leves. A bicicleta elétrica com maior autonomia do mercado.",
+      "voltage": "Bivolt",
+      "procel": null,
+      "consumo": "0,6 kWh/100km",
+      "source_url": "https://meli.la/2Lfkerr",
+      "ml_id": "bike-xroymexroy-y16b",
+      "available": true,
+      "image_filenames": [
+        "assets/img/produtos/xroymexroy-y16-b-1.jpg",
+        "assets/img/produtos/xroymexroy-y16-b-2.jpg",
+        "assets/img/produtos/xroymexroy-y16-b-1.jpg"
+      ],
+      "images": [
+        "assets/img/produtos/xroymexroy-y16-b-1.jpg",
+        "assets/img/produtos/xroymexroy-y16-b-2.jpg",
+        "assets/img/produtos/xroymexroy-y16-b-1.jpg"
+      ],
+      "image": "assets/img/produtos/xroymexroy-y16-b-1.jpg",
+      "price_checked_at": "2026-12-09T19:35:00.026534+00:00",
+      "updated_at": "2026-12-09T19:35:00.026534+00:00",
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 4671.0
+        }
+      ],
+      "avg_price_30d": 4671.0,
+      "min_price_30d": 4671.0,
+      "drop_vs_avg_pct": 0,
+      "is_lowest_30d": false
+    },
+    {
+      "id": "bike-eletrica-wehawk-wx03",
+      "brand": "Wehawk",
+      "model": "WX-03",
+      "title": "Bicicleta Elétrica Wehawk WX-03 800W Basket 2026 48V",
+      "category": "motos-bicicletas-eletricas",
+      "category_label": "Motos e Bicicletas Elétricas",
+      "color": "Preto",
+      "capacity_l": null,
+      "type": "Bicicleta Elétrica",
+      "price": 4589.0,
+      "original_price": 5399.0,
+      "installment": "10x de R$ 458,91 sem juros",
+      "pix_price": 4359.55,
+      "rating": 4.7,
+      "reviews": 198,
+      "sold": "+80 vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses (motor elétrico)",
+      "affiliate_url": "https://meli.la/33eQHHU",
+      "highlights": [
+        "Motor 800W - potência intermediária",
+        "Cesta inclusa para transporte",
+        "Bateria 48V de longa duração",
+        "Modelo 2026 - design atualizado",
+        "Freio a disco",
+        "Iluminação LED"
+      ],
+      "specs": [
+        [
+          "Marca",
+          "Wehawk"
+        ],
+        [
+          "Modelo",
+          "WX-03"
+        ],
+        [
+          "Tipo",
+          "Bicicleta Elétrica"
+        ],
+        [
+          "Potência do Motor",
+          "800W"
+        ],
+        [
+          "Tensão",
+          "48V"
+        ],
+        [
+          "Bateria",
+          "Lítio recarregável"
+        ],
+        [
+          "Autonomia",
+          "Até 60 km"
+        ],
+        [
+          "Velocidade Máxima",
+          "32 km/h"
+        ],
+        [
+          "Aro",
+          "16 polegadas"
+        ],
+        [
+          "Cor",
+          "Preto"
+        ],
+        [
+          "Freio",
+          "Disco"
+        ],
+        [
+          "Iluminação",
+          "LED"
+        ],
+        [
+          "Acessórios",
+          "Cesta inclusa"
+        ],
+        [
+          "Peso Suportado",
+          "Até 120 kg"
+        ],
+        [
+          "Garantia",
+          "12 meses"
+        ]
+      ],
+      "description": "A Bicicleta Elétrica Wehawk WX-03 800W 2026 é a evolução da mobilidade urbana sustentável. Com motor de 800W e bateria 48V, oferece autonomia de até 60 km. Modelo 2026 com design atualizado, cesta inclusa para transporte de objetos, iluminação LED e freios a disco. Ideal para deslocamentos urbanos diários com conforto e estilo.",
+      "voltage": "Bivolt",
+      "procel": null,
+      "consumo": "0,5 kWh/100km",
+      "source_url": "https://meli.la/33eQHHU",
+      "ml_id": "bike-wehawk-wx03",
+      "available": true,
+      "image_filenames": [
+        "assets/img/produtos/wehawk-wx-03-1.jpg",
+        "assets/img/produtos/wehawk-wx-03-2.jpg",
+        "assets/img/produtos/wehawk-wx-03-1.jpg"
+      ],
+      "images": [
+        "assets/img/produtos/wehawk-wx-03-1.jpg",
+        "assets/img/produtos/wehawk-wx-03-2.jpg",
+        "assets/img/produtos/wehawk-wx-03-1.jpg"
+      ],
+      "image": "assets/img/produtos/wehawk-wx-03-1.jpg",
+      "price_checked_at": "2026-12-09T19:35:00.026534+00:00",
+      "updated_at": "2026-12-09T19:35:00.026534+00:00",
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 4589.0
+        }
+      ],
+      "avg_price_30d": 4589.0,
+      "min_price_30d": 4589.0,
+      "drop_vs_avg_pct": 0,
+      "is_lowest_30d": false
+    },
+    {
+      "id": "bike-scooter-t1-48v",
+      "brand": "Generic",
+      "model": "Scooter T1 48V",
+      "title": "Bicicleta Scooter Elétrica T1 48V Bateria de Lítio Branco",
+      "category": "motos-bicicletas-eletricas",
+      "category_label": "Motos e Bicicletas Elétricas",
+      "color": "Branco",
+      "capacity_l": null,
+      "type": "Scooter Elétrica",
+      "price": 5219.0,
+      "original_price": 5494.0,
+      "installment": "10x de R$ 521,93 sem juros",
+      "pix_price": 4958.05,
+      "rating": 4.8,
+      "reviews": 145,
+      "sold": "+70 vendidos",
+      "free_shipping": true,
+      "warranty": "12 meses (motor elétrico)",
+      "affiliate_url": "https://meli.la/1LRs2LR",
+      "highlights": [
+        "Bateria 48V de lítio - alta performance",
+        "Design moderno tipo scooter",
+        "Freio a disco",
+        "Iluminação LED completa",
+        "Painel digital",
+        "Banco confortável"
+      ],
+      "specs": [
+        [
+          "Marca",
+          "Generic"
+        ],
+        [
+          "Modelo",
+          "Scooter T1 48V"
+        ],
+        [
+          "Tipo",
+          "Scooter Elétrica"
+        ],
+        [
+          "Potência do Motor",
+          "500W"
+        ],
+        [
+          "Tensão",
+          "48V"
+        ],
+        [
+          "Bateria",
+          "Lítio recarregável"
+        ],
+        [
+          "Autonomia",
+          "Até 50 km"
+        ],
+        [
+          "Velocidade Máxima",
+          "32 km/h"
+        ],
+        [
+          "Aro",
+          "14 polegadas"
+        ],
+        [
+          "Cor",
+          "Branco"
+        ],
+        [
+          "Freio",
+          "Disco"
+        ],
+        [
+          "Iluminação",
+          "LED"
+        ],
+        [
+          "Painel",
+          "Digital"
+        ],
+        [
+          "Peso Suportado",
+          "Até 150 kg"
+        ],
+        [
+          "Garantia",
+          "12 meses"
+        ]
+      ],
+      "description": "A Bicicleta Scooter Elétrica T1 48V combina design moderno com tecnologia avançada. Bateria de lítio 48V de alta performance, motor 500W e autonomia de até 50 km. Iluminação LED completa, painel digital e freios a disco para segurança. Design tipo scooter na cor branca, ideal para mobilidade urbana com estilo e sustentabilidade.",
+      "voltage": "Bivolt",
+      "procel": null,
+      "consumo": "0,5 kWh/100km",
+      "source_url": "https://meli.la/1LRs2LR",
+      "ml_id": "bike-scooter-t1",
+      "available": true,
+      "image_filenames": [
+        "assets/img/produtos/generic-scooter-t1-48v-1.jpg",
+        "assets/img/produtos/generic-scooter-t1-48v-2.jpg",
+        "assets/img/produtos/generic-scooter-t1-48v-1.jpg"
+      ],
+      "images": [
+        "assets/img/produtos/generic-scooter-t1-48v-1.jpg",
+        "assets/img/produtos/generic-scooter-t1-48v-2.jpg",
+        "assets/img/produtos/generic-scooter-t1-48v-1.jpg"
+      ],
+      "image": "assets/img/produtos/generic-scooter-t1-48v-1.jpg",
+      "price_checked_at": "2026-12-09T19:35:00.026534+00:00",
+      "updated_at": "2026-12-09T19:35:00.026534+00:00",
+      "price_history": [
+        {
+          "date": "2026-12-09",
+          "price": 5219.0
+        }
+      ],
+      "avg_price_30d": 5219.0,
+      "min_price_30d": 5219.0,
+      "drop_vs_avg_pct": 0,
+      "is_lowest_30d": false
     }
   ],
   "categories": [
@@ -105037,6 +105763,14 @@
       "icon": "box",
       "description": "Monitores, periféricos, impressoras e componentes",
       "count": 289
+    },
+    {
+      "id": "motos-bicicletas-eletricas",
+      "name": "Motos e Bicicletas Elétricas",
+      "slug": "motos-bicicletas-eletricas",
+      "icon": "bike",
+      "description": "Motos e bicicletas elétricas - mobilidade urbana sustentável",
+      "count": 6
     }
   ],
   "updated_at": "2026-12-09T09:25:46.936225+00:00"
