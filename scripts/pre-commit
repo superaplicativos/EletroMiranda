@@ -1,0 +1,11 @@
+#!/bin/bash
+# Pre-commit hook: valida catalog.json antes de permitir commit
+# Instalar: cp scripts/pre-commit .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
+
+python3 scripts/validate_catalog.py
+if [ $? -ne 0 ]; then
+    echo ""
+    echo "COMITE BLOQUEADO: catalog.json está corrompido."
+    echo "Corrija o problema e tente novamente."
+    exit 1
+fi

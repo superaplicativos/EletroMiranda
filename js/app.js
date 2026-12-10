@@ -39,20 +39,63 @@ const EletroMiranda = {
     try {
       const response = await fetch(this.url('data/catalog.json'), { cache: 'no-cache' });
       if (!response.ok) throw new Error('HTTP ' + response.status);
-      this.catalog = await response.json();
+      const text = await response.text();
+      // Detectar marcadores de conflito de merge (que quebram o JSON)
+      if (text.includes('<<<<<<<') || text.includes('=======') || text.includes('>>>>>>>')) {
+        console.error('catalog.json contem marcadores de conflito de merge - arquivo corrompido');
+        this.showError('Catálogo temporariamente indisponível. Atualização em manutenção. Tente novamente em alguns minutos.');
+        return null;
+      }
+      this.catalog = JSON.parse(text);
+      // Validar estrutura mínima
+      if (!this.catalog || !Array.isArray(this.catalog.products) || !Array.isArray(this.catalog.categories)) {
+        throw new Error('Estrutura do catálogo inválida');
+      }
       return this.catalog;
     } catch (e) {
       console.error('Erro ao carregar catálogo:', e);
       // Tentar caminho alternativo sem base path
       try {
         const response = await fetch('data/catalog.json', { cache: 'no-cache' });
-        this.catalog = await response.json();
+        const text = await response.text();
+        if (text.includes('<<<<<<<') || text.includes('=======') || text.includes('>>>>>>>')) {
+          this.showError('Catálogo temporariamente indisponível. Atualização em manutenção.');
+          return null;
+        }
+        this.catalog = JSON.parse(text);
+        if (!this.catalog || !Array.isArray(this.catalog.products)) {
+          throw new Error('Estrutura inválida');
+        }
         return this.catalog;
       } catch (e2) {
         console.error('Erro fatal:', e2);
+        this.showError('Não foi possível carregar os produtos. Tente novamente em alguns instantes.');
         return null;
       }
     }
+  },
+
+  // Mostrar mensagem de erro amigável no lugar dos produtos
+  showError(message) {
+    const grids = document.querySelectorAll('.products-grid, #featuredProducts, #catalogGrid, #searchResults, #priceDropsGrid, #relatedProducts');
+    grids.forEach(grid => {
+      if (grid) {
+        grid.innerHTML = `
+          <div class="empty-state" style="grid-column: 1 / -1;">
+            <div class="icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+            </div>
+            <h3>Atualização em manutenção</h3>
+            <p>${message}</p>
+            <button class="btn btn-primary" onclick="location.reload()">Tentar novamente</button>
+          </div>
+        `;
+      }
+    });
   },
 
   // Formatar preço BRL
