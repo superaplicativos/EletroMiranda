@@ -37,6 +37,8 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
 
 ROOT = Path(__file__).resolve().parent.parent
+SELF_PATH = Path(__file__).resolve()
+SELF_SRC = SELF_PATH.read_bytes()  # versao que esta rodando; o PC e a fonte da verdade do agente
 DATA_DIR = ROOT / "data"
 CATALOG_PATH = DATA_DIR / "catalog.json"            # o que o site le
 MASTER_PATH = DATA_DIR / "catalogo_mestre.json"      # interno, tudo que monitoramos
@@ -1044,6 +1046,9 @@ def git_sync_hard() -> bool:
     if git("reset", "--hard", "origin/main").returncode != 0:
         return False
     git("clean", "-fdq", "--", "data", "produto", "ofertas", "melhores", "comparar", "blog")
+    if SELF_PATH.read_bytes() != SELF_SRC:
+        SELF_PATH.write_bytes(SELF_SRC)  # o reset nao pode desfazer a versao do agente que esta no PC
+        log("   agente local mais novo que o do GitHub; sera publicado junto")
     return True
 
 
@@ -1128,7 +1133,7 @@ def hub_verify(page, hdrs: dict, master: dict, stats: dict, limit: int = 450) ->
             if not c:
                 continue
             ids = {c["item_id"], ml_id_from(c["item_id"]), ml_id_from(c["product_id"])}
-            if want_ids & ids:
+            if want_ids & ids or norm(c["title"]) == norm(prod.get("title", "")):
                 match = c
                 break
             nt = norm(c["title"])
@@ -1186,6 +1191,16 @@ def publish_catalog(master: dict) -> int:
         elif not (p.get("available") and is_fresh(p) and link_ok(p)):
             continue
         q = {k: v for k, v in p.items() if k not in internal}
+        for k in ("procel", "consumo", "voltage", "warranty", "installment", "sold", "brand", "model", "title",
+                  "description", "image", "commission", "category_label"):
+            if q.get(k) is None:
+                q[k] = ""  # campo vazio de produto editado no site nao pode derrubar o build
+        for k in ("highlights", "specs", "images"):
+            if not isinstance(q.get(k), list):
+                q[k] = []
+        for k in ("rating", "reviews", "price", "original_price", "pix_price"):
+            if q.get(k) is None:
+                q[k] = q.get("price") or 0 if k in ("original_price", "pix_price") else 0
         if len(q.get("price_history") or []) < 2:
             q.pop("price_history", None)  # 1 ponto so nao vira grafico; deixa o catalogo leve
         published.append(q)
@@ -1381,7 +1396,8 @@ def git(*args: str) -> subprocess.CompletedProcess:
 
 
 GIT_PATHS = ("data", "produto", "ofertas", "melhores", "comparar", "blog", "blog.html", "cupons.html",
-             "cidades.html", "comparar.html", "sitemap.xml", "sitemap-1.xml", "sitemap-2.xml", "sitemap-3.xml")
+             "cidades.html", "comparar.html", "sitemap.xml", "sitemap-1.xml", "sitemap-2.xml", "sitemap-3.xml",
+             "local_agent/agent_ml.py")
 
 
 def commit_and_push(today: str) -> bool:
