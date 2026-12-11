@@ -1,38 +1,22 @@
-# Agente local Eletro Miranda - DESATIVADO
+# Agente local Eletro Miranda (ATIVO)
 
-## ⚠️ ATENÇÃO: AGENTE DESATIVADO
+Roda no PC todos os dias as 06:00 e 18:00 pelo Agendador de Tarefas (`EletroMirandaAgenteDiario`).
 
-Este agente foi **DESATIVADO** porque estava causando problemas no site:
-- Deixava marcadores de conflito de merge (`<<<<<<<` / `>>>>>>>`) no catalog.json
-- Quebrava o JSON e derrubava TODOS os produtos do ar
-- Fazia commits automáticos diários que sobrescreviam correções manuais
+## Ordem de cada rodada (por que nao quebra mais)
 
-## Para reativar (NÃO RECOMENDADO)
+1. Fica igual ao GitHub ANTES de tudo (`git fetch` + `git reset --hard origin/main`). O que voce ou outra IA mudou no site entra primeiro.
+2. Le o `data/catalog.json` do site. Se estiver quebrado, usa a ultima versao valida do historico.
+3. Todo produto que esta no site e o agente nao conhece vira produto "manual" e e preservado. Fotos, textos e specs editados no site prevalecem.
+4. Atualiza precos e cria meli.la SO pelo Hub de Afiliados (lista da vitrine + busca do Hub). Nao abre pagina de produto, entao nao cai em captcha.
+5. Gera as paginas e VALIDA: JSON valido, sem marcador de conflito, sem queda grande de produtos. Se falhar, nao publica nada e o site fica como estava.
+6. Commit e push. Se o GitHub mudou no meio, refaz em cima da versao nova. Nunca usa autostash.
 
-Se você realmente precisa reativar, antes precisa:
-1. Corrigir o bug do `git pull --rebase` que deixa conflitos não resolvidos
-2. Adicionar validação JSON antes de cada commit (verificar se o arquivo é válido)
-3. Adicionar um teste que impede o push se o JSON estiver quebrado
+## Arquivos
 
-## Como o site funciona agora (sem agente)
+- `rodar_agora.bat`: dispara a tarefa agendada agora.
+- `teste_sem_publicar.bat`: roda sem publicar.
+- `login_mercadolivre.bat`: refaz o login se o agente avisar.
+- `instalar_windows.bat`: reinstala dependencias e a tarefa.
+- Logs: `logs\agente_<data>.log` e `logs\ultimo_status.json`.
 
-- O `data/catalog.json` é atualizado **manualmente** via commits
-- Para adicionar produtos, edite o JSON e faça commit
-- O site é hospedado no GitHub Pages automaticamente a cada push
-- Não há mais atualizações automáticas de preço
-
-## Como atualizar preços manualmente
-
-1. Acesse o produto no Mercado Livre
-2. Anote o novo preço
-3. Edite `data/catalog.json` no GitHub (interface web ou clone local)
-4. Faça commit - o site atualiza em 1-2 minutos
-
-## Arquivos originais mantidos
-
-Os scripts originais do agente estão em `local_agent/_disabled/` para referência:
-- `agent_ml.py` - script principal
-- `instalar_windows.bat` - instalador
-- `run_agent.ps1` - executador
-
-NÃO execute estes scripts sem antes corrigir os bugs de merge.
+Codigos: 0 ok, 2 login/verificacao do ML, 3 GitHub, 4 validacao barrou a publicacao.

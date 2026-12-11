@@ -41,24 +41,7 @@ Register-ScheduledTask -TaskName $TaskName -Action $action -Trigger $triggers -P
   -Description 'Eletro Miranda: atualiza precos reais e links meli.la e publica no GitHub' | Out-Null
 Write-Host "      Tarefa $TaskName registrada."
 
-Write-Host '[4/5] Publicando o codigo novo do agente no GitHub...'
-$ErrorActionPreference = 'Continue'
-$NewYml = Join-Path $AgentDir 'sync_novo.yml'
-if (Test-Path $NewYml) {
-  Copy-Item $NewYml (Join-Path $Root '.github\workflows\sync.yml') -Force
-  Remove-Item $NewYml -Force
-}
-git rm -r -q --cached local_agent/__pycache__ 2>$null
-git add .gitignore .github/workflows/sync.yml local_agent/agent_ml.py local_agent/run_agent.ps1 `
-  local_agent/instalar_agendamento.ps1 local_agent/instalar_windows.bat local_agent/login_mercadolivre.bat local_agent/teste_sem_publicar.bat local_agent/rodar_agora.bat `
-  local_agent/README_PC.md scripts/build_seo.py scripts/generate_daily_blog.py
-git diff --cached --quiet
-if ($LASTEXITCODE -ne 0) {
-  git commit -q -m 'Agente local reescrito: preco real, meli.la validado, publica so o verificado, agendamento robusto'
-  git pull --rebase --autostash -q origin main
-  git push -q origin main
-  if ($LASTEXITCODE -eq 0) { Write-Host '      Codigo publicado.' } else { Write-Host '      [AVISO] push falhou, veja acima.' }
-} else { Write-Host '      Nada novo para publicar.' }
+Write-Host '[4/5] Codigo do agente publicado pelo reativar_agente.bat (nada a fazer aqui).'
 
 Write-Host '[5/5] Pronto.'
 Write-Host '  Teste agora:  Start-ScheduledTask -TaskName EletroMirandaAgenteDiario'

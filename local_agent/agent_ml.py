@@ -642,7 +642,7 @@ def hub_create_link(page, hdrs: dict, c: dict) -> str | None:
     return None
 
 
-def hub_sync(page, master: dict, stats: dict) -> None:
+def hub_sync(page, master: dict, stats: dict) -> dict:
     """Le as categorias do Hub e atualiza/cria produtos com preco e meli.la do proprio Hub."""
     hdrs = hub_session(page)
     by_item = {p.get("ml_item_id"): p for p in master["products"] if p.get("ml_item_id")}
@@ -685,7 +685,7 @@ def hub_sync(page, master: dict, stats: dict) -> None:
                     "installment": c["installment"], "rating": c["rating"] or prod.get("rating") or 0,
                     "sold": c["sold"], "free_shipping": c["free_shipping"], "commission": c["commission"],
                     "source_url": clean_url(c["url"]), "voltage": c["voltage"] or prod.get("voltage", ""),
-                    "image": c["image"] or prod.get("image", ""), "images": [c["image"]] if c["image"] else prod.get("images", []),
+                    "image": prod.get("image") or c["image"], "images": prod.get("images") or ([c["image"]] if c["image"] else []),
                     "available": True, "price_checked_at": now, "updated_at": now, "hub_category": hub_cat,
                 })
                 if not link_ok(prod):
@@ -699,6 +699,7 @@ def hub_sync(page, master: dict, stats: dict) -> None:
                     time.sleep(random.uniform(1.0, 2.0))
                 prod["status"] = "ok" if link_ok(prod) else "sem meli.la"
                 stats["precos"] += 1
+                stats.setdefault("_vistos", set()).add(prod["id"])
             nxt = j.get("next_offset")
             if not nxt or nxt <= offset:
                 break
@@ -706,7 +707,8 @@ def hub_sync(page, master: dict, stats: dict) -> None:
             save_json(MASTER_PATH, master)
             time.sleep(random.uniform(1.0, 2.0))
         log(f"[HUB] {hub_name}: {seen} cards lidos")
-    # produtos do Hub que sumiram da vitrine deixam de ser atualizados e saem do site em 30h
+    # produtos que sairam da vitrine sao conferidos depois em hub_verify (busca do Hub)
+    return hdrs
 
 
 # ------------------------------------------------------------- resolucao de anuncio
@@ -1010,11 +1012,178 @@ def apply_history(master: dict, history: dict) -> None:
             p["is_lowest_30d"] = False
 
 
+
+# ------------------------------------------------------------- sincronia com o site (sem perder nada)
+
+VOLATILE = {"price", "original_price", "pix_price", "installment", "price_checked_at", "link_validated_at",
+            "price_history", "avg_price_30d", "min_price_30d", "drop_vs_avg_pct", "is_lowest_30d",
+            "available", "updated_at", "status", "sold", "rating", "reviews", "commission", "free_shipping"}
+CONFLICT_RE = re.compile(r"^(<<<<<<<|=======|>>>>>>>)", re.M)
+
+
+def catalog_text_ok(raw: str) -> dict | None:
+    if not raw or CONFLICT_RE.search(raw):
+        return None
+    try:
+        data = json.loads(raw)
+    except Exception:  # noqa: BLE001
+        return None
+    if isinstance(data, dict) and isinstance(data.get("products"), list) and isinstance(data.get("categories"), list):
+        return data
+    return None
+
+
+def git_sync_hard() -> bool:
+    """Deixa a pasta do PC exatamente igual ao GitHub antes de gerar qualquer coisa.
+    Assim o que a outra IA (ou voce) mudou no site entra primeiro e nunca vira conflito."""
+    if git("fetch", "origin", "main").returncode != 0:
+        return False
+    git("rebase", "--abort")
+    git("merge", "--abort")
+    git("stash", "clear")
+    if git("reset", "--hard", "origin/main").returncode != 0:
+        return False
+    git("clean", "-fdq", "--", "data", "produto", "ofertas", "melhores", "comparar", "blog")
+    return True
+
+
+def load_site_catalog() -> dict:
+    """Le o catalog.json do site. Se estiver quebrado, usa a ultima versao valida do historico do git."""
+    raw = CATALOG_PATH.read_text(encoding="utf-8") if CATALOG_PATH.exists() else ""
+    data = catalog_text_ok(raw)
+    if data:
+        return data
+    log("[AVISO] catalog.json do site esta quebrado; procurando a ultima versao valida no historico")
+    revs = git("log", "--format=%H", "-40", "--", "data/catalog.json").stdout.split()
+    for rev in revs:
+        r = subprocess.run(["git", "show", f"{rev}:data/catalog.json"], cwd=ROOT, capture_output=True,
+                           text=True, encoding="utf-8", errors="replace")
+        data = catalog_text_ok(r.stdout)
+        if data:
+            log(f"   usando catalog.json do commit {rev[:9]} ({len(data['products'])} produtos)")
+            return data
+    return {"products": [], "categories": []}
+
+
+def import_site_products(master: dict, site: dict, stats: dict) -> None:
+    """Tudo que existe no site e o agente nao conhece vira produto 'manual' e e preservado.
+    Campos descritivos editados no site (fotos, textos, specs) sempre prevalecem."""
+    by_id = {p["id"]: p for p in master["products"]}
+    for sp in site.get("products", []):
+        mp = by_id.get(sp.get("id"))
+        if mp is None:
+            q = dict(sp)
+            q["origin"] = "manual"
+            q.setdefault("price_checked_at", sp.get("price_checked_at") or sp.get("updated_at"))
+            if MELI_RE.match(q.get("affiliate_url") or ""):
+                q.setdefault("link_validated_at", sp.get("link_validated_at") or iso(now_utc()))
+            master["products"].append(q)
+            by_id[q["id"]] = q
+            stats["importados"] = stats.get("importados", 0) + 1
+            continue
+        for k, v in sp.items():
+            if k not in VOLATILE and v not in (None, "", [], {}):
+                mp[k] = v
+        if mp.get("origin") != "hub":
+            mp["origin"] = "manual"
+    known = {c["id"] for c in master.get("categories", [])}
+    for c in site.get("categories", []):
+        if c.get("id") not in known:
+            master.setdefault("categories", []).append(dict(c))
+            known.add(c["id"])
+        else:
+            for mc in master["categories"]:
+                if mc["id"] == c["id"]:
+                    mc.update({k: v for k, v in c.items() if k != "count"})
+
+
+def hub_verify(page, hdrs: dict, master: dict, stats: dict, limit: int = 450) -> None:
+    """Confere pela BUSCA do Hub (sem abrir pagina de produto, sem captcha) os produtos manuais
+    e os do Hub que sairam da vitrine hoje. Atualiza preco e cria meli.la se faltar."""
+    vistos = stats.get("_vistos", set())
+    alvo = [p for p in master["products"]
+            if p["id"] not in vistos and not p.get("bloqueado")
+            and (p.get("origin") != "hub" or p.get("available"))]
+    alvo.sort(key=lambda p: p.get("price_checked_at") or "")
+    for prod in alvo[:limit]:
+        q = re.sub(r"\s+", " ", (prod.get("model") or prod.get("title") or ""))[:70]
+        if len(q) < 4:
+            continue
+        try:
+            res = hub_post(page, hdrs, "/affiliate-program/api/hub/search?is_affiliate=true&device=desktop",
+                           {"search": q, "sort": "relevance", "filters": [], "offset": 0})
+        except BlockedError:
+            raise
+        except Exception as exc:  # noqa: BLE001
+            log(f"   busca no Hub falhou para {prod['id']}: {exc}")
+            continue
+        cards = ((res.get("json") or {}).get("polycard_client_model") or {}).get("polycards") or []
+        want_ids = {x for x in (prod.get("ml_item_id"), ml_id_from(prod.get("ml_item_id") or ""), prod.get("ml_id"),
+                                ml_id_from(prod.get("source_url") or "")) if x}
+        brand = norm(prod.get("brand", ""))
+        toks = [norm(x) for x in re.split(r"\s+", prod.get("model") or "") if len(norm(x)) >= 3][:4]
+        match = None
+        for raw in cards:
+            c = parse_card(raw, prod.get("hub_category") or "")
+            if not c:
+                continue
+            ids = {c["item_id"], ml_id_from(c["item_id"]), ml_id_from(c["product_id"])}
+            if want_ids & ids:
+                match = c
+                break
+            nt = norm(c["title"])
+            if prod.get("origin") != "hub" and brand and brand in nt and toks and all(x in nt for x in toks):
+                match = match or c
+        if not match:
+            stats["nao_confirmados"] = stats.get("nao_confirmados", 0) + 1
+            time.sleep(random.uniform(0.6, 1.2))
+            continue
+        now = iso(now_utc())
+        prod.update({"price": match["price"], "original_price": match["original_price"], "pix_price": match["pix_price"],
+                     "installment": match["installment"], "free_shipping": match["free_shipping"],
+                     "available": True, "price_checked_at": now, "updated_at": now})
+        if match["rating"]:
+            prod["rating"] = match["rating"]
+        if match["commission"]:
+            prod["commission"] = match["commission"]
+        prod.setdefault("ml_item_id", match["item_id"])
+        if not link_ok(prod):
+            link = hub_create_link(page, hdrs, match)
+            if link:
+                prod["affiliate_url"] = link
+                prod["link_validated_at"] = iso(now_utc())
+                stats["links"] += 1
+        stats["confirmados_busca"] = stats.get("confirmados_busca", 0) + 1
+        time.sleep(random.uniform(0.8, 1.6))
+
+
+def validate_site_files(prev_count: int) -> str | None:
+    """Ultima barreira antes do commit. Devolve o motivo se algo estiver errado."""
+    raw = CATALOG_PATH.read_text(encoding="utf-8")
+    data = catalog_text_ok(raw)
+    if not data:
+        return "catalog.json invalido ou com marcador de conflito"
+    n = len(data["products"])
+    if n == 0:
+        return "catalog.json sem produtos"
+    if prev_count and n < prev_count * 0.6:
+        return f"queda grande de produtos ({prev_count} -> {n}); nao publico por seguranca"
+    for f in DATA_DIR.glob("*.json"):
+        if CONFLICT_RE.search(f.read_text(encoding="utf-8", errors="replace")):
+            return f"{f.name} com marcador de conflito"
+    return None
+
+
 def publish_catalog(master: dict) -> int:
     internal = ("status", "ml_title", "hub_category", "origin", "link_validated_at", "ml_item_id", "url_raw")
     published = []
     for p in master["products"]:
-        if not (p.get("available") and is_fresh(p) and link_ok(p)):
+        if p.get("bloqueado"):
+            continue
+        if p.get("origin") == "manual":
+            if not (MELI_RE.match(p.get("affiliate_url") or "") and p.get("available", True) is not False):
+                continue
+        elif not (p.get("available") and is_fresh(p) and link_ok(p)):
             continue
         q = {k: v for k, v in p.items() if k not in internal}
         if len(q.get("price_history") or []) < 2:
@@ -1211,23 +1380,42 @@ def git(*args: str) -> subprocess.CompletedProcess:
     return r
 
 
-def publish_git(today: str) -> bool:
-    if git("pull", "--rebase", "--autostash", "origin", "main").returncode != 0:
-        git("rebase", "--abort")
-        return False
-    git("add", "-A", "data", "produto", "ofertas", "melhores", "comparar", "blog",
-        "blog.html", "cupons.html", "cidades.html", "comparar.html", "sitemap.xml",
-        "sitemap-1.xml", "sitemap-2.xml", "sitemap-3.xml", "local_agent", "scripts")
+GIT_PATHS = ("data", "produto", "ofertas", "melhores", "comparar", "blog", "blog.html", "cupons.html",
+             "cidades.html", "comparar.html", "sitemap.xml", "sitemap-1.xml", "sitemap-2.xml", "sitemap-3.xml")
+
+
+def commit_and_push(today: str) -> bool:
+    """Commit so do que o agente gera. Se o GitHub mudou no meio, rebase SEM autostash
+    (a arvore esta limpa) e confere de novo. Qualquer conflito: aborta e devolve False."""
+    git("add", "-A", *GIT_PATHS)
     if git("diff", "--cached", "--quiet").returncode == 0:
         log("Nada novo para publicar.")
         return True
-    if git("commit", "-m", f"Atualizacao diaria verificada ({today})").returncode != 0:
+    if git("commit", "-q", "-m", f"Atualizacao diaria verificada ({today})").returncode != 0:
         return False
-    return git("push", "origin", "main").returncode == 0
+    for _ in range(3):
+        if git("push", "origin", "main").returncode == 0:
+            return True
+        git("fetch", "origin", "main")
+        if git("rebase", "origin/main").returncode != 0:
+            git("rebase", "--abort")
+            return False
+        if validate_site_files(0):
+            return False
+    return False
+
+
+def build_site(stats: dict) -> bool:
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "generate_daily_blog.py")], cwd=ROOT, check=False)
+    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build_seo.py")], cwd=ROOT)
+    if r.returncode != 0:
+        stats["erro"] = (stats["erro"] or "") + " | build_seo falhou"
+        return False
+    return True
 
 
 def write_status(status: dict) -> None:
-    save_json(STATUS_PATH, status)
+    save_json(STATUS_PATH, {k: v for k, v in status.items() if not k.startswith("_")})
 
 
 def run_daily(headless: bool, push: bool, visible: bool = False) -> int:
@@ -1235,32 +1423,32 @@ def run_daily(headless: bool, push: bool, visible: bool = False) -> int:
     today = datetime.now().strftime("%Y-%m-%d")
     stats = {"inicio": iso(started), "precos": 0, "links": 0, "novos": 0, "revisar": [], "sem_link": [],
              "publicados": 0, "push": None, "erro": None, "codigo": 0}
-    config = load_json(CONFIG_PATH, {})
-    master = init_master()
-    history = load_json(HISTORY_PATH, {})
     code = 0
+
+    # 1. Primeiro fica igual ao GitHub (pega o que a outra IA/voce mudou). Nunca o contrario.
+    if push and not git_sync_hard():
+        stats.update(erro="nao consegui sincronizar com o GitHub; nada foi alterado", codigo=3, fim=iso(now_utc()))
+        write_status(stats)
+        log("[ERRO] git fetch/reset falhou")
+        return 3
+
+    site = load_site_catalog()
+    prev_count = len(site.get("products", []))
+    master = init_master()
+    for p in master["products"]:
+        if str(p.get("status", "")).startswith("revisar: anuncio e de outro"):
+            p["bloqueado"] = True  # link antigo leva a outro produto
+    import_site_products(master, site, stats)
+    history = load_json(HISTORY_PATH, {})
+
+    # 2. Precos e links SO pelo Hub de Afiliados (sem abrir pagina de produto = sem captcha)
     try:
         with sync_playwright() as pw:
             ctx = launch_browser(pw, headless=headless, offscreen=not (headless or visible))
             page = ctx.new_page()
-            try:
-                hub_sync(page, master, stats)
-            except BlockedError:
-                raise
-            except Exception as exc:  # noqa: BLE001
-                log(f"[ERRO HUB] {exc}")
+            hdrs = hub_sync(page, master, stats)
             save_json(MASTER_PATH, master)
-            for prod in [x for x in master["products"] if x.get("origin") != "hub"]:
-                try:
-                    update_product(ctx, page, prod, stats)
-                except BlockedError:
-                    raise
-                except Exception as exc:  # noqa: BLE001
-                    log(f"[ERRO] {prod['id']}: {exc}")
-                    stats["revisar"].append(prod["id"])
-                save_json(MASTER_PATH, master)  # salva a cada produto
-                pause(2, 4)
-            # Descoberta por busca no ML desligada: produtos novos virao do Hub de Afiliados.
+            hub_verify(page, hdrs, master, stats)
             ctx.close()
     except BlockedError as exc:
         stats["erro"] = str(exc)
@@ -1274,30 +1462,49 @@ def run_daily(headless: bool, push: bool, visible: bool = False) -> int:
     apply_history(master, history)
     save_json(HISTORY_PATH, history)
     save_json(MASTER_PATH, master)
-    n = publish_catalog(master)
-    stats["publicados"] = n
-    log(f"Produtos publicados no site (preco < {FRESH_HOURS}h e meli.la validado): {n} de {len(master['products'])}")
 
-    if n == 0:
-        stats["erro"] = (stats["erro"] or "") + " | nenhum produto verificado; site NAO foi publicado"
-        code = code or 4
-    else:
-        subprocess.run([sys.executable, str(ROOT / "scripts" / "generate_daily_blog.py")], cwd=ROOT, check=False)
-        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build_seo.py")], cwd=ROOT)
-        if r.returncode != 0:
-            stats["erro"] = (stats["erro"] or "") + " | build_seo falhou"
+    # 3. Gera, valida e publica. Se o GitHub mudar no meio, refaz em cima da versao nova.
+    for tentativa in range(2):
+        save_json(MASTER_PATH, master)
+        save_json(HISTORY_PATH, history)
+        n = publish_catalog(master)
+        stats["publicados"] = n
+        log(f"Produtos no site: {n} (antes {prev_count}); importados do site: {stats.get('importados', 0)}; "
+            f"conferidos pela busca do Hub: {stats.get('confirmados_busca', 0)}")
+        if not build_site(stats):
             code = code or 1
-        elif push:
-            ok = publish_git(today)
-            stats["push"] = ok
-            if not ok:
-                code = code or 3
+            break
+        motivo = validate_site_files(prev_count)
+        if motivo:
+            stats["erro"] = (stats["erro"] or "") + f" | NAO publicado: {motivo}"
+            log(f"[SEGURANCA] {motivo}")
+            if push:
+                git_sync_hard()  # descarta o que foi gerado; site continua como estava
+            code = code or 4
+            break
+        if not push:
+            break
+        ok = commit_and_push(today)
+        stats["push"] = ok
+        if ok:
+            break
+        log("[AVISO] GitHub mudou durante a publicacao; refazendo em cima da versao nova")
+        if not git_sync_hard():
+            code = code or 3
+            break
+        site = load_site_catalog()
+        prev_count = len(site.get("products", []))
+        import_site_products(master, site, stats)
+    else:
+        code = code or 3
+    if push and stats["push"] is False:
+        code = code or 3
 
     stats["fim"] = iso(now_utc())
     stats["codigo"] = code
     write_status(stats)
     log(f"Fim. codigo={code} precos={stats['precos']} links={stats['links']} novos={stats['novos']} "
-        f"revisar={len(stats['revisar'])} sem_link={len(stats['sem_link'])}")
+        f"publicados={stats['publicados']}")
     return code
 
 
